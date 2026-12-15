@@ -1,0 +1,24 @@
+name: Refresh Unbound chat catalog
+on:
+  schedule:
+    - cron: '16,46 * * * *'
+  workflow_dispatch:
+permissions:
+  contents: write
+concurrency:
+  group: unbound-catalog
+  cancel-in-progress: false
+jobs:
+  refresh:
+    runs-on: ubuntu-latest
+    timeout-minutes: 4
+    steps:
+      - uses: actions/checkout@v4
+      - run: python3 sync.py
+      - run: python3 sync.py --check && python3 -m unittest test_sync && node --test extension.test.mjs
+      - name: Publish changed catalog files
+        run: |
+          git add -- models.json suggestions.js litellm.yaml MODELS.md
+          if git diff --cached --quiet; then exit 0; fi
+          git -c user.name="Unbound AI" -c user.email="369492360+UseUnboundAI@users.noreply.github.com" commit -m "Refresh Unbound chat models and pricing"
+          git push origin HEAD:main
