@@ -1,0 +1,258 @@
+export default [
+  {
+    "id": "abliteration-abliterated-model-large-flash",
+    "label": "Abliterated Large Flash"
+  },
+  {
+    "id": "aion-labs-aion-3-0",
+    "label": "Aion 3.0"
+  },
+  {
+    "id": "aion-labs-aion-3-0-mini",
+    "label": "Aion 3.0 Mini"
+  },
+  {
+    "id": "aion-labs-aion-3-5",
+    "label": "Aion 3.5"
+  },
+  {
+    "id": "aion-labs-aion-3-5-mini",
+    "label": "Aion 3.5 Mini"
+  },
+  {
+    "id": "deepseek-v4-1-flash",
+    "label": "DeepSeek V4.1 Flash"
+  },
+  {
+    "id": "deepseek-v4-1-flash-1017-abliterated",
+    "label": "DeepSeek V4.1 Flash 1017 Abliterated"
+  },
+  {
+    "id": "deepseek-v4-1-flash-1017-uncensored",
+    "label": "DeepSeek V4.1 Flash 1017 Uncensored"
+  },
+  {
+    "id": "deepseek-v4-1-flash-1214",
+    "label": "DeepSeek V4.1 Flash 1214"
+  },
+  {
+    "id": "deepseek-v4-1-flash-1214-uncensored",
+    "label": "DeepSeek V4.1 Flash 1214 Uncensored"
+  },
+  {
+    "id": "deepseek-v4-flash-0731",
+    "label": "DeepSeek V4 Flash 0731"
+  },
+  {
+    "id": "deepseek-v4-pro",
+    "label": "DeepSeek V4 Pro"
+  },
+  {
+    "id": "deepseek-v4-pro-0813",
+    "label": "DeepSeek V4 Pro 0813"
+  },
+  {
+    "id": "gemini-3-1-pro-preview",
+    "label": "Gemini 3.1 Pro Preview"
+  },
+  {
+    "id": "gemini-3-5-flash-lite",
+    "label": "Gemini 3.5 Flash-Lite"
+  },
+  {
+    "id": "gemini-3-6-flash",
+    "label": "Gemini 3.6 Flash"
+  },
+  {
+    "id": "gemini-4-carbon",
+    "label": "Gemini 4 Carbon"
+  },
+  {
+    "id": "glm-5-3-flash-uncensored",
+    "label": "GLM 5.3 Flash Uncensored"
+  },
+  {
+    "id": "glm-5-3-uncensored",
+    "label": "GLM 5.3 Uncensored"
+  },
+  {
+    "id": "google-gemma-4-26b-a4b-it",
+    "label": "Google Gemma 4 26B A4B Instruct"
+  },
+  {
+    "id": "google-gemma-4-31b-it",
+    "label": "Google Gemma 4 31B Instruct"
+  },
+  {
+    "id": "grok-4-20-multi-agent",
+    "label": "Grok 4.20 Multi-Agent"
+  },
+  {
+    "id": "kimi-k2-7-code",
+    "label": "Kimi K2.7 Code"
+  },
+  {
+    "id": "kimi-k3",
+    "label": "Kimi K3"
+  },
+  {
+    "id": "kimi-k3-1-pro",
+    "label": "Kimi K3.1 Pro"
+  },
+  {
+    "id": "kimi-k3-1-pro-abliterated",
+    "label": "Kimi K3.1 Pro Abliterated"
+  },
+  {
+    "id": "kimi-k3-1-pro-abliterated-vision",
+    "label": "Kimi K3.1 Pro Abliterated Vision"
+  },
+  {
+    "id": "kimi-k3-1-pro-highspeed",
+    "label": "Kimi K3.1 Pro Highspeed"
+  },
+  {
+    "id": "llama-3-2-3b",
+    "label": "Llama 3.2 3B"
+  },
+  {
+    "id": "llama-3-3-70b",
+    "label": "Llama 3.3 70B"
+  },
+  {
+    "id": "muse-spark-open",
+    "label": "Muse Spark Open"
+  },
+  {
+    "id": "muse-wonder",
+    "label": "Muse Wonder"
+  },
+  {
+    "id": "nvidia-nemotron-3-5-super-vl-120b-a12b",
+    "label": "NVIDIA Nemotron 3.5 Super VL 120B"
+  },
+  {
+    "id": "nvidia-nemotron-3-nano-30b-a3b",
+    "label": "NVIDIA Nemotron 3 Nano 30B"
+  },
+  {
+    "id": "openai-gpt-6-astra",
+    "label": "GPT-6 Astra"
+  },
+  {
+    "id": "openai-gpt-6-luna",
+    "label": "GPT-6 Luna"
+  },
+  {
+    "id": "openai-gpt-6-sol",
+    "label": "GPT-6 Sol"
+  },
+  {
+    "id": "openai-gpt-61-sol",
+    "label": "GPT-6.1 Sol"
+  },
+  {
+    "id": "openai-gpt-61-terra",
+    "label": "GPT-6.1 Terra"
+  },
+  {
+    "id": "openai-gpt-62-astra",
+    "label": "GPT-6.2 Astra"
+  },
+  {
+    "id": "openai-gpt-62-sol",
+    "label": "GPT-6.2 Sol"
+  },
+  {
+    "id": "openai-gpt-63-astra",
+    "label": "GPT-6.3 Astra"
+  },
+  {
+    "id": "qwen-3-6-plus",
+    "label": "Qwen 3.6 Plus Uncensored"
+  },
+  {
+    "id": "qwen-3-7-max",
+    "label": "Qwen 3.7 Max"
+  },
+  {
+    "id": "qwen-3-7-plus",
+    "label": "Qwen 3.7 Plus"
+  },
+  {
+    "id": "qwen-3-8-27b",
+    "label": "Qwen 3.8 27B"
+  },
+  {
+    "id": "qwen-3-8-27b-uncensored",
+    "label": "Qwen 3.8 27B Uncensored"
+  },
+  {
+    "id": "qwen-3-8-max",
+    "label": "Qwen 3.8 Max"
+  },
+  {
+    "id": "qwen-4-35b-a3b-uncensored",
+    "label": "Qwen 4 35B A3B Uncensored"
+  },
+  {
+    "id": "qwen3-235b-a22b-instruct-2507",
+    "label": "Qwen 3 235B A22B Instruct 2507"
+  },
+  {
+    "id": "qwen3-235b-a22b-thinking-2507",
+    "label": "Qwen 3 235B A22B Thinking 2507"
+  },
+  {
+    "id": "qwen3-5-35b-a3b",
+    "label": "Qwen 3.5 35B A3B"
+  },
+  {
+    "id": "qwen3-5-397b-a17b",
+    "label": "Qwen 3.5 397B"
+  },
+  {
+    "id": "qwen3-6-27b",
+    "label": "Qwen 3.6 27B"
+  },
+  {
+    "id": "qwen3-6-35b-a3b",
+    "label": "Qwen 3.6 35B A3B"
+  },
+  {
+    "id": "qwen3-next-80b",
+    "label": "Qwen 3 Next 80b"
+  },
+  {
+    "id": "seed-2-1-turbo",
+    "label": "Seed 2.1 Turbo"
+  },
+  {
+    "id": "xiaomi-mimo-v2-6-flash-rl",
+    "label": "MiMo V2.6 Flash RL"
+  },
+  {
+    "id": "z-ai-glm-5-3",
+    "label": "GLM 5.3"
+  },
+  {
+    "id": "z-ai-glm-5-3-flash",
+    "label": "GLM 5.3 Flash"
+  },
+  {
+    "id": "z-ai-glm-5v-turbo",
+    "label": "GLM 5V Turbo"
+  },
+  {
+    "id": "zai-org-glm-4-7",
+    "label": "GLM 4.7"
+  },
+  {
+    "id": "zai-org-glm-5",
+    "label": "GLM 5"
+  },
+  {
+    "id": "zai-org-glm-5-1",
+    "label": "GLM 5.1"
+  }
+];

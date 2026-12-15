@@ -1,0 +1,1121 @@
+[
+  {
+    "context_length": 1048576,
+    "id": "abliteration-abliterated-model-large-flash",
+    "input_modalities": [
+      "text",
+      "image"
+    ],
+    "max_output_tokens": 4096,
+    "name": "Abliterated Large Flash",
+    "pricing": {
+      "cached_input": "0.11875",
+      "input": "1.1875",
+      "output": "2.375"
+    },
+    "reasoning": null,
+    "streaming": true,
+    "tools": true
+  },
+  {
+    "context_length": 131072,
+    "id": "aion-labs-aion-3-0",
+    "input_modalities": [
+      "text"
+    ],
+    "max_output_tokens": 4096,
+    "name": "Aion 3.0",
+    "pricing": {
+      "cached_input": "0.890625",
+      "input": "3.5625",
+      "output": "7.125"
+    },
+    "reasoning": null,
+    "streaming": true,
+    "tools": true
+  },
+  {
+    "context_length": 131072,
+    "id": "aion-labs-aion-3-0-mini",
+    "input_modalities": [
+      "text"
+    ],
+    "max_output_tokens": 4096,
+    "name": "Aion 3.0 Mini",
+    "pricing": {
+      "cached_input": "0.21375",
+      "input": "0.83125",
+      "output": "1.6625"
+    },
+    "reasoning": null,
+    "streaming": true,
+    "tools": true
+  },
+  {
+    "context_length": 262144,
+    "id": "aion-labs-aion-3-5",
+    "input_modalities": [
+      "text"
+    ],
+    "max_output_tokens": 4096,
+    "name": "Aion 3.5",
+    "pricing": {
+      "cached_input": "0.890625",
+      "input": "3.5625",
+      "output": "7.125"
+    },
+    "reasoning": null,
+    "streaming": true,
+    "tools": true
+  },
+  {
+    "context_length": 262144,
+    "id": "aion-labs-aion-3-5-mini",
+    "input_modalities": [
+      "text"
+    ],
+    "max_output_tokens": 4096,
+    "name": "Aion 3.5 Mini",
+    "pricing": {
+      "cached_input": "0.21375",
+      "input": "0.83125",
+      "output": "1.6625"
+    },
+    "reasoning": null,
+    "streaming": true,
+    "tools": true
+  },
+  {
+    "context_length": 262144,
+    "id": "deepseek-v4-1-flash",
+    "input_modalities": [
+      "text",
+      "image"
+    ],
+    "max_output_tokens": 4096,
+    "name": "DeepSeek V4.1 Flash",
+    "pricing": {
+      "cached_input": "0.009375",
+      "input": "0.30",
+      "output": "1.20"
+    },
+    "reasoning": null,
+    "streaming": true,
+    "tools": true
+  },
+  {
+    "context_length": 512000,
+    "id": "deepseek-v4-1-flash-1017-abliterated",
+    "input_modalities": [
+      "text"
+    ],
+    "max_output_tokens": 128000,
+    "name": "DeepSeek V4.1 Flash 1017 Abliterated",
+    "pricing": {
+      "cached_input": "0.019237177",
+      "input": "0.35625",
+      "output": "1.425"
+    },
+    "reasoning": null,
+    "streaming": true,
+    "tools": true
+  },
+  {
+    "context_length": 1048576,
+    "id": "deepseek-v4-1-flash-1017-uncensored",
+    "input_modalities": [
+      "text",
+      "image"
+    ],
+    "max_output_tokens": 4096,
+    "name": "DeepSeek V4.1 Flash 1017 Uncensored",
+    "pricing": {
+      "cached_input": "0.0078375",
+      "input": "0.33",
+      "output": "1.32"
+    },
+    "reasoning": true,
+    "streaming": true,
+    "tools": true
+  },
+  {
+    "context_length": 1048576,
+    "id": "deepseek-v4-1-flash-1214",
+    "input_modalities": [
+      "text",
+      "image"
+    ],
+    "max_output_tokens": 131072,
+    "name": "DeepSeek V4.1 Flash 1214",
+    "pricing": {
+      "cached_input": "0.007125",
+      "input": "0.1425",
+      "output": "0.57"
+    },
+    "reasoning": null,
+    "streaming": true,
+    "tools": true
+  },
+  {
+    "context_length": 1000000,
+    "id": "deepseek-v4-1-flash-1214-uncensored",
+    "input_modalities": [
+      "text",
+      "image"
+    ],
+    "max_output_tokens": 131072,
+    "name": "DeepSeek V4.1 Flash 1214 Uncensored",
+    "pricing": {
+      "cached_input": null,
+      "input": "0.378",
+      "output": "1.512"
+    },
+    "reasoning": null,
+    "streaming": true,
+    "tools": true
+  },
+  {
+    "context_length": 1048576,
+    "id": "deepseek-v4-flash-0731",
+    "input_modalities": [
+      "text"
+    ],
+    "max_output_tokens": 4096,
+    "name": "DeepSeek V4 Flash 0731",
+    "pricing": {
+      "cached_input": "0.0266",
+      "input": "0.1235",
+      "output": "0.247"
+    },
+    "reasoning": null,
+    "streaming": true,
+    "tools": true
+  },
+  {
+    "context_length": 1048576,
+    "id": "deepseek-v4-pro",
+    "input_modalities": [
+      "text"
+    ],
+    "max_output_tokens": 4096,
+    "name": "DeepSeek V4 Pro",
+    "pricing": {
+      "cached_input": "0.33",
+      "input": "1.5675",
+      "output": "3.13595"
+    },
+    "reasoning": null,
+    "streaming": true,
+    "tools": true
+  },
+  {
+    "context_length": 1048576,
+    "id": "deepseek-v4-pro-0813",
+    "input_modalities": [
+      "text"
+    ],
+    "max_output_tokens": 4096,
+    "name": "DeepSeek V4 Pro 0813",
+    "pricing": {
+      "cached_input": "0.052739727",
+      "input": "1.582191782",
+      "output": "4.746575344"
+    },
+    "reasoning": null,
+    "streaming": true,
+    "tools": true
+  },
+  {
+    "context_length": 200000,
+    "id": "gemini-3-1-pro-preview",
+    "input_modalities": [
+      "text",
+      "image"
+    ],
+    "max_output_tokens": 8192,
+    "name": "Gemini 3.1 Pro Preview",
+    "pricing": {
+      "cached_input": "0.141752578",
+      "input": "1.417525775",
+      "output": "8.50515464"
+    },
+    "reasoning": null,
+    "streaming": true,
+    "tools": true
+  },
+  {
+    "context_length": 1048576,
+    "id": "gemini-3-5-flash-lite",
+    "input_modalities": [
+      "text",
+      "image"
+    ],
+    "max_output_tokens": 8192,
+    "name": "Gemini 3.5 Flash-Lite",
+    "pricing": {
+      "cached_input": "0.035625",
+      "input": "0.35625",
+      "output": "2.96875"
+    },
+    "reasoning": null,
+    "streaming": true,
+    "tools": true
+  },
+  {
+    "context_length": 1048576,
+    "id": "gemini-3-6-flash",
+    "input_modalities": [
+      "text",
+      "image"
+    ],
+    "max_output_tokens": 8192,
+    "name": "Gemini 3.6 Flash",
+    "pricing": {
+      "cached_input": "0.053157218",
+      "input": "0.531572166",
+      "output": "2.657860826"
+    },
+    "reasoning": null,
+    "streaming": true,
+    "tools": true
+  },
+  {
+    "context_length": 200000,
+    "id": "gemini-4-carbon",
+    "input_modalities": [
+      "text",
+      "image"
+    ],
+    "max_output_tokens": 8192,
+    "name": "Gemini 4 Carbon",
+    "pricing": {
+      "cached_input": "0.141752578",
+      "input": "2.835051548",
+      "output": "14.175257733"
+    },
+    "reasoning": null,
+    "streaming": true,
+    "tools": true
+  },
+  {
+    "context_length": 1048576,
+    "id": "glm-5-3-flash-uncensored",
+    "input_modalities": [
+      "text",
+      "image"
+    ],
+    "max_output_tokens": 4096,
+    "name": "GLM 5.3 Flash Uncensored",
+    "pricing": {
+      "cached_input": "0.0328125",
+      "input": "0.15675",
+      "output": "0.5225"
+    },
+    "reasoning": null,
+    "streaming": true,
+    "tools": true
+  },
+  {
+    "context_length": 1048576,
+    "id": "glm-5-3-uncensored",
+    "input_modalities": [
+      "text"
+    ],
+    "max_output_tokens": 131072,
+    "name": "GLM 5.3 Uncensored",
+    "pricing": {
+      "cached_input": "0.27981346",
+      "input": "0.699533645",
+      "output": "1.661392409"
+    },
+    "reasoning": null,
+    "streaming": true,
+    "tools": true
+  },
+  {
+    "context_length": 262144,
+    "id": "google-gemma-4-26b-a4b-it",
+    "input_modalities": [
+      "text",
+      "image"
+    ],
+    "max_output_tokens": 4096,
+    "name": "Google Gemma 4 26B A4B Instruct",
+    "pricing": {
+      "cached_input": "0.055803573",
+      "input": "0.1235",
+      "output": "0.446428573"
+    },
+    "reasoning": true,
+    "streaming": true,
+    "tools": true
+  },
+  {
+    "context_length": 114688,
+    "id": "google-gemma-4-31b-it",
+    "input_modalities": [
+      "text",
+      "image"
+    ],
+    "max_output_tokens": 4096,
+    "name": "Google Gemma 4 31B Instruct",
+    "pricing": {
+      "cached_input": "0.0475",
+      "input": "0.114",
+      "output": "0.3515625"
+    },
+    "reasoning": null,
+    "streaming": true,
+    "tools": true
+  },
+  {
+    "context_length": 200000,
+    "id": "grok-4-20-multi-agent",
+    "input_modalities": [
+      "text",
+      "image"
+    ],
+    "max_output_tokens": 8192,
+    "name": "Grok 4.20 Multi-Agent",
+    "pricing": {
+      "cached_input": "0.223214287",
+      "input": "1.395089287",
+      "output": "2.790178573"
+    },
+    "reasoning": null,
+    "streaming": true,
+    "tools": false
+  },
+  {
+    "context_length": 262144,
+    "id": "kimi-k2-7-code",
+    "input_modalities": [
+      "text",
+      "image"
+    ],
+    "max_output_tokens": 8192,
+    "name": "Kimi K2.7 Code",
+    "pricing": {
+      "cached_input": "0.199866757",
+      "input": "0.999333778",
+      "output": "4.996668889"
+    },
+    "reasoning": null,
+    "streaming": true,
+    "tools": true
+  },
+  {
+    "context_length": 1048576,
+    "id": "kimi-k3",
+    "input_modalities": [
+      "text",
+      "image"
+    ],
+    "max_output_tokens": 4096,
+    "name": "Kimi K3",
+    "pricing": {
+      "cached_input": "0.154639177",
+      "input": "1.546391753",
+      "output": "7.731958764"
+    },
+    "reasoning": null,
+    "streaming": true,
+    "tools": true
+  },
+  {
+    "context_length": 1048576,
+    "id": "kimi-k3-1-pro",
+    "input_modalities": [
+      "text",
+      "image"
+    ],
+    "max_output_tokens": 4096,
+    "name": "Kimi K3.1 Pro",
+    "pricing": {
+      "cached_input": "0.103092785",
+      "input": "1.030927836",
+      "output": "5.154639177"
+    },
+    "reasoning": null,
+    "streaming": true,
+    "tools": true
+  },
+  {
+    "context_length": 1040384,
+    "id": "kimi-k3-1-pro-abliterated",
+    "input_modalities": [
+      "text"
+    ],
+    "max_output_tokens": 131072,
+    "name": "Kimi K3.1 Pro Abliterated",
+    "pricing": {
+      "cached_input": "0.184275",
+      "input": "1.84275",
+      "output": "3.6855"
+    },
+    "reasoning": null,
+    "streaming": true,
+    "tools": true
+  },
+  {
+    "context_length": 980000,
+    "id": "kimi-k3-1-pro-abliterated-vision",
+    "input_modalities": [
+      "text",
+      "image"
+    ],
+    "max_output_tokens": 131072,
+    "name": "Kimi K3.1 Pro Abliterated Vision",
+    "pricing": {
+      "cached_input": "0.19845",
+      "input": "1.9845",
+      "output": "3.969"
+    },
+    "reasoning": null,
+    "streaming": true,
+    "tools": true
+  },
+  {
+    "context_length": 1048576,
+    "id": "kimi-k3-1-pro-highspeed",
+    "input_modalities": [
+      "text",
+      "image"
+    ],
+    "max_output_tokens": 4096,
+    "name": "Kimi K3.1 Pro Highspeed",
+    "pricing": {
+      "cached_input": "0.375",
+      "input": "4.75",
+      "output": "23.75"
+    },
+    "reasoning": null,
+    "streaming": true,
+    "tools": true
+  },
+  {
+    "context_length": 131072,
+    "id": "llama-3-2-3b",
+    "input_modalities": [
+      "text"
+    ],
+    "max_output_tokens": 4096,
+    "name": "Llama 3.2 3B",
+    "pricing": {
+      "cached_input": null,
+      "input": "0.1425",
+      "output": "0.57"
+    },
+    "reasoning": null,
+    "streaming": true,
+    "tools": false
+  },
+  {
+    "context_length": 131072,
+    "id": "llama-3-3-70b",
+    "input_modalities": [
+      "text"
+    ],
+    "max_output_tokens": 4096,
+    "name": "Llama 3.3 70B",
+    "pricing": {
+      "cached_input": null,
+      "input": "0.665",
+      "output": "2.66"
+    },
+    "reasoning": null,
+    "streaming": true,
+    "tools": true
+  },
+  {
+    "context_length": 1048576,
+    "id": "muse-spark-open",
+    "input_modalities": [
+      "text",
+      "image"
+    ],
+    "max_output_tokens": 4096,
+    "name": "Muse Spark Open",
+    "pricing": {
+      "cached_input": "0.178125",
+      "input": "1.484375",
+      "output": "5.046875"
+    },
+    "reasoning": null,
+    "streaming": true,
+    "tools": true
+  },
+  {
+    "context_length": 1048576,
+    "id": "muse-wonder",
+    "input_modalities": [
+      "text",
+      "image"
+    ],
+    "max_output_tokens": 4096,
+    "name": "Muse Wonder",
+    "pricing": {
+      "cached_input": "0.2375",
+      "input": "4.75",
+      "output": "23.75"
+    },
+    "reasoning": null,
+    "streaming": true,
+    "tools": true
+  },
+  {
+    "context_length": 262144,
+    "id": "nvidia-nemotron-3-5-super-vl-120b-a12b",
+    "input_modalities": [
+      "text",
+      "image"
+    ],
+    "max_output_tokens": 4096,
+    "name": "NVIDIA Nemotron 3.5 Super VL 120B",
+    "pricing": {
+      "cached_input": "0.043945314",
+      "input": "0.20",
+      "output": "0.475"
+    },
+    "reasoning": null,
+    "streaming": true,
+    "tools": false
+  },
+  {
+    "context_length": 262144,
+    "id": "nvidia-nemotron-3-nano-30b-a3b",
+    "input_modalities": [
+      "text"
+    ],
+    "max_output_tokens": 4096,
+    "name": "NVIDIA Nemotron 3 Nano 30B",
+    "pricing": {
+      "cached_input": null,
+      "input": "0.099933379",
+      "output": "0.399733512"
+    },
+    "reasoning": null,
+    "streaming": true,
+    "tools": false
+  },
+  {
+    "context_length": 272000,
+    "id": "openai-gpt-6-astra",
+    "input_modalities": [
+      "text"
+    ],
+    "max_output_tokens": 8192,
+    "name": "GPT-6 Astra",
+    "pricing": {
+      "cached_input": "0.32216495",
+      "input": "3.221649485",
+      "output": "16.108247424"
+    },
+    "reasoning": null,
+    "streaming": true,
+    "tools": false
+  },
+  {
+    "context_length": 272000,
+    "id": "openai-gpt-6-luna",
+    "input_modalities": [
+      "text"
+    ],
+    "max_output_tokens": 8192,
+    "name": "GPT-6 Luna",
+    "pricing": {
+      "cached_input": "0.002853883",
+      "input": "0.032216496",
+      "output": "0.142694065"
+    },
+    "reasoning": null,
+    "streaming": true,
+    "tools": true
+  },
+  {
+    "context_length": 272000,
+    "id": "openai-gpt-6-sol",
+    "input_modalities": [
+      "text"
+    ],
+    "max_output_tokens": 8192,
+    "name": "GPT-6 Sol",
+    "pricing": {
+      "cached_input": "0.057077627",
+      "input": "0.570776256",
+      "output": "2.853881279"
+    },
+    "reasoning": null,
+    "streaming": true,
+    "tools": true
+  },
+  {
+    "context_length": 272000,
+    "id": "openai-gpt-61-sol",
+    "input_modalities": [
+      "text"
+    ],
+    "max_output_tokens": 8192,
+    "name": "GPT-6.1 Sol",
+    "pricing": {
+      "cached_input": "0.028538814",
+      "input": "0.570776256",
+      "output": "2.853881279"
+    },
+    "reasoning": null,
+    "streaming": true,
+    "tools": false
+  },
+  {
+    "context_length": 272000,
+    "id": "openai-gpt-61-terra",
+    "input_modalities": [
+      "text"
+    ],
+    "max_output_tokens": 8192,
+    "name": "GPT-6.1 Terra",
+    "pricing": {
+      "cached_input": "0.014269408",
+      "input": "0.285388129",
+      "output": "1.42694064"
+    },
+    "reasoning": null,
+    "streaming": true,
+    "tools": false
+  },
+  {
+    "context_length": 272000,
+    "id": "openai-gpt-62-astra",
+    "input_modalities": [
+      "text"
+    ],
+    "max_output_tokens": 8192,
+    "name": "GPT-6.2 Astra",
+    "pricing": {
+      "cached_input": "0.114155252",
+      "input": "2.283105024",
+      "output": "11.415525115"
+    },
+    "reasoning": null,
+    "streaming": true,
+    "tools": false
+  },
+  {
+    "context_length": 272000,
+    "id": "openai-gpt-62-sol",
+    "input_modalities": [
+      "text"
+    ],
+    "max_output_tokens": 8192,
+    "name": "GPT-6.2 Sol",
+    "pricing": {
+      "cached_input": "0.028538814",
+      "input": "0.570776256",
+      "output": "2.853881279"
+    },
+    "reasoning": null,
+    "streaming": true,
+    "tools": false
+  },
+  {
+    "context_length": 272000,
+    "id": "openai-gpt-63-astra",
+    "input_modalities": [
+      "text",
+      "image"
+    ],
+    "max_output_tokens": 8192,
+    "name": "GPT-6.3 Astra",
+    "pricing": {
+      "cached_input": "0.114155252",
+      "input": "2.283105024",
+      "output": "11.415525115"
+    },
+    "reasoning": true,
+    "streaming": true,
+    "tools": true
+  },
+  {
+    "context_length": 256000,
+    "id": "qwen-3-6-plus",
+    "input_modalities": [
+      "text",
+      "image"
+    ],
+    "max_output_tokens": 8192,
+    "name": "Qwen 3.6 Plus Uncensored",
+    "pricing": {
+      "cached_input": "0.059375",
+      "input": "0.59375",
+      "output": "3.5625"
+    },
+    "reasoning": null,
+    "streaming": true,
+    "tools": true
+  },
+  {
+    "context_length": 1000000,
+    "id": "qwen-3-7-max",
+    "input_modalities": [
+      "text"
+    ],
+    "max_output_tokens": 4096,
+    "name": "Qwen 3.7 Max",
+    "pricing": {
+      "cached_input": null,
+      "input": "2.565",
+      "output": "7.6475"
+    },
+    "reasoning": null,
+    "streaming": true,
+    "tools": true
+  },
+  {
+    "context_length": 991808,
+    "id": "qwen-3-7-plus",
+    "input_modalities": [
+      "text",
+      "image"
+    ],
+    "max_output_tokens": 4096,
+    "name": "Qwen 3.7 Plus",
+    "pricing": {
+      "cached_input": null,
+      "input": "2.498334445",
+      "output": "7.99467022"
+    },
+    "reasoning": null,
+    "streaming": true,
+    "tools": true
+  },
+  {
+    "context_length": 1048576,
+    "id": "qwen-3-8-27b",
+    "input_modalities": [
+      "text",
+      "image"
+    ],
+    "max_output_tokens": 4096,
+    "name": "Qwen 3.8 27B",
+    "pricing": {
+      "cached_input": null,
+      "input": "0.4275",
+      "output": "3.04"
+    },
+    "reasoning": null,
+    "streaming": true,
+    "tools": true
+  },
+  {
+    "context_length": 262144,
+    "id": "qwen-3-8-27b-uncensored",
+    "input_modalities": [
+      "text"
+    ],
+    "max_output_tokens": 65536,
+    "name": "Qwen 3.8 27B Uncensored",
+    "pricing": {
+      "cached_input": "0.052465024",
+      "input": "0.104930048",
+      "output": "2.623251168"
+    },
+    "reasoning": null,
+    "streaming": true,
+    "tools": true
+  },
+  {
+    "context_length": 1000000,
+    "id": "qwen-3-8-max",
+    "input_modalities": [
+      "text",
+      "image"
+    ],
+    "max_output_tokens": 4096,
+    "name": "Qwen 3.8 Max",
+    "pricing": {
+      "cached_input": "0.12886598",
+      "input": "1.030927836",
+      "output": "3.092783506"
+    },
+    "reasoning": null,
+    "streaming": true,
+    "tools": true
+  },
+  {
+    "context_length": 262144,
+    "id": "qwen-4-35b-a3b-uncensored",
+    "input_modalities": [
+      "text"
+    ],
+    "max_output_tokens": 32768,
+    "name": "Qwen 4 35B A3B Uncensored",
+    "pricing": {
+      "cached_input": "0.017488344",
+      "input": "0.174883412",
+      "output": "1.049300468"
+    },
+    "reasoning": null,
+    "streaming": true,
+    "tools": true
+  },
+  {
+    "context_length": 262144,
+    "id": "qwen3-235b-a22b-instruct-2507",
+    "input_modalities": [
+      "text"
+    ],
+    "max_output_tokens": 4096,
+    "name": "Qwen 3 235B A22B Instruct 2507",
+    "pricing": {
+      "cached_input": null,
+      "input": "0.1425",
+      "output": "0.7125"
+    },
+    "reasoning": null,
+    "streaming": true,
+    "tools": true
+  },
+  {
+    "context_length": 131072,
+    "id": "qwen3-235b-a22b-thinking-2507",
+    "input_modalities": [
+      "text"
+    ],
+    "max_output_tokens": 4096,
+    "name": "Qwen 3 235B A22B Thinking 2507",
+    "pricing": {
+      "cached_input": null,
+      "input": "0.49966689",
+      "output": "3.325"
+    },
+    "reasoning": null,
+    "streaming": true,
+    "tools": true
+  },
+  {
+    "context_length": 262144,
+    "id": "qwen3-5-35b-a3b",
+    "input_modalities": [
+      "text",
+      "image"
+    ],
+    "max_output_tokens": 4096,
+    "name": "Qwen 3.5 35B A3B",
+    "pricing": {
+      "cached_input": "0.093750003",
+      "input": "0.15",
+      "output": "0.95"
+    },
+    "reasoning": null,
+    "streaming": true,
+    "tools": false
+  },
+  {
+    "context_length": 262144,
+    "id": "qwen3-5-397b-a17b",
+    "input_modalities": [
+      "text",
+      "image"
+    ],
+    "max_output_tokens": 4096,
+    "name": "Qwen 3.5 397B",
+    "pricing": {
+      "cached_input": null,
+      "input": "0.7125",
+      "output": "4.275"
+    },
+    "reasoning": null,
+    "streaming": true,
+    "tools": true
+  },
+  {
+    "context_length": 262144,
+    "id": "qwen3-6-27b",
+    "input_modalities": [
+      "text"
+    ],
+    "max_output_tokens": 4096,
+    "name": "Qwen 3.6 27B",
+    "pricing": {
+      "cached_input": null,
+      "input": "0.30875",
+      "output": "3.0875"
+    },
+    "reasoning": null,
+    "streaming": true,
+    "tools": true
+  },
+  {
+    "context_length": 262144,
+    "id": "qwen3-6-35b-a3b",
+    "input_modalities": [
+      "text"
+    ],
+    "max_output_tokens": 4096,
+    "name": "Qwen 3.6 35B A3B",
+    "pricing": {
+      "cached_input": null,
+      "input": "0.095",
+      "output": "0.95"
+    },
+    "reasoning": null,
+    "streaming": true,
+    "tools": true
+  },
+  {
+    "context_length": 262144,
+    "id": "qwen3-next-80b",
+    "input_modalities": [
+      "text"
+    ],
+    "max_output_tokens": 4096,
+    "name": "Qwen 3 Next 80b",
+    "pricing": {
+      "cached_input": null,
+      "input": "0.3325",
+      "output": "1.805"
+    },
+    "reasoning": null,
+    "streaming": true,
+    "tools": true
+  },
+  {
+    "context_length": 262144,
+    "id": "seed-2-1-turbo",
+    "input_modalities": [
+      "text",
+      "image"
+    ],
+    "max_output_tokens": 4096,
+    "name": "Seed 2.1 Turbo",
+    "pricing": {
+      "cached_input": "0.558035715",
+      "input": "0.59375",
+      "output": "2.96875"
+    },
+    "reasoning": null,
+    "streaming": true,
+    "tools": true
+  },
+  {
+    "context_length": 1000000,
+    "id": "xiaomi-mimo-v2-6-flash-rl",
+    "input_modalities": [
+      "text"
+    ],
+    "max_output_tokens": 65536,
+    "name": "MiMo V2.6 Flash RL",
+    "pricing": {
+      "cached_input": "0.004663559",
+      "input": "0.233177883",
+      "output": "0.466355764"
+    },
+    "reasoning": true,
+    "streaming": true,
+    "tools": false
+  },
+  {
+    "context_length": 1048576,
+    "id": "z-ai-glm-5-3",
+    "input_modalities": [
+      "text"
+    ],
+    "max_output_tokens": 4096,
+    "name": "GLM 5.3",
+    "pricing": {
+      "cached_input": "0.134020619",
+      "input": "0.721649485",
+      "output": "2.268041238"
+    },
+    "reasoning": null,
+    "streaming": true,
+    "tools": true
+  },
+  {
+    "context_length": 1048576,
+    "id": "z-ai-glm-5-3-flash",
+    "input_modalities": [
+      "text",
+      "image"
+    ],
+    "max_output_tokens": 4096,
+    "name": "GLM 5.3 Flash",
+    "pricing": {
+      "cached_input": "0.0285",
+      "input": "0.15",
+      "output": "0.50"
+    },
+    "reasoning": null,
+    "streaming": true,
+    "tools": true
+  },
+  {
+    "context_length": 202800,
+    "id": "z-ai-glm-5v-turbo",
+    "input_modalities": [
+      "text",
+      "image"
+    ],
+    "max_output_tokens": 4096,
+    "name": "GLM 5V Turbo",
+    "pricing": {
+      "cached_input": "0.285",
+      "input": "1.425",
+      "output": "4.75"
+    },
+    "reasoning": null,
+    "streaming": true,
+    "tools": true
+  },
+  {
+    "context_length": 131072,
+    "id": "zai-org-glm-4-7",
+    "input_modalities": [
+      "text"
+    ],
+    "max_output_tokens": 4096,
+    "name": "GLM 4.7",
+    "pricing": {
+      "cached_input": "0.292968752",
+      "input": "0.38",
+      "output": "1.75"
+    },
+    "reasoning": null,
+    "streaming": true,
+    "tools": true
+  },
+  {
+    "context_length": 198000,
+    "id": "zai-org-glm-5",
+    "input_modalities": [
+      "text"
+    ],
+    "max_output_tokens": 4096,
+    "name": "GLM 5",
+    "pricing": {
+      "cached_input": "1.748834113",
+      "input": "1.748834113",
+      "output": "5.596269156"
+    },
+    "reasoning": null,
+    "streaming": true,
+    "tools": true
+  },
+  {
+    "context_length": 202752,
+    "id": "zai-org-glm-5-1",
+    "input_modalities": [
+      "text"
+    ],
+    "max_output_tokens": 4096,
+    "name": "GLM 5.1",
+    "pricing": {
+      "cached_input": "0.297546637",
+      "input": "1.643904065",
+      "output": "5.159060628"
+    },
+    "reasoning": null,
+    "streaming": true,
+    "tools": true
+  }
+]
