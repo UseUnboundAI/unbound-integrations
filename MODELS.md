@@ -12,7 +12,7 @@ Retail prices in USD per million tokens. Use the ID in your client. Reserve spac
 | DeepSeek V4.1 Flash | `deepseek-v4-1-flash` | 262,144 | 4,096 | Yes | Yes | 0.30 | 0.009375 | 1.20 |
 | DeepSeek V4.1 Flash 1017 Abliterated | `deepseek-v4-1-flash-1017-abliterated` | 512,000 | 128,000 | Yes | No | 0.35625 | 0.019237177 | 1.425 |
 | DeepSeek V4.1 Flash 1017 Uncensored | `deepseek-v4-1-flash-1017-uncensored` | 1,048,576 | 4,096 | Yes | Yes | 0.33 | 0.0078375 | 1.32 |
-| DeepSeek V4.1 Flash 1214 | `deepseek-v4-1-flash-1214` | 1,048,576 | 131,072 | Yes | Yes | 0.19329897 | 0.007125 | 0.57 |
+| DeepSeek V4.1 Flash 1214 | `deepseek-v4-1-flash-1214` | 1,048,576 | 131,072 | Yes | Yes | 0.257731959 | 0.007125 | 0.57 |
 | DeepSeek V4.1 Flash 1214 Uncensored | `deepseek-v4-1-flash-1214-uncensored` | 1,000,000 | 131,072 | Yes | Yes | 0.378 | - | 1.512 |
 | DeepSeek V4 Flash 0731 | `deepseek-v4-flash-0731` | 1,048,576 | 4,096 | Yes | No | 0.1235 | 0.0266 | 0.247 |
 | DeepSeek V4 Pro | `deepseek-v4-pro` | 1,048,576 | 4,096 | Yes | No | 1.5675 | 0.33 | 3.13595 |
