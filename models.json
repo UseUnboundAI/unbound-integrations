@@ -235,9 +235,9 @@
     "max_output_tokens": 4096,
     "name": "DeepSeek V4 Pro 0813",
     "pricing": {
-      "cached_input": "0.014175259",
-      "input": "0.425257733",
-      "output": "1.275773197"
+      "cached_input": "0.059536084",
+      "input": "1.786082476",
+      "output": "5.358247424"
     },
     "reasoning": null,
     "streaming": true,
@@ -253,9 +253,9 @@
     "max_output_tokens": 8192,
     "name": "Gemini 3.1 Pro Preview",
     "pricing": {
-      "cached_input": "0.141752578",
-      "input": "1.417525775",
-      "output": "8.50515464"
+      "cached_input": "0.257731959",
+      "input": "2.577319589",
+      "output": "15.463917526"
     },
     "reasoning": null,
     "streaming": true,
@@ -289,9 +289,9 @@
     "max_output_tokens": 8192,
     "name": "Gemini 3.6 Flash",
     "pricing": {
-      "cached_input": "0.053157218",
-      "input": "0.531572166",
-      "output": "2.657860826"
+      "cached_input": "0.096649485",
+      "input": "0.966494846",
+      "output": "4.832474228"
     },
     "reasoning": null,
     "streaming": true,
@@ -307,9 +307,9 @@
     "max_output_tokens": 8192,
     "name": "Gemini 4 Carbon",
     "pricing": {
-      "cached_input": "0.141752578",
-      "input": "2.835051548",
-      "output": "14.175257733"
+      "cached_input": "0.257731959",
+      "input": "5.154639177",
+      "output": "25.773195877"
     },
     "reasoning": null,
     "streaming": true,
@@ -450,9 +450,9 @@
     "max_output_tokens": 4096,
     "name": "Kimi K3.1 Pro",
     "pricing": {
-      "cached_input": "0.103092785",
-      "input": "1.030927836",
-      "output": "5.154639177"
+      "cached_input": "0.180412372",
+      "input": "1.804123712",
+      "output": "9.020618558"
     },
     "reasoning": null,
     "streaming": true,
@@ -869,9 +869,9 @@
     "max_output_tokens": 4096,
     "name": "Qwen 3.8 Max",
     "pricing": {
-      "cached_input": "0.12886598",
-      "input": "1.030927836",
-      "output": "3.092783506"
+      "cached_input": "0.278737115",
+      "input": "2.232603093",
+      "output": "6.699162372"
     },
     "reasoning": null,
     "streaming": true,
