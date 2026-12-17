@@ -28,13 +28,14 @@ Retail prices in USD per million tokens. Use the ID in your client. Reserve spac
 | Google Gemma 4 31B Instruct | `google-gemma-4-31b-it` | 114,688 | 4,096 | Yes | Yes | 0.114 | 0.0475 | 0.3515625 |
 | Grok 4.20 Multi-Agent | `grok-4-20-multi-agent` | 200,000 | 8,192 | No | Yes | 1.395089287 | 0.223214287 | 2.790178573 |
 | Kimi K2.7 Code | `kimi-k2-7-code` | 262,144 | 8,192 | Yes | Yes | 0.999333778 | 0.199866757 | 4.996668889 |
-| Kimi K3 | `kimi-k3` | 1,048,576 | 4,096 | Yes | Yes | 1.546391753 | 0.154639177 | 7.731958764 |
+| Kimi K3 | `kimi-k3` | 1,048,576 | 4,096 | Yes | Yes | 0.37345361 | 0.246262888 | 20.296391753 |
 | Kimi K3.1 Pro | `kimi-k3-1-pro` | 1,048,576 | 4,096 | Yes | Yes | 1.030927836 | 0.103092785 | 5.154639177 |
 | Kimi K3.1 Pro Abliterated | `kimi-k3-1-pro-abliterated` | 1,040,384 | 131,072 | Yes | No | 1.84275 | 0.184275 | 3.6855 |
 | Kimi K3.1 Pro Abliterated Vision | `kimi-k3-1-pro-abliterated-vision` | 980,000 | 131,072 | Yes | Yes | 1.9845 | 0.19845 | 3.969 |
 | Kimi K3.1 Pro Highspeed | `kimi-k3-1-pro-highspeed` | 1,048,576 | 4,096 | Yes | Yes | 4.75 | 0.375 | 23.75 |
 | Llama 3.2 3B | `llama-3-2-3b` | 131,072 | 4,096 | No | No | 0.1425 | - | 0.57 |
 | Llama 3.3 70B | `llama-3-3-70b` | 131,072 | 4,096 | Yes | No | 0.665 | - | 2.66 |
+| MiniMax M4 | `minimax-m4` | 1,000,000 | 131,072 | Yes | Yes | 0.95 | 0.059375 | 3.68125 |
 | Muse Spark Open | `muse-spark-open` | 1,048,576 | 4,096 | Yes | Yes | 1.484375 | 0.178125 | 5.046875 |
 | Muse Wonder | `muse-wonder` | 1,048,576 | 4,096 | Yes | Yes | 4.75 | 0.2375 | 23.75 |
 | NVIDIA Nemotron 3.5 Super VL 120B | `nvidia-nemotron-3-5-super-vl-120b-a12b` | 262,144 | 4,096 | No | Yes | 0.20 | 0.043945314 | 0.475 |
@@ -63,8 +64,9 @@ Retail prices in USD per million tokens. Use the ID in your client. Reserve spac
 | Qwen 3 Next 80b | `qwen3-next-80b` | 262,144 | 4,096 | Yes | No | 0.3325 | - | 1.805 |
 | Seed 2.1 Turbo | `seed-2-1-turbo` | 262,144 | 4,096 | Yes | Yes | 0.59375 | 0.558035715 | 2.96875 |
 | MiMo V2.6 Flash RL | `xiaomi-mimo-v2-6-flash-rl` | 1,000,000 | 65,536 | No | No | 0.233177883 | 0.004663559 | 0.466355764 |
-| GLM 5.3 | `z-ai-glm-5-3` | 1,048,576 | 4,096 | Yes | No | 0.721649485 | 0.134020619 | 2.268041238 |
+| GLM 5.3 | `z-ai-glm-5-3` | 1,048,576 | 4,096 | Yes | No | 0.106894331 | 0.093228096 | 6.494845362 |
 | GLM 5.3 Flash | `z-ai-glm-5-3-flash` | 1,048,576 | 4,096 | Yes | Yes | 0.15 | 0.0285 | 0.50 |
+| GLM-5.4 | `z-ai-glm-5-4` | 1,000,000 | 128,000 | Yes | Yes | 1.33 | 0.247 | 4.18 |
 | GLM 5V Turbo | `z-ai-glm-5v-turbo` | 202,800 | 4,096 | Yes | Yes | 1.425 | 0.285 | 4.75 |
 | GLM 4.7 | `zai-org-glm-4-7` | 131,072 | 4,096 | Yes | No | 0.38 | 0.292968752 | 1.75 |
 | GLM 5 | `zai-org-glm-5` | 198,000 | 4,096 | Yes | No | 1.748834113 | 1.748834113 | 5.596269156 |

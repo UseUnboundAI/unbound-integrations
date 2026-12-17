@@ -124,6 +124,10 @@ export default [
     "label": "Llama 3.3 70B"
   },
   {
+    "id": "minimax-m4",
+    "label": "MiniMax M4"
+  },
+  {
     "id": "muse-spark-open",
     "label": "Muse Spark Open"
   },
@@ -242,6 +246,10 @@ export default [
   {
     "id": "z-ai-glm-5-3-flash",
     "label": "GLM 5.3 Flash"
+  },
+  {
+    "id": "z-ai-glm-5-4",
+    "label": "GLM-5.4"
   },
   {
     "id": "z-ai-glm-5v-turbo",

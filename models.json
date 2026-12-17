@@ -432,9 +432,9 @@
     "max_output_tokens": 4096,
     "name": "Kimi K3",
     "pricing": {
-      "cached_input": "0.154639177",
-      "input": "1.546391753",
-      "output": "7.731958764"
+      "cached_input": "0.246262888",
+      "input": "0.37345361",
+      "output": "20.296391753"
     },
     "reasoning": null,
     "streaming": true,
@@ -542,6 +542,24 @@
       "output": "2.66"
     },
     "reasoning": null,
+    "streaming": true,
+    "tools": true
+  },
+  {
+    "context_length": 1000000,
+    "id": "minimax-m4",
+    "input_modalities": [
+      "text",
+      "image"
+    ],
+    "max_output_tokens": 131072,
+    "name": "MiniMax M4",
+    "pricing": {
+      "cached_input": "0.059375",
+      "input": "0.95",
+      "output": "3.68125"
+    },
+    "reasoning": true,
     "streaming": true,
     "tools": true
   },
@@ -1041,9 +1059,9 @@
     "max_output_tokens": 4096,
     "name": "GLM 5.3",
     "pricing": {
-      "cached_input": "0.134020619",
-      "input": "0.721649485",
-      "output": "2.268041238"
+      "cached_input": "0.093228096",
+      "input": "0.106894331",
+      "output": "6.494845362"
     },
     "reasoning": null,
     "streaming": true,
@@ -1064,6 +1082,24 @@
       "output": "0.50"
     },
     "reasoning": null,
+    "streaming": true,
+    "tools": true
+  },
+  {
+    "context_length": 1000000,
+    "id": "z-ai-glm-5-4",
+    "input_modalities": [
+      "text",
+      "image"
+    ],
+    "max_output_tokens": 128000,
+    "name": "GLM-5.4",
+    "pricing": {
+      "cached_input": "0.247",
+      "input": "1.33",
+      "output": "4.18"
+    },
+    "reasoning": true,
     "streaming": true,
     "tools": true
   },
