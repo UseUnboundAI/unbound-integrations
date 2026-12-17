@@ -5,6 +5,7 @@ Retail prices in USD per million tokens. Use the ID in your client. Reserve spac
 | Model | ID | Context | Max output | Tools | Vision | Input | Cached input | Output |
 |---|---|---:|---:|:---:|:---:|---:|---:|---:|
 | Abliterated Large Flash | `abliteration-abliterated-model-large-flash` | 1,048,576 | 4,096 | Yes | Yes | 1.1875 | 0.11875 | 2.375 |
+| Abliterated Large Flash v2 | `abliteration-abliterated-model-large-flash-v2` | 1,048,576 | 262,144 | Yes | Yes | 1.1875 | 0.11875 | 2.375 |
 | Aion 3.0 | `aion-labs-aion-3-0` | 131,072 | 4,096 | Yes | No | 3.5625 | 0.890625 | 7.125 |
 | Aion 3.0 Mini | `aion-labs-aion-3-0-mini` | 131,072 | 4,096 | Yes | No | 0.83125 | 0.21375 | 1.6625 |
 | Aion 3.5 | `aion-labs-aion-3-5` | 262,144 | 4,096 | Yes | No | 3.5625 | 0.890625 | 7.125 |

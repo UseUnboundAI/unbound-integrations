@@ -24,6 +24,26 @@
       "litellm_params": {
         "api_base": "https://api.useunbound.ai/v1",
         "api_key": "os.environ/UNBOUND_API_KEY",
+        "input_cost_per_token": 1.1875e-06,
+        "model": "openai/abliteration-abliterated-model-large-flash-v2",
+        "output_cost_per_token": 2.375e-06
+      },
+      "model_info": {
+        "cache_read_input_token_cost": 1.1875e-07,
+        "input_cost_per_token": 1.1875e-06,
+        "max_input_tokens": 1048576,
+        "max_output_tokens": 262144,
+        "mode": "chat",
+        "output_cost_per_token": 2.375e-06,
+        "supports_function_calling": true,
+        "supports_vision": true
+      },
+      "model_name": "unbound/abliteration-abliterated-model-large-flash-v2"
+    },
+    {
+      "litellm_params": {
+        "api_base": "https://api.useunbound.ai/v1",
+        "api_key": "os.environ/UNBOUND_API_KEY",
         "input_cost_per_token": 3.5625e-06,
         "model": "openai/aion-labs-aion-3-0",
         "output_cost_per_token": 7.125e-06

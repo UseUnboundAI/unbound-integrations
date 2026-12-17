@@ -18,6 +18,24 @@
     "tools": true
   },
   {
+    "context_length": 1048576,
+    "id": "abliteration-abliterated-model-large-flash-v2",
+    "input_modalities": [
+      "text",
+      "image"
+    ],
+    "max_output_tokens": 262144,
+    "name": "Abliterated Large Flash v2",
+    "pricing": {
+      "cached_input": "0.11875",
+      "input": "1.1875",
+      "output": "2.375"
+    },
+    "reasoning": null,
+    "streaming": true,
+    "tools": true
+  },
+  {
     "context_length": 131072,
     "id": "aion-labs-aion-3-0",
     "input_modalities": [

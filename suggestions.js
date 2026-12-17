@@ -4,6 +4,10 @@ export default [
     "label": "Abliterated Large Flash"
   },
   {
+    "id": "abliteration-abliterated-model-large-flash-v2",
+    "label": "Abliterated Large Flash v2"
+  },
+  {
     "id": "aion-labs-aion-3-0",
     "label": "Aion 3.0"
   },
