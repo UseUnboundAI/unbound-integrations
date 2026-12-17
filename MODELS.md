@@ -17,7 +17,7 @@ Retail prices in USD per million tokens. Use the ID in your client. Reserve spac
 | DeepSeek V4.1 Flash 1214 Uncensored | `deepseek-v4-1-flash-1214-uncensored` | 1,000,000 | 131,072 | Yes | Yes | 0.378 | - | 1.512 |
 | DeepSeek V4 Flash 0731 | `deepseek-v4-flash-0731` | 1,048,576 | 4,096 | Yes | No | 0.1235 | 0.0266 | 0.247 |
 | DeepSeek V4 Pro | `deepseek-v4-pro` | 1,048,576 | 4,096 | Yes | No | 1.5675 | 0.33 | 3.13595 |
-| DeepSeek V4 Pro 0813 | `deepseek-v4-pro-0813` | 1,048,576 | 4,096 | Yes | No | 1.582191782 | 0.052739727 | 4.746575344 |
+| DeepSeek V4 Pro 0813 | `deepseek-v4-pro-0813` | 1,048,576 | 4,096 | Yes | No | 0.425257733 | 0.014175259 | 1.275773197 |
 | Gemini 3.1 Pro Preview | `gemini-3-1-pro-preview` | 200,000 | 8,192 | Yes | Yes | 1.417525775 | 0.141752578 | 8.50515464 |
 | Gemini 3.5 Flash-Lite | `gemini-3-5-flash-lite` | 1,048,576 | 8,192 | Yes | Yes | 0.35625 | 0.035625 | 2.96875 |
 | Gemini 3.6 Flash | `gemini-3-6-flash` | 1,048,576 | 8,192 | Yes | Yes | 0.531572166 | 0.053157218 | 2.657860826 |

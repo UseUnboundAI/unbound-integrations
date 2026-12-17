@@ -263,17 +263,17 @@
       "litellm_params": {
         "api_base": "https://api.useunbound.ai/v1",
         "api_key": "os.environ/UNBOUND_API_KEY",
-        "input_cost_per_token": 1.582191782e-06,
+        "input_cost_per_token": 4.25257733e-07,
         "model": "openai/deepseek-v4-pro-0813",
-        "output_cost_per_token": 4.746575344e-06
+        "output_cost_per_token": 1.275773197e-06
       },
       "model_info": {
-        "cache_read_input_token_cost": 5.2739727e-08,
-        "input_cost_per_token": 1.582191782e-06,
+        "cache_read_input_token_cost": 1.4175259e-08,
+        "input_cost_per_token": 4.25257733e-07,
         "max_input_tokens": 1048576,
         "max_output_tokens": 4096,
         "mode": "chat",
-        "output_cost_per_token": 4.746575344e-06,
+        "output_cost_per_token": 1.275773197e-06,
         "supports_function_calling": true,
         "supports_vision": false
       },

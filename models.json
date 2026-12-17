@@ -235,9 +235,9 @@
     "max_output_tokens": 4096,
     "name": "DeepSeek V4 Pro 0813",
     "pricing": {
-      "cached_input": "0.052739727",
-      "input": "1.582191782",
-      "output": "4.746575344"
+      "cached_input": "0.014175259",
+      "input": "0.425257733",
+      "output": "1.275773197"
     },
     "reasoning": null,
     "streaming": true,
