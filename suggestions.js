@@ -24,8 +24,36 @@ export default [
     "label": "Aion 3.5 Mini"
   },
   {
+    "id": "arlen-1",
+    "label": "Arlen"
+  },
+  {
+    "id": "claude-fable-5-2",
+    "label": "Claude Fable 5.2"
+  },
+  {
+    "id": "claude-opus-5-5",
+    "label": "Claude Opus 5.5"
+  },
+  {
+    "id": "claude-opus-5-6",
+    "label": "Claude Opus 5.6"
+  },
+  {
+    "id": "claude-sonnet-5-5",
+    "label": "Claude Sonnet 5.5"
+  },
+  {
+    "id": "claude-sonnet-5-6",
+    "label": "Claude Sonnet 5.6"
+  },
+  {
     "id": "deepseek-v4-1-flash",
     "label": "DeepSeek V4.1 Flash"
+  },
+  {
+    "id": "deepseek-v4-1-flash-1017",
+    "label": "DeepSeek v4.1 Flash (1017)"
   },
   {
     "id": "deepseek-v4-1-flash-1017-abliterated",
@@ -38,6 +66,18 @@ export default [
   {
     "id": "deepseek-v4-1-flash-1214",
     "label": "DeepSeek V4.1 Flash 1214"
+  },
+  {
+    "id": "deepseek-v4-1-flash-1214-abliterated-fp8",
+    "label": "DeepSeek V4.1 Flash 1214 Abliterated FP8"
+  },
+  {
+    "id": "deepseek-v4-1-flash-1214-fast-abliterated-fp8",
+    "label": "DeepSeek V4.1 Flash 1214 Fast Abliterated FP8"
+  },
+  {
+    "id": "deepseek-v4-1-flash-1214-open-uncensored",
+    "label": "DeepSeek V4.1 Flash 1214 Open Uncensored"
   },
   {
     "id": "deepseek-v4-1-flash-1214-uncensored",
@@ -56,6 +96,14 @@ export default [
     "label": "DeepSeek V4 Pro 0813"
   },
   {
+    "id": "ergo-1-0",
+    "label": "Ergo 1.0"
+  },
+  {
+    "id": "ergo-abliterated",
+    "label": "Ergo Abliterated"
+  },
+  {
     "id": "gemini-3-1-pro-preview",
     "label": "Gemini 3.1 Pro Preview"
   },
@@ -68,16 +116,56 @@ export default [
     "label": "Gemini 3.6 Flash"
   },
   {
+    "id": "gemini-3-8-flash",
+    "label": "Gemini 3.8 Flash"
+  },
+  {
     "id": "gemini-4-carbon",
     "label": "Gemini 4 Carbon"
+  },
+  {
+    "id": "gemini-4-hydrogen",
+    "label": "Gemini 4 Hydrogen"
+  },
+  {
+    "id": "gemini-4-neon",
+    "label": "Gemini 4 Neon"
+  },
+  {
+    "id": "gemini-helium",
+    "label": "Gemini Helium"
+  },
+  {
+    "id": "gemma-4-26b-chimera-x-heretic",
+    "label": "Gemma 4 26B Chimera X Heretic"
+  },
+  {
+    "id": "gemma-4-31b-gembrain-uncensored",
+    "label": "Gemma 4 31B Gembrain Uncensored"
+  },
+  {
+    "id": "glm-5-3-abliterated-nvfp4",
+    "label": "GLM 5.3 Abliterated NVFP4"
+  },
+  {
+    "id": "glm-5-3-flash-abliterated-nvfp4",
+    "label": "GLM 5.3 Flash Abliterated NVFP4"
   },
   {
     "id": "glm-5-3-flash-uncensored",
     "label": "GLM 5.3 Flash Uncensored"
   },
   {
+    "id": "glm-5-3-flash-uncensored-roleplay",
+    "label": "GLM 5.3 Flash Uncensored Roleplay"
+  },
+  {
     "id": "glm-5-3-uncensored",
     "label": "GLM 5.3 Uncensored"
+  },
+  {
+    "id": "glm-5-4-uncensored",
+    "label": "GLM 5.4 Uncensored"
   },
   {
     "id": "google-gemma-4-26b-a4b-it",
@@ -90,6 +178,14 @@ export default [
   {
     "id": "grok-4-20-multi-agent",
     "label": "Grok 4.20 Multi-Agent"
+  },
+  {
+    "id": "grok-4-7",
+    "label": "Grok 4.7"
+  },
+  {
+    "id": "kimi-k2-6",
+    "label": "Kimi K2.6"
   },
   {
     "id": "kimi-k2-7-code",
@@ -116,12 +212,20 @@ export default [
     "label": "Kimi K3.1 Pro Highspeed"
   },
   {
+    "id": "kimi-k3-2-flash",
+    "label": "Kimi K3.2 Flash"
+  },
+  {
     "id": "llama-3-2-3b",
     "label": "Llama 3.2 3B"
   },
   {
     "id": "llama-3-3-70b",
     "label": "Llama 3.3 70B"
+  },
+  {
+    "id": "minimax-m3-1-flash",
+    "label": "MiniMax M3.1 Flash"
   },
   {
     "id": "minimax-m4",
@@ -192,6 +296,18 @@ export default [
     "label": "Qwen 3.8 27B"
   },
   {
+    "id": "qwen-3-8-27b-fable",
+    "label": "Qwen 3.8 27B Fable"
+  },
+  {
+    "id": "qwen-3-8-27b-obliterated",
+    "label": "Qwen 3.8 27B Obliterated"
+  },
+  {
+    "id": "qwen-3-8-27b-queen",
+    "label": "Qwen 3.8 27B Queen"
+  },
+  {
     "id": "qwen-3-8-27b-uncensored",
     "label": "Qwen 3.8 27B Uncensored"
   },
@@ -202,6 +318,14 @@ export default [
   {
     "id": "qwen-4-35b-a3b-uncensored",
     "label": "Qwen 4 35B A3B Uncensored"
+  },
+  {
+    "id": "qwen-4-max",
+    "label": "Qwen 4 Max"
+  },
+  {
+    "id": "qwen-4-uncensored-roleplay",
+    "label": "Qwen 4 Uncensored Roleplay"
   },
   {
     "id": "qwen3-235b-a22b-instruct-2507",
@@ -236,8 +360,16 @@ export default [
     "label": "Seed 2.1 Turbo"
   },
   {
+    "id": "thedrummer-cydonia-24b-v4-1",
+    "label": "Cydonia 24B V4.1"
+  },
+  {
     "id": "xiaomi-mimo-v2-6-flash-rl",
     "label": "MiMo V2.6 Flash RL"
+  },
+  {
+    "id": "xiaomi-mimo-v2-6-flash-uncensored",
+    "label": "MiMo V2.6 Flash Uncensored"
   },
   {
     "id": "z-ai-glm-5-3",
@@ -266,5 +398,9 @@ export default [
   {
     "id": "zai-org-glm-5-1",
     "label": "GLM 5.1"
+  },
+  {
+    "id": "zai-org-glm-5-2",
+    "label": "GLM 5.2"
   }
 ];

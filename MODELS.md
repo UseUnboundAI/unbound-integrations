@@ -4,70 +4,104 @@ Retail prices in USD per million tokens. Use the ID in your client. Reserve spac
 
 | Model | ID | Context | Max output | Tools | Vision | Input | Cached input | Output |
 |---|---|---:|---:|:---:|:---:|---:|---:|---:|
-| Abliterated Large Flash | `abliteration-abliterated-model-large-flash` | 1,048,576 | 4,096 | Yes | Yes | 1.1875 | 0.11875 | 2.375 |
+| Abliterated Large Flash | `abliteration-abliterated-model-large-flash` | 1,048,576 | 262,144 | Yes | Yes | 1.1875 | 0.11875 | 2.375 |
 | Abliterated Large Flash v2 | `abliteration-abliterated-model-large-flash-v2` | 1,048,576 | 262,144 | Yes | Yes | 1.1875 | 0.11875 | 2.375 |
-| Aion 3.0 | `aion-labs-aion-3-0` | 131,072 | 4,096 | Yes | No | 3.5625 | 0.890625 | 7.125 |
-| Aion 3.0 Mini | `aion-labs-aion-3-0-mini` | 131,072 | 4,096 | Yes | No | 0.83125 | 0.21375 | 1.6625 |
-| Aion 3.5 | `aion-labs-aion-3-5` | 262,144 | 4,096 | Yes | No | 3.5625 | 0.890625 | 7.125 |
-| Aion 3.5 Mini | `aion-labs-aion-3-5-mini` | 262,144 | 4,096 | Yes | No | 0.83125 | 0.21375 | 1.6625 |
-| DeepSeek V4.1 Flash | `deepseek-v4-1-flash` | 262,144 | 4,096 | Yes | Yes | 0.30 | 0.009375 | 1.20 |
-| DeepSeek V4.1 Flash 1017 Abliterated | `deepseek-v4-1-flash-1017-abliterated` | 512,000 | 128,000 | Yes | No | 0.35625 | 0.019237177 | 1.425 |
-| DeepSeek V4.1 Flash 1017 Uncensored | `deepseek-v4-1-flash-1017-uncensored` | 1,048,576 | 4,096 | Yes | Yes | 0.33 | 0.0078375 | 1.32 |
-| DeepSeek V4.1 Flash 1214 | `deepseek-v4-1-flash-1214` | 1,048,576 | 131,072 | Yes | Yes | 0.257731959 | 0.007125 | 0.57 |
-| DeepSeek V4.1 Flash 1214 Uncensored | `deepseek-v4-1-flash-1214-uncensored` | 1,000,000 | 131,072 | Yes | Yes | 0.378 | - | 1.512 |
-| DeepSeek V4 Flash 0731 | `deepseek-v4-flash-0731` | 1,048,576 | 4,096 | Yes | No | 0.1235 | 0.0266 | 0.247 |
-| DeepSeek V4 Pro | `deepseek-v4-pro` | 1,048,576 | 4,096 | Yes | No | 1.5675 | 0.33 | 3.13595 |
-| DeepSeek V4 Pro 0813 | `deepseek-v4-pro-0813` | 1,048,576 | 4,096 | Yes | No | 0.425257733 | 0.014175259 | 1.275773197 |
-| Gemini 3.1 Pro Preview | `gemini-3-1-pro-preview` | 200,000 | 8,192 | Yes | Yes | 1.417525775 | 0.141752578 | 8.50515464 |
-| Gemini 3.5 Flash-Lite | `gemini-3-5-flash-lite` | 1,048,576 | 8,192 | Yes | Yes | 0.35625 | 0.035625 | 2.96875 |
-| Gemini 3.6 Flash | `gemini-3-6-flash` | 1,048,576 | 8,192 | Yes | Yes | 0.531572166 | 0.053157218 | 2.657860826 |
-| Gemini 4 Carbon | `gemini-4-carbon` | 200,000 | 8,192 | Yes | Yes | 2.835051548 | 0.141752578 | 14.175257733 |
-| GLM 5.3 Flash Uncensored | `glm-5-3-flash-uncensored` | 1,048,576 | 4,096 | Yes | Yes | 0.15675 | 0.0328125 | 0.5225 |
+| Aion 3.0 | `aion-labs-aion-3-0` | 131,072 | 32,768 | Yes | No | 3.5625 | 0.890625 | 7.125 |
+| Aion 3.0 Mini | `aion-labs-aion-3-0-mini` | 131,072 | 32,768 | Yes | No | 0.83125 | 0.21375 | 1.6625 |
+| Aion 3.5 | `aion-labs-aion-3-5` | 262,144 | 32,768 | Yes | No | 3.5625 | 0.890625 | 7.125 |
+| Aion 3.5 Mini | `aion-labs-aion-3-5-mini` | 262,144 | 32,768 | Yes | No | 0.83125 | 0.21375 | 1.6625 |
+| Arlen | `arlen-1` | 1,048,576 | 1,048,576 | Yes | Yes | 3.5625 | 0.35625 | 11.875 |
+| Claude Fable 5.2 | `claude-fable-5-2` | 1,000,000 | 128,000 | Yes | Yes | 7.60 | 0.19 | 38.00 |
+| Claude Opus 5.5 | `claude-opus-5-5` | 1,000,000 | 128,000 | Yes | Yes | 3.80 | 0.19 | 19.00 |
+| Claude Opus 5.6 | `claude-opus-5-6` | 1,000,000 | 128,000 | Yes | Yes | 3.80 | 0.19 | 19.00 |
+| Claude Sonnet 5.5 | `claude-sonnet-5-5` | 1,000,000 | 128,000 | Yes | Yes | 1.90 | 0.095 | 9.50 |
+| Claude Sonnet 5.6 | `claude-sonnet-5-6` | 1,000,000 | 128,000 | Yes | Yes | 1.90 | 0.095 | 9.50 |
+| DeepSeek V4.1 Flash | `deepseek-v4-1-flash` | 1,048,576 | 393,216 | Yes | Yes | 0.285 | 0.009375 | 1.14 |
+| DeepSeek v4.1 Flash (1017) | `deepseek-v4-1-flash-1017` | 1,048,576 | 393,216 | Yes | Yes | 0.209 | - | 0.8455 |
+| DeepSeek V4.1 Flash 1017 Abliterated | `deepseek-v4-1-flash-1017-abliterated` | 512,000 | 131,072 | Yes | No | 0.483247424 | 0.019237177 | 1.932989692 |
+| DeepSeek V4.1 Flash 1017 Uncensored | `deepseek-v4-1-flash-1017-uncensored` | 1,048,576 | 131,072 | Yes | Yes | 0.157 | 0.0078375 | 0.627 |
+| DeepSeek V4.1 Flash 1214 | `deepseek-v4-1-flash-1214` | 1,048,576 | 393,211 | Yes | Yes | 0.1425 | 0.007125 | 0.57 |
+| DeepSeek V4.1 Flash 1214 Abliterated FP8 | `deepseek-v4-1-flash-1214-abliterated-fp8` | 1,048,576 | 131,072 | Yes | Yes | 0.1485 | 0.02565 | 0.513 |
+| DeepSeek V4.1 Flash 1214 Fast Abliterated FP8 | `deepseek-v4-1-flash-1214-fast-abliterated-fp8` | 1,048,576 | 131,072 | Yes | Yes | 0.162 | 0.03375 | 0.6075 |
+| DeepSeek V4.1 Flash 1214 Open Uncensored | `deepseek-v4-1-flash-1214-open-uncensored` | 1,048,576 | 131,072 | Yes | Yes | 0.17 | 0.0269325 | 0.64 |
+| DeepSeek V4.1 Flash 1214 Uncensored | `deepseek-v4-1-flash-1214-uncensored` | 1,048,576 | 256,000 | Yes | Yes | 0.223 | - | 0.891 |
+| DeepSeek V4 Flash 0731 | `deepseek-v4-flash-0731` | 1,048,576 | 235,929 | Yes | No | 0.1235 | 0.0266 | 0.247 |
+| DeepSeek V4 Pro | `deepseek-v4-pro` | 1,048,576 | 384,000 | Yes | No | 1.5675 | 0.33 | 3.13595 |
+| DeepSeek V4 Pro 0813 | `deepseek-v4-pro-0813` | 1,048,576 | 393,216 | Yes | No | 0.425257733 | 0.014175259 | 1.275773197 |
+| Ergo 1.0 | `ergo-1-0` | 1,048,576 | 131,072 | Yes | No | 1.35 | 0.054 | 4.05 |
+| Ergo Abliterated | `ergo-abliterated` | 1,048,576 | 131,072 | Yes | No | 1.56 | 0.467775 | 4.72 |
+| Gemini 3.1 Pro Preview | `gemini-3-1-pro-preview` | 200,000 | 65,536 | Yes | Yes | 1.417525775 | 0.141752578 | 8.50515464 |
+| Gemini 3.5 Flash-Lite | `gemini-3-5-flash-lite` | 1,048,576 | 65,536 | Yes | Yes | 0.35625 | 0.035625 | 2.96875 |
+| Gemini 3.6 Flash | `gemini-3-6-flash` | 1,048,576 | 65,536 | Yes | Yes | 0.531572166 | 0.053157218 | 2.657860826 |
+| Gemini 3.8 Flash | `gemini-3-8-flash` | 1,048,576 | 65,536 | Yes | Yes | 0.890625 | 0.0890625 | 4.453125 |
+| Gemini 4 Carbon | `gemini-4-carbon` | 1,048,576 | 32,768 | Yes | Yes | 2.835051548 | 0.141752578 | 14.175257733 |
+| Gemini 4 Hydrogen | `gemini-4-hydrogen` | 1,048,576 | 65,536 | Yes | Yes | 1.78125 | 0.089062 | 8.90625 |
+| Gemini 4 Neon | `gemini-4-neon` | 1,048,576 | 65,536 | Yes | Yes | 3.5625 | 0.178125 | 17.8125 |
+| Gemini Helium | `gemini-helium` | 1,048,576 | 65,536 | Yes | Yes | 1.188 | 0.0594 | 5.94 |
+| Gemma 4 26B Chimera X Heretic | `gemma-4-26b-chimera-x-heretic` | 262,144 | 32,768 | Yes | Yes | 0.17 | 0.08505 | 0.54 |
+| Gemma 4 31B Gembrain Uncensored | `gemma-4-31b-gembrain-uncensored` | 262,144 | 262,144 | Yes | Yes | 0.255 | - | 0.255 |
+| GLM 5.3 Abliterated NVFP4 | `glm-5-3-abliterated-nvfp4` | 1,048,576 | 131,072 | Yes | No | 1.35 | 0.2025 | 2.70 |
+| GLM 5.3 Flash Abliterated NVFP4 | `glm-5-3-flash-abliterated-nvfp4` | 1,048,576 | 131,072 | Yes | Yes | 0.162 | 0.03375 | 0.675 |
+| GLM 5.3 Flash Uncensored | `glm-5-3-flash-uncensored` | 1,048,576 | 32,768 | Yes | Yes | 0.078375 | 0.015675 | 0.26125 |
+| GLM 5.3 Flash Uncensored Roleplay | `glm-5-3-flash-uncensored-roleplay` | 524,288 | 128,000 | Yes | No | 0.425 | 0.1701 | 1.42 |
 | GLM 5.3 Uncensored | `glm-5-3-uncensored` | 1,048,576 | 131,072 | Yes | No | 0.699533645 | 0.27981346 | 1.661392409 |
-| Google Gemma 4 26B A4B Instruct | `google-gemma-4-26b-a4b-it` | 262,144 | 4,096 | Yes | Yes | 0.1235 | 0.055803573 | 0.446428573 |
-| Google Gemma 4 31B Instruct | `google-gemma-4-31b-it` | 114,688 | 4,096 | Yes | Yes | 0.114 | 0.0475 | 0.3515625 |
-| Grok 4.20 Multi-Agent | `grok-4-20-multi-agent` | 200,000 | 8,192 | No | Yes | 1.395089287 | 0.223214287 | 2.790178573 |
-| Kimi K2.7 Code | `kimi-k2-7-code` | 262,144 | 8,192 | Yes | Yes | 0.999333778 | 0.199866757 | 4.996668889 |
-| Kimi K3 | `kimi-k3` | 1,048,576 | 4,096 | Yes | Yes | 0.37345361 | 0.246262888 | 20.296391753 |
-| Kimi K3.1 Pro | `kimi-k3-1-pro` | 1,048,576 | 4,096 | Yes | Yes | 1.030927836 | 0.103092785 | 5.154639177 |
-| Kimi K3.1 Pro Abliterated | `kimi-k3-1-pro-abliterated` | 1,040,384 | 131,072 | Yes | No | 1.84275 | 0.184275 | 3.6855 |
-| Kimi K3.1 Pro Abliterated Vision | `kimi-k3-1-pro-abliterated-vision` | 980,000 | 131,072 | Yes | Yes | 1.9845 | 0.19845 | 3.969 |
-| Kimi K3.1 Pro Highspeed | `kimi-k3-1-pro-highspeed` | 1,048,576 | 4,096 | Yes | Yes | 4.75 | 0.375 | 23.75 |
-| Llama 3.2 3B | `llama-3-2-3b` | 131,072 | 4,096 | No | No | 0.1425 | - | 0.57 |
-| Llama 3.3 70B | `llama-3-3-70b` | 131,072 | 4,096 | Yes | No | 0.665 | - | 2.66 |
+| GLM 5.4 Uncensored | `glm-5-4-uncensored` | 1,048,576 | 131,072 | Yes | Yes | 1.62 | 0.216 | 2.97 |
+| Google Gemma 4 26B A4B Instruct | `google-gemma-4-26b-a4b-it` | 262,144 | 131,072 | Yes | Yes | 0.1235 | 0.0475 | 0.38 |
+| Google Gemma 4 31B Instruct | `google-gemma-4-31b-it` | 114,688 | 65,536 | Yes | Yes | 0.114 | 0.0475 | 0.3515625 |
+| Grok 4.20 Multi-Agent | `grok-4-20-multi-agent` | 200,000 | 200,000 | No | Yes | 1.395089287 | 0.223214287 | 2.790178573 |
+| Grok 4.7 | `grok-4-7` | 200,000 | 200,000 | Yes | Yes | 2.1565 | 0.5415 | 6.46 |
+| Kimi K2.6 | `kimi-k2-6` | 262,144 | 16,384 | Yes | Yes | 0.75 | 0.16 | 3.325 |
+| Kimi K2.7 Code | `kimi-k2-7-code` | 262,144 | 235,929 | Yes | Yes | 0.999333778 | 0.199866757 | 4.996668889 |
+| Kimi K3 | `kimi-k3` | 1,048,576 | 131,072 | Yes | Yes | 1.546391753 | 0.154639177 | 7.731958764 |
+| Kimi K3.1 Pro | `kimi-k3-1-pro` | 1,048,576 | 1,048,576 | Yes | Yes | 1.030927836 | 0.103092785 | 5.154639177 |
+| Kimi K3.1 Pro Abliterated | `kimi-k3-1-pro-abliterated` | 1,040,384 | 262,144 | Yes | No | 1.84275 | 0.184275 | 3.6855 |
+| Kimi K3.1 Pro Abliterated Vision | `kimi-k3-1-pro-abliterated-vision` | 980,000 | 262,144 | Yes | Yes | 1.9845 | 0.19845 | 3.969 |
+| Kimi K3.1 Pro Highspeed | `kimi-k3-1-pro-highspeed` | 1,048,576 | 1,048,576 | Yes | Yes | 4.75 | 0.375 | 23.75 |
+| Kimi K3.2 Flash | `kimi-k3-2-flash` | 1,048,576 | 1,048,576 | Yes | Yes | 0.285 | 0.0057 | 1.14 |
+| Llama 3.2 3B | `llama-3-2-3b` | 131,072 | 117,964 | No | No | 0.1425 | - | 0.57 |
+| Llama 3.3 70B | `llama-3-3-70b` | 131,072 | 16,384 | Yes | No | 0.665 | - | 2.66 |
+| MiniMax M3.1 Flash | `minimax-m3-1-flash` | 1,000,000 | 943,718 | Yes | Yes | 0.1425 | 0.017812 | 0.57 |
 | MiniMax M4 | `minimax-m4` | 1,000,000 | 131,072 | Yes | Yes | 0.95 | 0.059375 | 3.68125 |
-| Muse Spark Open | `muse-spark-open` | 1,048,576 | 4,096 | Yes | Yes | 1.484375 | 0.178125 | 5.046875 |
-| Muse Wonder | `muse-wonder` | 1,048,576 | 4,096 | Yes | Yes | 4.75 | 0.2375 | 23.75 |
-| NVIDIA Nemotron 3.5 Super VL 120B | `nvidia-nemotron-3-5-super-vl-120b-a12b` | 262,144 | 4,096 | No | Yes | 0.20 | 0.043945314 | 0.475 |
-| NVIDIA Nemotron 3 Nano 30B | `nvidia-nemotron-3-nano-30b-a3b` | 262,144 | 4,096 | No | No | 0.099933379 | - | 0.399733512 |
-| GPT-6 Astra | `openai-gpt-6-astra` | 272,000 | 8,192 | No | No | 3.221649485 | 0.32216495 | 16.108247424 |
-| GPT-6 Luna | `openai-gpt-6-luna` | 272,000 | 8,192 | Yes | No | 0.032216496 | 0.002853883 | 0.142694065 |
-| GPT-6 Sol | `openai-gpt-6-sol` | 272,000 | 8,192 | Yes | No | 0.570776256 | 0.057077627 | 2.853881279 |
-| GPT-6.1 Sol | `openai-gpt-61-sol` | 272,000 | 8,192 | No | No | 0.570776256 | 0.028538814 | 2.853881279 |
-| GPT-6.1 Terra | `openai-gpt-61-terra` | 272,000 | 8,192 | No | No | 0.285388129 | 0.014269408 | 1.42694064 |
-| GPT-6.2 Astra | `openai-gpt-62-astra` | 272,000 | 8,192 | No | No | 2.283105024 | 0.114155252 | 11.415525115 |
-| GPT-6.2 Sol | `openai-gpt-62-sol` | 272,000 | 8,192 | No | No | 0.570776256 | 0.028538814 | 2.853881279 |
-| GPT-6.3 Astra | `openai-gpt-63-astra` | 272,000 | 8,192 | Yes | Yes | 2.283105024 | 0.114155252 | 11.415525115 |
-| Qwen 3.6 Plus Uncensored | `qwen-3-6-plus` | 256,000 | 8,192 | Yes | Yes | 0.59375 | 0.059375 | 3.5625 |
-| Qwen 3.7 Max | `qwen-3-7-max` | 1,000,000 | 4,096 | Yes | No | 2.565 | - | 7.6475 |
-| Qwen 3.7 Plus | `qwen-3-7-plus` | 991,808 | 4,096 | Yes | Yes | 2.498334445 | - | 7.99467022 |
-| Qwen 3.8 27B | `qwen-3-8-27b` | 1,048,576 | 4,096 | Yes | Yes | 0.4275 | - | 3.04 |
-| Qwen 3.8 27B Uncensored | `qwen-3-8-27b-uncensored` | 262,144 | 65,536 | Yes | No | 0.104930048 | 0.052465024 | 2.623251168 |
-| Qwen 3.8 Max | `qwen-3-8-max` | 1,000,000 | 4,096 | Yes | Yes | 1.030927836 | 0.12886598 | 3.092783506 |
+| Muse Spark Open | `muse-spark-open` | 1,048,576 | 65,536 | Yes | Yes | 1.484375 | 0.178125 | 5.046875 |
+| Muse Wonder | `muse-wonder` | 1,048,576 | 943,718 | Yes | Yes | 4.75 | 0.2375 | 23.75 |
+| NVIDIA Nemotron 3.5 Super VL 120B | `nvidia-nemotron-3-5-super-vl-120b-a12b` | 262,144 | 131,072 | No | Yes | 0.20 | 0.038 | 0.475 |
+| NVIDIA Nemotron 3 Nano 30B | `nvidia-nemotron-3-nano-30b-a3b` | 262,144 | 235,929 | No | No | 0.099933379 | - | 0.399733512 |
+| GPT-6 Astra | `openai-gpt-6-astra` | 272,000 | 128,000 | No | No | 3.221649485 | 0.32216495 | 16.108247424 |
+| GPT-6 Luna | `openai-gpt-6-luna` | 272,000 | 128,000 | Yes | No | 0.032216496 | 0.002853883 | 0.142694065 |
+| GPT-6 Sol | `openai-gpt-6-sol` | 272,000 | 128,000 | Yes | No | 0.570776256 | 0.057077627 | 2.853881279 |
+| GPT-6.1 Sol | `openai-gpt-61-sol` | 272,000 | 128,000 | No | No | 0.570776256 | 0.028538814 | 2.853881279 |
+| GPT-6.1 Terra | `openai-gpt-61-terra` | 272,000 | 128,000 | No | No | 0.285388129 | 0.014269408 | 1.42694064 |
+| GPT-6.2 Astra | `openai-gpt-62-astra` | 272,000 | 128,000 | No | No | 2.283105024 | 0.114155252 | 11.415525115 |
+| GPT-6.2 Sol | `openai-gpt-62-sol` | 272,000 | 128,000 | No | No | 0.570776256 | 0.028538814 | 2.853881279 |
+| GPT-6.3 Astra | `openai-gpt-63-astra` | 272,000 | 128,000 | Yes | Yes | 2.283105024 | 0.114155252 | 11.415525115 |
+| Qwen 3.6 Plus Uncensored | `qwen-3-6-plus` | 256,000 | 65,536 | Yes | Yes | 0.59375 | 0.059375 | 3.5625 |
+| Qwen 3.7 Max | `qwen-3-7-max` | 1,000,000 | 131,072 | Yes | No | 2.565 | - | 7.6475 |
+| Qwen 3.7 Plus | `qwen-3-7-plus` | 991,808 | 65,536 | Yes | Yes | 0.475 | - | 1.90 |
+| Qwen 3.8 27B | `qwen-3-8-27b` | 1,048,576 | 65,536 | Yes | Yes | 0.21375 | - | 1.52 |
+| Qwen 3.8 27B Fable | `qwen-3-8-27b-fable` | 1,048,576 | 32,768 | Yes | No | 0.135309279 | 0.06765464 | 0.82 |
+| Qwen 3.8 27B Obliterated | `qwen-3-8-27b-obliterated` | 1,048,576 | 32,768 | Yes | No | 0.28 | 0.25515 | 1.98 |
+| Qwen 3.8 27B Queen | `qwen-3-8-27b-queen` | 1,048,576 | 32,768 | Yes | No | 0.135309279 | 0.06765464 | 0.82 |
+| Qwen 3.8 27B Uncensored | `qwen-3-8-27b-uncensored` | 262,144 | 65,536 | Yes | No | 0.135309279 | 0.06765464 | 2.70618557 |
+| Qwen 3.8 Max | `qwen-3-8-max` | 1,000,000 | 65,536 | Yes | Yes | 1.030927836 | 0.12886598 | 3.092783506 |
 | Qwen 4 35B A3B Uncensored | `qwen-4-35b-a3b-uncensored` | 262,144 | 32,768 | Yes | No | 0.174883412 | 0.017488344 | 1.049300468 |
-| Qwen 3 235B A22B Instruct 2507 | `qwen3-235b-a22b-instruct-2507` | 262,144 | 4,096 | Yes | No | 0.1425 | - | 0.7125 |
+| Qwen 4 Max | `qwen-4-max` | 983,616 | 131,072 | Yes | Yes | 1.78125 | 0.0890625 | 5.34375 |
+| Qwen 4 Uncensored Roleplay | `qwen-4-uncensored-roleplay` | 1,000,000 | 128,000 | Yes | No | 0.355 | 0.0354375 | 2.13 |
+| Qwen 3 235B A22B Instruct 2507 | `qwen3-235b-a22b-instruct-2507` | 262,144 | 16,384 | Yes | No | 0.1425 | - | 0.7125 |
 | Qwen 3 235B A22B Thinking 2507 | `qwen3-235b-a22b-thinking-2507` | 131,072 | 4,096 | Yes | No | 0.49966689 | - | 3.325 |
-| Qwen 3.5 35B A3B | `qwen3-5-35b-a3b` | 262,144 | 4,096 | No | Yes | 0.15 | 0.093750003 | 0.95 |
-| Qwen 3.5 397B | `qwen3-5-397b-a17b` | 262,144 | 4,096 | Yes | Yes | 0.7125 | - | 4.275 |
-| Qwen 3.6 27B | `qwen3-6-27b` | 262,144 | 4,096 | Yes | No | 0.30875 | - | 3.0875 |
-| Qwen 3.6 35B A3B | `qwen3-6-35b-a3b` | 262,144 | 4,096 | Yes | No | 0.095 | - | 0.95 |
-| Qwen 3 Next 80b | `qwen3-next-80b` | 262,144 | 4,096 | Yes | No | 0.3325 | - | 1.805 |
-| Seed 2.1 Turbo | `seed-2-1-turbo` | 262,144 | 4,096 | Yes | Yes | 0.59375 | 0.558035715 | 2.96875 |
-| MiMo V2.6 Flash RL | `xiaomi-mimo-v2-6-flash-rl` | 1,000,000 | 65,536 | No | No | 0.233177883 | 0.004663559 | 0.466355764 |
-| GLM 5.3 | `z-ai-glm-5-3` | 1,048,576 | 4,096 | Yes | No | 0.106894331 | 0.093228096 | 6.494845362 |
-| GLM 5.3 Flash | `z-ai-glm-5-3-flash` | 1,048,576 | 4,096 | Yes | Yes | 0.15 | 0.0285 | 0.50 |
+| Qwen 3.5 35B A3B | `qwen3-5-35b-a3b` | 262,144 | 131,072 | No | Yes | 0.15 | 0.0475 | 0.95 |
+| Qwen 3.5 397B | `qwen3-5-397b-a17b` | 262,144 | 81,920 | Yes | Yes | 0.7125 | - | 4.275 |
+| Qwen 3.6 27B | `qwen3-6-27b` | 262,144 | 65,536 | Yes | No | 0.30875 | - | 3.0875 |
+| Qwen 3.6 35B A3B | `qwen3-6-35b-a3b` | 262,144 | 235,929 | Yes | No | 0.095 | - | 0.95 |
+| Qwen 3 Next 80b | `qwen3-next-80b` | 262,144 | 235,929 | Yes | No | 0.3325 | - | 1.805 |
+| Seed 2.1 Turbo | `seed-2-1-turbo` | 262,144 | 235,929 | Yes | Yes | 0.59375 | 0.558035715 | 2.96875 |
+| Cydonia 24B V4.1 | `thedrummer-cydonia-24b-v4-1` | 131,072 | 117,964 | No | No | 0.405 | 0.2025 | 0.675 |
+| MiMo V2.6 Flash RL | `xiaomi-mimo-v2-6-flash-rl` | 1,000,000 | 131,072 | No | No | 0.233177883 | 0.004663559 | 0.466355764 |
+| MiMo V2.6 Flash Uncensored | `xiaomi-mimo-v2-6-flash-uncensored` | 1,048,576 | 65,536 | Yes | No | 0.675 | 0.269325 | 2.03 |
+| GLM 5.3 | `z-ai-glm-5-3` | 1,048,576 | 131,072 | Yes | No | 0.721649485 | 0.134020619 | 2.268041238 |
+| GLM 5.3 Flash | `z-ai-glm-5-3-flash` | 1,048,576 | 131,072 | Yes | Yes | 0.15 | 0.0285 | 0.50 |
 | GLM-5.4 | `z-ai-glm-5-4` | 1,000,000 | 128,000 | Yes | Yes | 1.33 | 0.247 | 4.18 |
-| GLM 5V Turbo | `z-ai-glm-5v-turbo` | 202,800 | 4,096 | Yes | Yes | 1.425 | 0.285 | 4.75 |
-| GLM 4.7 | `zai-org-glm-4-7` | 131,072 | 4,096 | Yes | No | 0.38 | 0.292968752 | 1.75 |
-| GLM 5 | `zai-org-glm-5` | 198,000 | 4,096 | Yes | No | 1.748834113 | 1.748834113 | 5.596269156 |
-| GLM 5.1 | `zai-org-glm-5-1` | 202,752 | 4,096 | Yes | No | 1.643904065 | 0.297546637 | 5.159060628 |
+| GLM 5V Turbo | `z-ai-glm-5v-turbo` | 202,800 | 131,072 | Yes | Yes | 1.425 | 0.285 | 4.75 |
+| GLM 4.7 | `zai-org-glm-4-7` | 200,000 | 65,535 | Yes | No | 0.38 | 0.292968752 | 1.75 |
+| GLM 5 | `zai-org-glm-5` | 202,752 | 131,072 | Yes | No | 1.748834113 | 1.748834113 | 5.596269156 |
+| GLM 5.1 | `zai-org-glm-5-1` | 202,752 | 65,535 | Yes | No | 1.643904065 | 0.297546637 | 5.159060628 |
+| GLM 5.2 | `zai-org-glm-5-2` | 1,048,576 | 131,072 | Yes | No | 1.33 | 0.247 | 4.18 |
