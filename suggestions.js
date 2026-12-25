@@ -320,6 +320,10 @@ export default [
     "label": "MiniMax M4"
   },
   {
+    "id": "mistral-small-3-2-24b-instruct",
+    "label": "Mistral Small 3.2 24B Instruct"
+  },
+  {
     "id": "muse-spark-open",
     "label": "Muse Spark Open"
   },
@@ -334,6 +338,10 @@ export default [
   {
     "id": "nvidia-nemotron-3-nano-30b-a3b",
     "label": "NVIDIA Nemotron 3 Nano 30B"
+  },
+  {
+    "id": "openai-gpt-4o-2024-11-20",
+    "label": "GPT-4o"
   },
   {
     "id": "openai-gpt-4o-mini-2024-07-18",
@@ -364,6 +372,10 @@ export default [
     "label": "GPT-5.6 Luna"
   },
   {
+    "id": "openai-gpt-56-luna-pro",
+    "label": "GPT-5.6 Luna Pro"
+  },
+  {
     "id": "openai-gpt-56-sol",
     "label": "GPT-5.6 Sol"
   },
@@ -374,6 +386,10 @@ export default [
   {
     "id": "openai-gpt-56-terra",
     "label": "GPT-5.6 Terra"
+  },
+  {
+    "id": "openai-gpt-56-terra-pro",
+    "label": "GPT-5.6 Terra Pro"
   },
   {
     "id": "openai-gpt-6-astra",
@@ -456,6 +472,10 @@ export default [
     "label": "Qwen 3.8 Max"
   },
   {
+    "id": "qwen-4-35b-a3b",
+    "label": "Qwen 4 35B A3B"
+  },
+  {
     "id": "qwen-4-35b-a3b-uncensored",
     "label": "Qwen 4 35B A3B Uncensored"
   },
@@ -494,6 +514,10 @@ export default [
   {
     "id": "qwen3-next-80b",
     "label": "Qwen 3 Next 80b"
+  },
+  {
+    "id": "qwen3-vl-30b-a3b",
+    "label": "Qwen3 VL 30B A3B"
   },
   {
     "id": "seed-2-1-turbo",

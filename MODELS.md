@@ -70,7 +70,7 @@ Retail prices in USD per million tokens. Use the ID in your client. Reserve spac
 | Grok 4.7 | `grok-4-7` | 192,000 | 192,000 | Yes | Yes | 2.1565 | 0.5415 | 6.46 |
 | Tencent HY4 | `hy4` | 1,048,576 | 65,536 | Yes | Yes | 0.990375 | 0.049875 | 2.9699375 |
 | Inkling 2 Mini | `inkling-2-mini` | 1,048,576 | 65,536 | Yes | Yes | 0.114 | 0.0228 | 0.475 |
-| Kimi K2.6 | `kimi-k2-6` | 262,144 | 16,384 | Yes | Yes | 0.75 | 0.16 | 3.325 |
+| Kimi K2.6 | `kimi-k2-6` | 262,144 | 65,536 | Yes | Yes | 0.75 | 0.16 | 3.325 |
 | Kimi K2.7 Code | `kimi-k2-7-code` | 262,144 | 235,929 | Yes | Yes | 0.999333778 | 0.199866757 | 4.996668889 |
 | Kimi K3 | `kimi-k3` | 1,048,576 | 131,072 | Yes | Yes | 1.546391753 | 0.154639177 | 7.731958764 |
 | Kimi K3.1 Pro | `kimi-k3-1-pro` | 1,048,576 | 1,048,576 | Yes | Yes | 1.030927836 | 0.103092785 | 5.154639177 |
@@ -84,10 +84,12 @@ Retail prices in USD per million tokens. Use the ID in your client. Reserve spac
 | MiniMax M3.1 Flash | `minimax-m3-1-flash` | 1,000,000 | 943,718 | Yes | Yes | 0.1425 | 0.017812 | 0.57 |
 | MiniMax M3 Preview | `minimax-m3-preview` | 200,000 | 128,000 | Yes | No | 0.285 | 0.057 | 1.14 |
 | MiniMax M4 | `minimax-m4` | 1,000,000 | 131,072 | Yes | Yes | 0.95 | 0.059375 | 3.68125 |
+| Mistral Small 3.2 24B Instruct | `mistral-small-3-2-24b-instruct` | 256,000 | 16,384 | Yes | Yes | 0.07425 | 0.07425 | 0.198 |
 | Muse Spark Open | `muse-spark-open` | 1,048,576 | 65,536 | Yes | Yes | 1.484375 | 0.178125 | 5.046875 |
 | Muse Wonder | `muse-wonder` | 1,048,576 | 943,718 | Yes | Yes | 4.75 | 0.2375 | 23.75 |
 | NVIDIA Nemotron 3.5 Super VL 120B | `nvidia-nemotron-3-5-super-vl-120b-a12b` | 262,144 | 131,072 | No | Yes | 0.20 | 0.038 | 0.475 |
 | NVIDIA Nemotron 3 Nano 30B | `nvidia-nemotron-3-nano-30b-a3b` | 262,144 | 235,929 | No | No | 0.099933379 | - | 0.399733512 |
+| GPT-4o | `openai-gpt-4o-2024-11-20` | 128,000 | 16,384 | Yes | Yes | 2.375 | 1.1875 | 9.50 |
 | GPT-4o Mini | `openai-gpt-4o-mini-2024-07-18` | 128,000 | 16,384 | Yes | No | 0.1425 | 0.07125 | 0.57 |
 | GPT-5.2 | `openai-gpt-52` | 256,000 | 128,000 | Yes | No | 1.6625 | 0.16625 | 13.30 |
 | GPT-5.3 Codex | `openai-gpt-53-codex` | 400,000 | 128,000 | Yes | Yes | 1.6625 | 0.16625 | 13.30 |
@@ -95,9 +97,11 @@ Retail prices in USD per million tokens. Use the ID in your client. Reserve spac
 | GPT-5.4 Mini | `openai-gpt-54-mini` | 400,000 | 128,000 | Yes | Yes | 0.7125 | 0.07125 | 4.275 |
 | GPT-5.5 | `openai-gpt-55` | 264,000 | 128,000 | Yes | Yes | 4.75 | 0.475 | 28.50 |
 | GPT-5.6 Luna | `openai-gpt-56-luna` | 264,000 | 128,000 | Yes | Yes | 0.19 | 0.019 | 1.14 |
+| GPT-5.6 Luna Pro | `openai-gpt-56-luna-pro` | 264,000 | 128,000 | Yes | Yes | 0.198 | 0.0198 | 1.188 |
 | GPT-5.6 Sol | `openai-gpt-56-sol` | 264,000 | 128,000 | Yes | Yes | 4.75 | 0.475 | 28.50 |
 | GPT-5.6 Sol Pro | `openai-gpt-56-sol-pro` | 1,050,000 | 128,000 | Yes | Yes | 4.75 | 0.475 | 28.50 |
 | GPT-5.6 Terra | `openai-gpt-56-terra` | 264,000 | 128,000 | Yes | Yes | 1.90 | 0.19 | 11.40 |
+| GPT-5.6 Terra Pro | `openai-gpt-56-terra-pro` | 264,000 | 128,000 | Yes | Yes | 1.98 | 0.198 | 11.88 |
 | GPT-6 Astra | `openai-gpt-6-astra` | 272,000 | 128,000 | No | No | 3.221649485 | 0.32216495 | 16.108247424 |
 | GPT-6 Luna | `openai-gpt-6-luna` | 272,000 | 128,000 | Yes | No | 0.032216496 | 0.002853883 | 0.142694065 |
 | GPT-6 Sol | `openai-gpt-6-sol` | 272,000 | 128,000 | Yes | No | 0.570776256 | 0.057077627 | 2.853881279 |
@@ -118,6 +122,7 @@ Retail prices in USD per million tokens. Use the ID in your client. Reserve spac
 | Qwen 3.8 27B Uncensored | `qwen-3-8-27b-uncensored` | 262,144 | 65,536 | Yes | No | 0.135309279 | 0.06765464 | 2.70618557 |
 | Qwen 3.8 Flash | `qwen-3-8-flash` | 1,000,000 | 131,072 | Yes | Yes | 0.133 | 0.0133 | 0.4655 |
 | Qwen 3.8 Max | `qwen-3-8-max` | 1,000,000 | 65,536 | Yes | Yes | 1.030927836 | 0.12886598 | 3.092783506 |
+| Qwen 4 35B A3B | `qwen-4-35b-a3b` | 1,048,576 | 262,144 | Yes | Yes | 0.038 | 0.038 | 0.285 |
 | Qwen 4 35B A3B Uncensored | `qwen-4-35b-a3b-uncensored` | 262,144 | 32,768 | Yes | No | 0.174883412 | 0.017488344 | 1.049300468 |
 | Qwen 4 Max | `qwen-4-max` | 983,616 | 131,072 | Yes | Yes | 1.78125 | 0.0890625 | 5.34375 |
 | Qwen 4 Uncensored Roleplay | `qwen-4-uncensored-roleplay` | 1,000,000 | 128,000 | Yes | No | 0.355 | 0.0354375 | 2.13 |
@@ -128,6 +133,7 @@ Retail prices in USD per million tokens. Use the ID in your client. Reserve spac
 | Qwen 3.6 27B | `qwen3-6-27b` | 262,144 | 65,536 | Yes | No | 0.30875 | - | 3.0875 |
 | Qwen 3.6 35B A3B | `qwen3-6-35b-a3b` | 262,144 | 235,929 | Yes | No | 0.095 | - | 0.95 |
 | Qwen 3 Next 80b | `qwen3-next-80b` | 262,144 | 235,929 | Yes | No | 0.3325 | - | 1.805 |
+| Qwen3 VL 30B A3B | `qwen3-vl-30b-a3b` | 262,144 | 16,384 | Yes | Yes | 0.2375 | 0.2375 | 0.855 |
 | Seed 2.1 Turbo | `seed-2-1-turbo` | 262,144 | 235,929 | Yes | Yes | 0.59375 | 0.558035715 | 2.96875 |
 | Cydonia 24B V4.1 | `thedrummer-cydonia-24b-v4-1` | 131,072 | 117,964 | No | No | 0.405 | 0.2025 | 0.675 |
 | MiMo V2.6 Flash RL | `xiaomi-mimo-v2-6-flash-rl` | 1,000,000 | 131,072 | No | No | 0.233177883 | 0.004663559 | 0.466355764 |
@@ -137,7 +143,7 @@ Retail prices in USD per million tokens. Use the ID in your client. Reserve spac
 | GLM-5.4 | `z-ai-glm-5-4` | 1,000,000 | 128,000 | Yes | Yes | 1.33 | 0.247 | 4.18 |
 | GLM 5V Turbo | `z-ai-glm-5v-turbo` | 202,800 | 131,072 | Yes | Yes | 1.425 | 0.285 | 4.75 |
 | GLM 4.6 | `zai-org-glm-4-6` | 198,000 | 131,072 | Yes | No | 0.4085 | 0.076 | 1.6625 |
-| GLM 4.7 | `zai-org-glm-4-7` | 200,000 | 65,535 | Yes | No | 0.38 | 0.292968752 | 1.75 |
+| GLM 4.7 | `zai-org-glm-4-7` | 200,000 | 65,536 | Yes | No | 0.38 | 0.292968752 | 1.75 |
 | GLM 5 | `zai-org-glm-5` | 202,752 | 131,072 | Yes | No | 1.748834113 | 1.748834113 | 5.596269156 |
 | GLM 5.1 | `zai-org-glm-5-1` | 202,752 | 65,535 | Yes | No | 1.643904065 | 0.297546637 | 5.159060628 |
 | GLM 5.2 | `zai-org-glm-5-2` | 1,048,576 | 131,072 | Yes | No | 1.33 | 0.247 | 4.18 |

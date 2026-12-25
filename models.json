@@ -1179,7 +1179,7 @@
       "text",
       "image"
     ],
-    "max_output_tokens": 16384,
+    "max_output_tokens": 65536,
     "name": "Kimi K2.6",
     "pricing": {
       "cached_input": "0.16",
@@ -1421,6 +1421,24 @@
     "tools": true
   },
   {
+    "context_length": 256000,
+    "id": "mistral-small-3-2-24b-instruct",
+    "input_modalities": [
+      "text",
+      "image"
+    ],
+    "max_output_tokens": 16384,
+    "name": "Mistral Small 3.2 24B Instruct",
+    "pricing": {
+      "cached_input": "0.07425",
+      "input": "0.07425",
+      "output": "0.198"
+    },
+    "reasoning": false,
+    "streaming": true,
+    "tools": true
+  },
+  {
     "context_length": 1048576,
     "id": "muse-spark-open",
     "input_modalities": [
@@ -1490,6 +1508,24 @@
     "reasoning": null,
     "streaming": true,
     "tools": false
+  },
+  {
+    "context_length": 128000,
+    "id": "openai-gpt-4o-2024-11-20",
+    "input_modalities": [
+      "text",
+      "image"
+    ],
+    "max_output_tokens": 16384,
+    "name": "GPT-4o",
+    "pricing": {
+      "cached_input": "1.1875",
+      "input": "2.375",
+      "output": "9.50"
+    },
+    "reasoning": false,
+    "streaming": true,
+    "tools": true
   },
   {
     "context_length": 128000,
@@ -1617,6 +1653,24 @@
   },
   {
     "context_length": 264000,
+    "id": "openai-gpt-56-luna-pro",
+    "input_modalities": [
+      "text",
+      "image"
+    ],
+    "max_output_tokens": 128000,
+    "name": "GPT-5.6 Luna Pro",
+    "pricing": {
+      "cached_input": "0.0198",
+      "input": "0.198",
+      "output": "1.188"
+    },
+    "reasoning": true,
+    "streaming": true,
+    "tools": true
+  },
+  {
+    "context_length": 264000,
     "id": "openai-gpt-56-sol",
     "input_modalities": [
       "text",
@@ -1664,6 +1718,24 @@
       "cached_input": "0.19",
       "input": "1.90",
       "output": "11.40"
+    },
+    "reasoning": true,
+    "streaming": true,
+    "tools": true
+  },
+  {
+    "context_length": 264000,
+    "id": "openai-gpt-56-terra-pro",
+    "input_modalities": [
+      "text",
+      "image"
+    ],
+    "max_output_tokens": 128000,
+    "name": "GPT-5.6 Terra Pro",
+    "pricing": {
+      "cached_input": "0.198",
+      "input": "1.98",
+      "output": "11.88"
     },
     "reasoning": true,
     "streaming": true,
@@ -2016,6 +2088,24 @@
     "tools": true
   },
   {
+    "context_length": 1048576,
+    "id": "qwen-4-35b-a3b",
+    "input_modalities": [
+      "text",
+      "image"
+    ],
+    "max_output_tokens": 262144,
+    "name": "Qwen 4 35B A3B",
+    "pricing": {
+      "cached_input": "0.038",
+      "input": "0.038",
+      "output": "0.285"
+    },
+    "reasoning": true,
+    "streaming": true,
+    "tools": true
+  },
+  {
     "context_length": 262144,
     "id": "qwen-4-35b-a3b-uncensored",
     "input_modalities": [
@@ -2190,6 +2280,24 @@
   },
   {
     "context_length": 262144,
+    "id": "qwen3-vl-30b-a3b",
+    "input_modalities": [
+      "text",
+      "image"
+    ],
+    "max_output_tokens": 16384,
+    "name": "Qwen3 VL 30B A3B",
+    "pricing": {
+      "cached_input": "0.2375",
+      "input": "0.2375",
+      "output": "0.855"
+    },
+    "reasoning": false,
+    "streaming": true,
+    "tools": true
+  },
+  {
+    "context_length": 262144,
     "id": "seed-2-1-turbo",
     "input_modalities": [
       "text",
@@ -2351,7 +2459,7 @@
     "input_modalities": [
       "text"
     ],
-    "max_output_tokens": 65535,
+    "max_output_tokens": 65536,
     "name": "GLM 4.7",
     "pricing": {
       "cached_input": "0.292968752",
