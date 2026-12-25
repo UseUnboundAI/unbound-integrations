@@ -28,6 +28,14 @@ export default [
     "label": "Arlen"
   },
   {
+    "id": "claude-fable-5",
+    "label": "Claude Fable 5"
+  },
+  {
+    "id": "claude-fable-5-1",
+    "label": "Claude Fable 5.1"
+  },
+  {
     "id": "claude-fable-5-2",
     "label": "Claude Fable 5.2"
   },
@@ -36,12 +44,40 @@ export default [
     "label": "Claude Haiku 5.5"
   },
   {
+    "id": "claude-opus-4-5",
+    "label": "Claude Opus 4.5"
+  },
+  {
+    "id": "claude-opus-4-6",
+    "label": "Claude Opus 4.6"
+  },
+  {
+    "id": "claude-opus-4-7",
+    "label": "Claude Opus 4.7"
+  },
+  {
+    "id": "claude-opus-4-8",
+    "label": "Claude Opus 4.8"
+  },
+  {
+    "id": "claude-opus-5",
+    "label": "Claude Opus 5"
+  },
+  {
     "id": "claude-opus-5-5",
     "label": "Claude Opus 5.5"
   },
   {
     "id": "claude-opus-5-6",
     "label": "Claude Opus 5.6"
+  },
+  {
+    "id": "claude-sonnet-4-6",
+    "label": "Claude Sonnet 4.6"
+  },
+  {
+    "id": "claude-sonnet-5",
+    "label": "Claude Sonnet 5"
   },
   {
     "id": "claude-sonnet-5-5",
@@ -94,6 +130,10 @@ export default [
   {
     "id": "deepseek-v4-flash-0731",
     "label": "DeepSeek V4 Flash 0731"
+  },
+  {
+    "id": "deepseek-v4-flash-0731-fast",
+    "label": "DeepSeek V4 Flash 0731 Fast"
   },
   {
     "id": "deepseek-v4-pro",
@@ -184,6 +224,10 @@ export default [
     "label": "GLM 5.4 Uncensored"
   },
   {
+    "id": "google-gemma-3-27b-it",
+    "label": "Google Gemma 3 27B Instruct"
+  },
+  {
     "id": "google-gemma-4-26b-a4b-it",
     "label": "Google Gemma 4 26B A4B Instruct"
   },
@@ -210,6 +254,10 @@ export default [
   {
     "id": "grok-4-7",
     "label": "Grok 4.7"
+  },
+  {
+    "id": "hy4",
+    "label": "Tencent HY4"
   },
   {
     "id": "inkling-2-mini",
@@ -246,6 +294,10 @@ export default [
   {
     "id": "kimi-k3-2-flash",
     "label": "Kimi K3.2 Flash"
+  },
+  {
+    "id": "kimi-k3-fast-api",
+    "label": "Kimi K3 Fast"
   },
   {
     "id": "llama-3-2-3b",
@@ -288,6 +340,10 @@ export default [
     "label": "GPT-4o Mini"
   },
   {
+    "id": "openai-gpt-52",
+    "label": "GPT-5.2"
+  },
+  {
     "id": "openai-gpt-53-codex",
     "label": "GPT-5.3 Codex"
   },
@@ -310,6 +366,10 @@ export default [
   {
     "id": "openai-gpt-56-sol",
     "label": "GPT-5.6 Sol"
+  },
+  {
+    "id": "openai-gpt-56-sol-pro",
+    "label": "GPT-5.6 Sol Pro"
   },
   {
     "id": "openai-gpt-56-terra",

@@ -123,6 +123,42 @@
   },
   {
     "context_length": 1000000,
+    "id": "claude-fable-5",
+    "input_modalities": [
+      "text",
+      "image"
+    ],
+    "max_output_tokens": 128000,
+    "name": "Claude Fable 5",
+    "pricing": {
+      "cached_input": "0.95",
+      "input": "9.50",
+      "output": "47.50"
+    },
+    "reasoning": true,
+    "streaming": true,
+    "tools": true
+  },
+  {
+    "context_length": 1000000,
+    "id": "claude-fable-5-1",
+    "input_modalities": [
+      "text",
+      "image"
+    ],
+    "max_output_tokens": 128000,
+    "name": "Claude Fable 5.1",
+    "pricing": {
+      "cached_input": "0.2375",
+      "input": "9.50",
+      "output": "47.50"
+    },
+    "reasoning": true,
+    "streaming": true,
+    "tools": true
+  },
+  {
+    "context_length": 1000000,
     "id": "claude-fable-5-2",
     "input_modalities": [
       "text",
@@ -152,6 +188,96 @@
       "cached_input": "0.0095",
       "input": "0.095",
       "output": "0.475"
+    },
+    "reasoning": true,
+    "streaming": true,
+    "tools": true
+  },
+  {
+    "context_length": 198000,
+    "id": "claude-opus-4-5",
+    "input_modalities": [
+      "text",
+      "image"
+    ],
+    "max_output_tokens": 32768,
+    "name": "Claude Opus 4.5",
+    "pricing": {
+      "cached_input": "0.475",
+      "input": "4.75",
+      "output": "23.75"
+    },
+    "reasoning": true,
+    "streaming": true,
+    "tools": true
+  },
+  {
+    "context_length": 1000000,
+    "id": "claude-opus-4-6",
+    "input_modalities": [
+      "text",
+      "image"
+    ],
+    "max_output_tokens": 128000,
+    "name": "Claude Opus 4.6",
+    "pricing": {
+      "cached_input": "0.475",
+      "input": "4.75",
+      "output": "23.75"
+    },
+    "reasoning": true,
+    "streaming": true,
+    "tools": true
+  },
+  {
+    "context_length": 1000000,
+    "id": "claude-opus-4-7",
+    "input_modalities": [
+      "text",
+      "image"
+    ],
+    "max_output_tokens": 128000,
+    "name": "Claude Opus 4.7",
+    "pricing": {
+      "cached_input": "0.475",
+      "input": "4.75",
+      "output": "23.75"
+    },
+    "reasoning": true,
+    "streaming": true,
+    "tools": true
+  },
+  {
+    "context_length": 1000000,
+    "id": "claude-opus-4-8",
+    "input_modalities": [
+      "text",
+      "image"
+    ],
+    "max_output_tokens": 128000,
+    "name": "Claude Opus 4.8",
+    "pricing": {
+      "cached_input": "0.475",
+      "input": "4.75",
+      "output": "23.75"
+    },
+    "reasoning": true,
+    "streaming": true,
+    "tools": true
+  },
+  {
+    "context_length": 1000000,
+    "id": "claude-opus-5",
+    "input_modalities": [
+      "text",
+      "image"
+    ],
+    "max_output_tokens": 128000,
+    "name": "Claude Opus 5",
+    "pricing": {
+      "cached_input": "0.475",
+      "input": "4.75",
+      "output": "23.75"
     },
     "reasoning": true,
     "streaming": true,
@@ -188,6 +314,42 @@
       "cached_input": "0.19",
       "input": "3.80",
       "output": "19.00"
+    },
+    "reasoning": true,
+    "streaming": true,
+    "tools": true
+  },
+  {
+    "context_length": 1000000,
+    "id": "claude-sonnet-4-6",
+    "input_modalities": [
+      "text",
+      "image"
+    ],
+    "max_output_tokens": 128000,
+    "name": "Claude Sonnet 4.6",
+    "pricing": {
+      "cached_input": "0.285",
+      "input": "2.85",
+      "output": "14.25"
+    },
+    "reasoning": true,
+    "streaming": true,
+    "tools": true
+  },
+  {
+    "context_length": 1000000,
+    "id": "claude-sonnet-5",
+    "input_modalities": [
+      "text",
+      "image"
+    ],
+    "max_output_tokens": 128000,
+    "name": "Claude Sonnet 5",
+    "pricing": {
+      "cached_input": "0.19",
+      "input": "1.90",
+      "output": "9.50"
     },
     "reasoning": true,
     "streaming": true,
@@ -425,6 +587,23 @@
     "tools": true
   },
   {
+    "context_length": 1000000,
+    "id": "deepseek-v4-flash-0731-fast",
+    "input_modalities": [
+      "text"
+    ],
+    "max_output_tokens": 32768,
+    "name": "DeepSeek V4 Flash 0731 Fast",
+    "pricing": {
+      "cached_input": "0.083125",
+      "input": "0.3325",
+      "output": "0.665"
+    },
+    "reasoning": true,
+    "streaming": true,
+    "tools": true
+  },
+  {
     "context_length": 1048576,
     "id": "deepseek-v4-pro",
     "input_modalities": [
@@ -583,7 +762,7 @@
     "tools": true
   },
   {
-    "context_length": 1048576,
+    "context_length": 256000,
     "id": "gemini-3-flash-preview",
     "input_modalities": [
       "text",
@@ -814,6 +993,24 @@
     "tools": true
   },
   {
+    "context_length": 40000,
+    "id": "google-gemma-3-27b-it",
+    "input_modalities": [
+      "text",
+      "image"
+    ],
+    "max_output_tokens": 16384,
+    "name": "Google Gemma 3 27B Instruct",
+    "pricing": {
+      "cached_input": "0.114",
+      "input": "0.114",
+      "output": "0.19"
+    },
+    "reasoning": false,
+    "streaming": true,
+    "tools": false
+  },
+  {
     "context_length": 262144,
     "id": "google-gemma-4-26b-a4b-it",
     "input_modalities": [
@@ -868,13 +1065,13 @@
     "tools": false
   },
   {
-    "context_length": 200000,
+    "context_length": 192000,
     "id": "grok-4-3",
     "input_modalities": [
       "text",
       "image"
     ],
-    "max_output_tokens": 200000,
+    "max_output_tokens": 192000,
     "name": "Grok 4.3",
     "pricing": {
       "cached_input": "0.2185",
@@ -886,7 +1083,7 @@
     "tools": true
   },
   {
-    "context_length": 200000,
+    "context_length": 192000,
     "id": "grok-4-5",
     "input_modalities": [
       "text",
@@ -904,13 +1101,13 @@
     "tools": true
   },
   {
-    "context_length": 200000,
+    "context_length": 192000,
     "id": "grok-4-6",
     "input_modalities": [
       "text",
       "image"
     ],
-    "max_output_tokens": 200000,
+    "max_output_tokens": 192000,
     "name": "Grok 4.6",
     "pricing": {
       "cached_input": "0.5415",
@@ -934,6 +1131,24 @@
       "cached_input": "0.5415",
       "input": "2.1565",
       "output": "6.46"
+    },
+    "reasoning": true,
+    "streaming": true,
+    "tools": true
+  },
+  {
+    "context_length": 1048576,
+    "id": "hy4",
+    "input_modalities": [
+      "text",
+      "image"
+    ],
+    "max_output_tokens": 65536,
+    "name": "Tencent HY4",
+    "pricing": {
+      "cached_input": "0.049875",
+      "input": "0.990375",
+      "output": "2.9699375"
     },
     "reasoning": true,
     "streaming": true,
@@ -1101,6 +1316,24 @@
     "tools": true
   },
   {
+    "context_length": 1000000,
+    "id": "kimi-k3-fast-api",
+    "input_modalities": [
+      "text",
+      "image"
+    ],
+    "max_output_tokens": 131072,
+    "name": "Kimi K3 Fast",
+    "pricing": {
+      "cached_input": "0.4275",
+      "input": "4.275",
+      "output": "21.375"
+    },
+    "reasoning": true,
+    "streaming": true,
+    "tools": true
+  },
+  {
     "context_length": 131072,
     "id": "llama-3-2-3b",
     "input_modalities": [
@@ -1153,12 +1386,12 @@
     "tools": true
   },
   {
-    "context_length": 512000,
+    "context_length": 200000,
     "id": "minimax-m3-preview",
     "input_modalities": [
       "text"
     ],
-    "max_output_tokens": 131072,
+    "max_output_tokens": 128000,
     "name": "MiniMax M3 Preview",
     "pricing": {
       "cached_input": "0.057",
@@ -1276,6 +1509,23 @@
     "tools": true
   },
   {
+    "context_length": 256000,
+    "id": "openai-gpt-52",
+    "input_modalities": [
+      "text"
+    ],
+    "max_output_tokens": 128000,
+    "name": "GPT-5.2",
+    "pricing": {
+      "cached_input": "0.16625",
+      "input": "1.6625",
+      "output": "13.30"
+    },
+    "reasoning": true,
+    "streaming": true,
+    "tools": true
+  },
+  {
     "context_length": 400000,
     "id": "openai-gpt-53-codex",
     "input_modalities": [
@@ -1294,7 +1544,7 @@
     "tools": true
   },
   {
-    "context_length": 272000,
+    "context_length": 264000,
     "id": "openai-gpt-54",
     "input_modalities": [
       "text",
@@ -1330,7 +1580,7 @@
     "tools": true
   },
   {
-    "context_length": 272000,
+    "context_length": 264000,
     "id": "openai-gpt-55",
     "input_modalities": [
       "text",
@@ -1348,7 +1598,7 @@
     "tools": true
   },
   {
-    "context_length": 272000,
+    "context_length": 264000,
     "id": "openai-gpt-56-luna",
     "input_modalities": [
       "text",
@@ -1366,7 +1616,7 @@
     "tools": true
   },
   {
-    "context_length": 272000,
+    "context_length": 264000,
     "id": "openai-gpt-56-sol",
     "input_modalities": [
       "text",
@@ -1384,7 +1634,25 @@
     "tools": true
   },
   {
-    "context_length": 272000,
+    "context_length": 1050000,
+    "id": "openai-gpt-56-sol-pro",
+    "input_modalities": [
+      "text",
+      "image"
+    ],
+    "max_output_tokens": 128000,
+    "name": "GPT-5.6 Sol Pro",
+    "pricing": {
+      "cached_input": "0.475",
+      "input": "4.75",
+      "output": "28.50"
+    },
+    "reasoning": true,
+    "streaming": true,
+    "tools": true
+  },
+  {
+    "context_length": 264000,
     "id": "openai-gpt-56-terra",
     "input_modalities": [
       "text",

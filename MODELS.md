@@ -11,10 +11,19 @@ Retail prices in USD per million tokens. Use the ID in your client. Reserve spac
 | Aion 3.5 | `aion-labs-aion-3-5` | 262,144 | 32,768 | Yes | No | 3.5625 | 0.890625 | 7.125 |
 | Aion 3.5 Mini | `aion-labs-aion-3-5-mini` | 262,144 | 32,768 | Yes | No | 0.83125 | 0.21375 | 1.6625 |
 | Arlen | `arlen-1` | 1,048,576 | 1,048,576 | Yes | Yes | 3.5625 | 0.35625 | 11.875 |
+| Claude Fable 5 | `claude-fable-5` | 1,000,000 | 128,000 | Yes | Yes | 9.50 | 0.95 | 47.50 |
+| Claude Fable 5.1 | `claude-fable-5-1` | 1,000,000 | 128,000 | Yes | Yes | 9.50 | 0.2375 | 47.50 |
 | Claude Fable 5.2 | `claude-fable-5-2` | 1,000,000 | 128,000 | Yes | Yes | 7.60 | 0.19 | 38.00 |
 | Claude Haiku 5.5 | `claude-haiku-5-5` | 96,000 | 96,000 | Yes | Yes | 0.095 | 0.0095 | 0.475 |
+| Claude Opus 4.5 | `claude-opus-4-5` | 198,000 | 32,768 | Yes | Yes | 4.75 | 0.475 | 23.75 |
+| Claude Opus 4.6 | `claude-opus-4-6` | 1,000,000 | 128,000 | Yes | Yes | 4.75 | 0.475 | 23.75 |
+| Claude Opus 4.7 | `claude-opus-4-7` | 1,000,000 | 128,000 | Yes | Yes | 4.75 | 0.475 | 23.75 |
+| Claude Opus 4.8 | `claude-opus-4-8` | 1,000,000 | 128,000 | Yes | Yes | 4.75 | 0.475 | 23.75 |
+| Claude Opus 5 | `claude-opus-5` | 1,000,000 | 128,000 | Yes | Yes | 4.75 | 0.475 | 23.75 |
 | Claude Opus 5.5 | `claude-opus-5-5` | 1,000,000 | 128,000 | Yes | Yes | 3.80 | 0.19 | 19.00 |
 | Claude Opus 5.6 | `claude-opus-5-6` | 1,000,000 | 128,000 | Yes | Yes | 3.80 | 0.19 | 19.00 |
+| Claude Sonnet 4.6 | `claude-sonnet-4-6` | 1,000,000 | 128,000 | Yes | Yes | 2.85 | 0.285 | 14.25 |
+| Claude Sonnet 5 | `claude-sonnet-5` | 1,000,000 | 128,000 | Yes | Yes | 1.90 | 0.19 | 9.50 |
 | Claude Sonnet 5.5 | `claude-sonnet-5-5` | 1,000,000 | 128,000 | Yes | Yes | 1.90 | 0.095 | 9.50 |
 | Claude Sonnet 5.6 | `claude-sonnet-5-6` | 1,000,000 | 128,000 | Yes | Yes | 1.90 | 0.095 | 9.50 |
 | DeepSeek V4.1 Flash | `deepseek-v4-1-flash` | 1,048,576 | 393,216 | Yes | Yes | 0.285 | 0.009375 | 1.14 |
@@ -28,6 +37,7 @@ Retail prices in USD per million tokens. Use the ID in your client. Reserve spac
 | DeepSeek V4.1 Flash 1214 Uncensored | `deepseek-v4-1-flash-1214-uncensored` | 1,048,576 | 256,000 | Yes | Yes | 0.223 | - | 0.891 |
 | DeepSeek V4 Flash 0423 | `deepseek-v4-flash` | 1,048,576 | 393,216 | Yes | No | 0.1311 | 0.0266 | 0.26125 |
 | DeepSeek V4 Flash 0731 | `deepseek-v4-flash-0731` | 1,048,576 | 235,929 | Yes | No | 0.1235 | 0.0266 | 0.247 |
+| DeepSeek V4 Flash 0731 Fast | `deepseek-v4-flash-0731-fast` | 1,000,000 | 32,768 | Yes | No | 0.3325 | 0.083125 | 0.665 |
 | DeepSeek V4 Pro | `deepseek-v4-pro` | 1,048,576 | 384,000 | Yes | No | 1.5675 | 0.33 | 3.13595 |
 | DeepSeek V4 Pro 0813 | `deepseek-v4-pro-0813` | 1,048,576 | 393,216 | Yes | No | 0.425257733 | 0.014175259 | 1.275773197 |
 | Ergo 1.0 | `ergo-1-0` | 1,048,576 | 131,072 | Yes | No | 1.35 | 0.054 | 4.05 |
@@ -37,7 +47,7 @@ Retail prices in USD per million tokens. Use the ID in your client. Reserve spac
 | Gemini 3.6 Flash | `gemini-3-6-flash` | 1,048,576 | 65,536 | Yes | Yes | 0.531572166 | 0.053157218 | 2.657860826 |
 | Gemini 3.7 Flash | `gemini-3-7-flash` | 1,048,576 | 65,536 | Yes | Yes | 0.890625 | 0.0890625 | 4.453125 |
 | Gemini 3.8 Flash | `gemini-3-8-flash` | 1,048,576 | 65,536 | Yes | Yes | 0.890625 | 0.0890625 | 4.453125 |
-| Gemini 3 Flash Preview | `gemini-3-flash-preview` | 1,048,576 | 65,536 | Yes | Yes | 0.665 | 0.0665 | 3.5625 |
+| Gemini 3 Flash Preview | `gemini-3-flash-preview` | 256,000 | 65,536 | Yes | Yes | 0.665 | 0.0665 | 3.5625 |
 | Gemini 4 Carbon | `gemini-4-carbon` | 1,048,576 | 32,768 | Yes | Yes | 2.835051548 | 0.141752578 | 14.175257733 |
 | Gemini 4 Hydrogen | `gemini-4-hydrogen` | 1,048,576 | 65,536 | Yes | Yes | 1.78125 | 0.089062 | 8.90625 |
 | Gemini 4 Neon | `gemini-4-neon` | 1,048,576 | 65,536 | Yes | Yes | 3.5625 | 0.178125 | 17.8125 |
@@ -50,13 +60,15 @@ Retail prices in USD per million tokens. Use the ID in your client. Reserve spac
 | GLM 5.3 Flash Uncensored Roleplay | `glm-5-3-flash-uncensored-roleplay` | 524,288 | 128,000 | Yes | No | 0.425 | 0.1701 | 1.42 |
 | GLM 5.3 Uncensored | `glm-5-3-uncensored` | 1,048,576 | 131,072 | Yes | No | 0.699533645 | 0.27981346 | 1.661392409 |
 | GLM 5.4 Uncensored | `glm-5-4-uncensored` | 1,048,576 | 131,072 | Yes | Yes | 1.62 | 0.216 | 2.97 |
+| Google Gemma 3 27B Instruct | `google-gemma-3-27b-it` | 40,000 | 16,384 | No | Yes | 0.114 | 0.114 | 0.19 |
 | Google Gemma 4 26B A4B Instruct | `google-gemma-4-26b-a4b-it` | 262,144 | 131,072 | Yes | Yes | 0.1235 | 0.0475 | 0.38 |
 | Google Gemma 4 31B Instruct | `google-gemma-4-31b-it` | 114,688 | 65,536 | Yes | Yes | 0.114 | 0.0475 | 0.3515625 |
 | Grok 4.20 Multi-Agent | `grok-4-20-multi-agent` | 200,000 | 200,000 | No | Yes | 1.395089287 | 0.223214287 | 2.790178573 |
-| Grok 4.3 | `grok-4-3` | 200,000 | 200,000 | Yes | Yes | 1.349 | 0.2185 | 2.6885 |
-| Grok 4.5 | `grok-4-5` | 200,000 | 128,000 | Yes | Yes | 2.1565 | 0.323 | 6.46 |
-| Grok 4.6 | `grok-4-6` | 200,000 | 200,000 | Yes | Yes | 2.1565 | 0.5415 | 6.46 |
+| Grok 4.3 | `grok-4-3` | 192,000 | 192,000 | Yes | Yes | 1.349 | 0.2185 | 2.6885 |
+| Grok 4.5 | `grok-4-5` | 192,000 | 128,000 | Yes | Yes | 2.1565 | 0.323 | 6.46 |
+| Grok 4.6 | `grok-4-6` | 192,000 | 192,000 | Yes | Yes | 2.1565 | 0.5415 | 6.46 |
 | Grok 4.7 | `grok-4-7` | 192,000 | 192,000 | Yes | Yes | 2.1565 | 0.5415 | 6.46 |
+| Tencent HY4 | `hy4` | 1,048,576 | 65,536 | Yes | Yes | 0.990375 | 0.049875 | 2.9699375 |
 | Inkling 2 Mini | `inkling-2-mini` | 1,048,576 | 65,536 | Yes | Yes | 0.114 | 0.0228 | 0.475 |
 | Kimi K2.6 | `kimi-k2-6` | 262,144 | 16,384 | Yes | Yes | 0.75 | 0.16 | 3.325 |
 | Kimi K2.7 Code | `kimi-k2-7-code` | 262,144 | 235,929 | Yes | Yes | 0.999333778 | 0.199866757 | 4.996668889 |
@@ -66,23 +78,26 @@ Retail prices in USD per million tokens. Use the ID in your client. Reserve spac
 | Kimi K3.1 Pro Abliterated Vision | `kimi-k3-1-pro-abliterated-vision` | 980,000 | 262,144 | Yes | Yes | 1.9845 | 0.19845 | 3.969 |
 | Kimi K3.1 Pro Highspeed | `kimi-k3-1-pro-highspeed` | 1,048,576 | 1,048,576 | Yes | Yes | 4.75 | 0.375 | 23.75 |
 | Kimi K3.2 Flash | `kimi-k3-2-flash` | 1,048,576 | 1,048,576 | Yes | Yes | 0.285 | 0.0057 | 1.14 |
+| Kimi K3 Fast | `kimi-k3-fast-api` | 1,000,000 | 131,072 | Yes | Yes | 4.275 | 0.4275 | 21.375 |
 | Llama 3.2 3B | `llama-3-2-3b` | 131,072 | 117,964 | No | No | 0.1425 | - | 0.57 |
 | Llama 3.3 70B | `llama-3-3-70b` | 131,072 | 16,384 | Yes | No | 0.665 | - | 2.66 |
 | MiniMax M3.1 Flash | `minimax-m3-1-flash` | 1,000,000 | 943,718 | Yes | Yes | 0.1425 | 0.017812 | 0.57 |
-| MiniMax M3 Preview | `minimax-m3-preview` | 512,000 | 131,072 | Yes | No | 0.285 | 0.057 | 1.14 |
+| MiniMax M3 Preview | `minimax-m3-preview` | 200,000 | 128,000 | Yes | No | 0.285 | 0.057 | 1.14 |
 | MiniMax M4 | `minimax-m4` | 1,000,000 | 131,072 | Yes | Yes | 0.95 | 0.059375 | 3.68125 |
 | Muse Spark Open | `muse-spark-open` | 1,048,576 | 65,536 | Yes | Yes | 1.484375 | 0.178125 | 5.046875 |
 | Muse Wonder | `muse-wonder` | 1,048,576 | 943,718 | Yes | Yes | 4.75 | 0.2375 | 23.75 |
 | NVIDIA Nemotron 3.5 Super VL 120B | `nvidia-nemotron-3-5-super-vl-120b-a12b` | 262,144 | 131,072 | No | Yes | 0.20 | 0.038 | 0.475 |
 | NVIDIA Nemotron 3 Nano 30B | `nvidia-nemotron-3-nano-30b-a3b` | 262,144 | 235,929 | No | No | 0.099933379 | - | 0.399733512 |
 | GPT-4o Mini | `openai-gpt-4o-mini-2024-07-18` | 128,000 | 16,384 | Yes | No | 0.1425 | 0.07125 | 0.57 |
+| GPT-5.2 | `openai-gpt-52` | 256,000 | 128,000 | Yes | No | 1.6625 | 0.16625 | 13.30 |
 | GPT-5.3 Codex | `openai-gpt-53-codex` | 400,000 | 128,000 | Yes | Yes | 1.6625 | 0.16625 | 13.30 |
-| GPT-5.4 | `openai-gpt-54` | 272,000 | 128,000 | Yes | Yes | 2.375 | 0.2375 | 14.25 |
+| GPT-5.4 | `openai-gpt-54` | 264,000 | 128,000 | Yes | Yes | 2.375 | 0.2375 | 14.25 |
 | GPT-5.4 Mini | `openai-gpt-54-mini` | 400,000 | 128,000 | Yes | Yes | 0.7125 | 0.07125 | 4.275 |
-| GPT-5.5 | `openai-gpt-55` | 272,000 | 128,000 | Yes | Yes | 4.75 | 0.475 | 28.50 |
-| GPT-5.6 Luna | `openai-gpt-56-luna` | 272,000 | 128,000 | Yes | Yes | 0.19 | 0.019 | 1.14 |
-| GPT-5.6 Sol | `openai-gpt-56-sol` | 272,000 | 128,000 | Yes | Yes | 4.75 | 0.475 | 28.50 |
-| GPT-5.6 Terra | `openai-gpt-56-terra` | 272,000 | 128,000 | Yes | Yes | 1.90 | 0.19 | 11.40 |
+| GPT-5.5 | `openai-gpt-55` | 264,000 | 128,000 | Yes | Yes | 4.75 | 0.475 | 28.50 |
+| GPT-5.6 Luna | `openai-gpt-56-luna` | 264,000 | 128,000 | Yes | Yes | 0.19 | 0.019 | 1.14 |
+| GPT-5.6 Sol | `openai-gpt-56-sol` | 264,000 | 128,000 | Yes | Yes | 4.75 | 0.475 | 28.50 |
+| GPT-5.6 Sol Pro | `openai-gpt-56-sol-pro` | 1,050,000 | 128,000 | Yes | Yes | 4.75 | 0.475 | 28.50 |
+| GPT-5.6 Terra | `openai-gpt-56-terra` | 264,000 | 128,000 | Yes | Yes | 1.90 | 0.19 | 11.40 |
 | GPT-6 Astra | `openai-gpt-6-astra` | 272,000 | 128,000 | No | No | 3.221649485 | 0.32216495 | 16.108247424 |
 | GPT-6 Luna | `openai-gpt-6-luna` | 272,000 | 128,000 | Yes | No | 0.032216496 | 0.002853883 | 0.142694065 |
 | GPT-6 Sol | `openai-gpt-6-sol` | 272,000 | 128,000 | Yes | No | 0.570776256 | 0.057077627 | 2.853881279 |
