@@ -12,6 +12,7 @@ Retail prices in USD per million tokens. Use the ID in your client. Reserve spac
 | Aion 3.5 Mini | `aion-labs-aion-3-5-mini` | 262,144 | 32,768 | Yes | No | 0.83125 | 0.21375 | 1.6625 |
 | Arlen | `arlen-1` | 1,048,576 | 1,048,576 | Yes | Yes | 3.5625 | 0.35625 | 11.875 |
 | Claude Fable 5.2 | `claude-fable-5-2` | 1,000,000 | 128,000 | Yes | Yes | 7.60 | 0.19 | 38.00 |
+| Claude Haiku 5.5 | `claude-haiku-5-5` | 96,000 | 96,000 | Yes | Yes | 0.095 | 0.0095 | 0.475 |
 | Claude Opus 5.5 | `claude-opus-5-5` | 1,000,000 | 128,000 | Yes | Yes | 3.80 | 0.19 | 19.00 |
 | Claude Opus 5.6 | `claude-opus-5-6` | 1,000,000 | 128,000 | Yes | Yes | 3.80 | 0.19 | 19.00 |
 | Claude Sonnet 5.5 | `claude-sonnet-5-5` | 1,000,000 | 128,000 | Yes | Yes | 1.90 | 0.095 | 9.50 |
@@ -49,7 +50,7 @@ Retail prices in USD per million tokens. Use the ID in your client. Reserve spac
 | Google Gemma 4 26B A4B Instruct | `google-gemma-4-26b-a4b-it` | 262,144 | 131,072 | Yes | Yes | 0.1235 | 0.0475 | 0.38 |
 | Google Gemma 4 31B Instruct | `google-gemma-4-31b-it` | 114,688 | 65,536 | Yes | Yes | 0.114 | 0.0475 | 0.3515625 |
 | Grok 4.20 Multi-Agent | `grok-4-20-multi-agent` | 200,000 | 200,000 | No | Yes | 1.395089287 | 0.223214287 | 2.790178573 |
-| Grok 4.7 | `grok-4-7` | 200,000 | 200,000 | Yes | Yes | 2.1565 | 0.5415 | 6.46 |
+| Grok 4.7 | `grok-4-7` | 192,000 | 192,000 | Yes | Yes | 2.1565 | 0.5415 | 6.46 |
 | Kimi K2.6 | `kimi-k2-6` | 262,144 | 16,384 | Yes | Yes | 0.75 | 0.16 | 3.325 |
 | Kimi K2.7 Code | `kimi-k2-7-code` | 262,144 | 235,929 | Yes | Yes | 0.999333778 | 0.199866757 | 4.996668889 |
 | Kimi K3 | `kimi-k3` | 1,048,576 | 131,072 | Yes | Yes | 1.546391753 | 0.154639177 | 7.731958764 |

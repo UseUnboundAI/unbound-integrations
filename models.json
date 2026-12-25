@@ -140,6 +140,24 @@
     "tools": true
   },
   {
+    "context_length": 96000,
+    "id": "claude-haiku-5-5",
+    "input_modalities": [
+      "text",
+      "image"
+    ],
+    "max_output_tokens": 96000,
+    "name": "Claude Haiku 5.5",
+    "pricing": {
+      "cached_input": "0.0095",
+      "input": "0.095",
+      "output": "0.475"
+    },
+    "reasoning": true,
+    "streaming": true,
+    "tools": true
+  },
+  {
     "context_length": 1000000,
     "id": "claude-opus-5-5",
     "input_modalities": [
@@ -797,13 +815,13 @@
     "tools": false
   },
   {
-    "context_length": 200000,
+    "context_length": 192000,
     "id": "grok-4-7",
     "input_modalities": [
       "text",
       "image"
     ],
-    "max_output_tokens": 200000,
+    "max_output_tokens": 192000,
     "name": "Grok 4.7",
     "pricing": {
       "cached_input": "0.5415",
