@@ -88,6 +88,10 @@ export default [
     "label": "DeepSeek V4.1 Flash 1214 Uncensored"
   },
   {
+    "id": "deepseek-v4-flash",
+    "label": "DeepSeek V4 Flash 0423"
+  },
+  {
     "id": "deepseek-v4-flash-0731",
     "label": "DeepSeek V4 Flash 0731"
   },
@@ -120,8 +124,16 @@ export default [
     "label": "Gemini 3.6 Flash"
   },
   {
+    "id": "gemini-3-7-flash",
+    "label": "Gemini 3.7 Flash"
+  },
+  {
     "id": "gemini-3-8-flash",
     "label": "Gemini 3.8 Flash"
+  },
+  {
+    "id": "gemini-3-flash-preview",
+    "label": "Gemini 3 Flash Preview"
   },
   {
     "id": "gemini-4-carbon",
@@ -184,8 +196,24 @@ export default [
     "label": "Grok 4.20 Multi-Agent"
   },
   {
+    "id": "grok-4-3",
+    "label": "Grok 4.3"
+  },
+  {
+    "id": "grok-4-5",
+    "label": "Grok 4.5"
+  },
+  {
+    "id": "grok-4-6",
+    "label": "Grok 4.6"
+  },
+  {
     "id": "grok-4-7",
     "label": "Grok 4.7"
+  },
+  {
+    "id": "inkling-2-mini",
+    "label": "Inkling 2 Mini"
   },
   {
     "id": "kimi-k2-6",
@@ -232,6 +260,10 @@ export default [
     "label": "MiniMax M3.1 Flash"
   },
   {
+    "id": "minimax-m3-preview",
+    "label": "MiniMax M3 Preview"
+  },
+  {
     "id": "minimax-m4",
     "label": "MiniMax M4"
   },
@@ -250,6 +282,38 @@ export default [
   {
     "id": "nvidia-nemotron-3-nano-30b-a3b",
     "label": "NVIDIA Nemotron 3 Nano 30B"
+  },
+  {
+    "id": "openai-gpt-4o-mini-2024-07-18",
+    "label": "GPT-4o Mini"
+  },
+  {
+    "id": "openai-gpt-53-codex",
+    "label": "GPT-5.3 Codex"
+  },
+  {
+    "id": "openai-gpt-54",
+    "label": "GPT-5.4"
+  },
+  {
+    "id": "openai-gpt-54-mini",
+    "label": "GPT-5.4 Mini"
+  },
+  {
+    "id": "openai-gpt-55",
+    "label": "GPT-5.5"
+  },
+  {
+    "id": "openai-gpt-56-luna",
+    "label": "GPT-5.6 Luna"
+  },
+  {
+    "id": "openai-gpt-56-sol",
+    "label": "GPT-5.6 Sol"
+  },
+  {
+    "id": "openai-gpt-56-terra",
+    "label": "GPT-5.6 Terra"
   },
   {
     "id": "openai-gpt-6-astra",
@@ -284,6 +348,10 @@ export default [
     "label": "GPT-6.3 Astra"
   },
   {
+    "id": "openai-gpt-oss-120b",
+    "label": "OpenAI GPT OSS 120B"
+  },
+  {
     "id": "qwen-3-6-plus",
     "label": "Qwen 3.6 Plus Uncensored"
   },
@@ -294,6 +362,10 @@ export default [
   {
     "id": "qwen-3-7-plus",
     "label": "Qwen 3.7 Plus"
+  },
+  {
+    "id": "qwen-3-8-2-4t-a95b",
+    "label": "Qwen 3.8 2.4T"
   },
   {
     "id": "qwen-3-8-27b",
@@ -314,6 +386,10 @@ export default [
   {
     "id": "qwen-3-8-27b-uncensored",
     "label": "Qwen 3.8 27B Uncensored"
+  },
+  {
+    "id": "qwen-3-8-flash",
+    "label": "Qwen 3.8 Flash"
   },
   {
     "id": "qwen-3-8-max",
@@ -390,6 +466,10 @@ export default [
   {
     "id": "z-ai-glm-5v-turbo",
     "label": "GLM 5V Turbo"
+  },
+  {
+    "id": "zai-org-glm-4-6",
+    "label": "GLM 4.6"
   },
   {
     "id": "zai-org-glm-4-7",
