@@ -442,12 +442,12 @@
       "text",
       "image"
     ],
-    "max_output_tokens": 128000,
+    "max_output_tokens": 8192,
     "name": "Claude Opus 5.5 Fast",
     "pricing": {
-      "cached_input": "0.38",
-      "input": "7.60",
-      "output": "38.00"
+      "cached_input": "0.515463918",
+      "input": "10.309278351",
+      "output": "51.546391753"
     },
     "reasoning": null,
     "streaming": true,
@@ -928,6 +928,12 @@
   },
   {
     "context_length": 1048576,
+    "effort": {
+      "levels": [
+        "low",
+        "high"
+      ]
+    },
     "family": "deepseek",
     "id": "deepseek-v4-pro",
     "input_modalities": [
