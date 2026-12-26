@@ -928,6 +928,12 @@
   },
   {
     "context_length": 1048576,
+    "effort": {
+      "levels": [
+        "low",
+        "high"
+      ]
+    },
     "family": "deepseek",
     "id": "deepseek-v4-pro",
     "input_modalities": [
