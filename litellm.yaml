@@ -361,18 +361,18 @@
       "litellm_params": {
         "api_base": "https://api.useunbound.ai/v1",
         "api_key": "os.environ/UNBOUND_API_KEY",
-        "cache_read_input_token_cost": 5.15463918e-07,
-        "input_cost_per_token": 1.0309278351e-05,
+        "cache_read_input_token_cost": 3.8e-07,
+        "input_cost_per_token": 7.6e-06,
         "model": "openai/claude-opus-5-5-fast",
-        "output_cost_per_token": 5.1546391753e-05
+        "output_cost_per_token": 3.8e-05
       },
       "model_info": {
-        "cache_read_input_token_cost": 5.15463918e-07,
-        "input_cost_per_token": 1.0309278351e-05,
+        "cache_read_input_token_cost": 3.8e-07,
+        "input_cost_per_token": 7.6e-06,
         "max_input_tokens": 1000000,
-        "max_output_tokens": 8192,
+        "max_output_tokens": 128000,
         "mode": "chat",
-        "output_cost_per_token": 5.1546391753e-05,
+        "output_cost_per_token": 3.8e-05,
         "supports_function_calling": true,
         "supports_vision": true
       },
