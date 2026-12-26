@@ -1361,18 +1361,18 @@
       "litellm_params": {
         "api_base": "https://api.useunbound.ai/v1",
         "api_key": "os.environ/UNBOUND_API_KEY",
-        "cache_read_input_token_cost": 2.23214287e-07,
-        "input_cost_per_token": 1.395089287e-06,
+        "cache_read_input_token_cost": 2.185e-07,
+        "input_cost_per_token": 1.349e-06,
         "model": "openai/grok-4-20-multi-agent",
-        "output_cost_per_token": 2.790178573e-06
+        "output_cost_per_token": 2.6885e-06
       },
       "model_info": {
-        "cache_read_input_token_cost": 2.23214287e-07,
-        "input_cost_per_token": 1.395089287e-06,
+        "cache_read_input_token_cost": 2.185e-07,
+        "input_cost_per_token": 1.349e-06,
         "max_input_tokens": 200000,
-        "max_output_tokens": 200000,
+        "max_output_tokens": 131072,
         "mode": "chat",
-        "output_cost_per_token": 2.790178573e-06,
+        "output_cost_per_token": 2.6885e-06,
         "supports_function_calling": false,
         "supports_vision": true
       },
