@@ -68,8 +68,16 @@ export default [
     "label": "Claude Opus 5.5"
   },
   {
+    "id": "claude-opus-5-5-fast",
+    "label": "Claude Opus 5.5 Fast"
+  },
+  {
     "id": "claude-opus-5-6",
     "label": "Claude Opus 5.6"
+  },
+  {
+    "id": "claude-opus-5-fast",
+    "label": "Claude Opus 5 Fast"
   },
   {
     "id": "claude-sonnet-4-6",
@@ -98,6 +106,10 @@ export default [
   {
     "id": "deepseek-v4-1-flash-1017-abliterated",
     "label": "DeepSeek V4.1 Flash 1017 Abliterated"
+  },
+  {
+    "id": "deepseek-v4-1-flash-1017-ultrafast",
+    "label": "DeepSeek V4.1 Flash 1017 Ultrafast"
   },
   {
     "id": "deepseek-v4-1-flash-1017-uncensored",
@@ -156,6 +168,10 @@ export default [
     "label": "Gemini 3.1 Pro Preview"
   },
   {
+    "id": "gemini-3-5-flash",
+    "label": "Gemini 3.5 Flash"
+  },
+  {
     "id": "gemini-3-5-flash-lite",
     "label": "Gemini 3.5 Flash-Lite"
   },
@@ -174,6 +190,10 @@ export default [
   {
     "id": "gemini-3-flash-preview",
     "label": "Gemini 3 Flash Preview"
+  },
+  {
+    "id": "gemini-4-argon",
+    "label": "Gemini 4 Argon"
   },
   {
     "id": "gemini-4-carbon",
@@ -234,6 +254,10 @@ export default [
   {
     "id": "google-gemma-4-31b-it",
     "label": "Google Gemma 4 31B Instruct"
+  },
+  {
+    "id": "grok-4-20",
+    "label": "Grok 4.20"
   },
   {
     "id": "grok-4-20-multi-agent",
@@ -320,8 +344,20 @@ export default [
     "label": "MiniMax M4"
   },
   {
+    "id": "mistral-5-flash",
+    "label": "Mistral 5 Flash"
+  },
+  {
+    "id": "mistral-5-nano",
+    "label": "Mistral 5 Nano"
+  },
+  {
     "id": "mistral-small-3-2-24b-instruct",
     "label": "Mistral Small 3.2 24B Instruct"
+  },
+  {
+    "id": "muse-glimmer-1-5",
+    "label": "Muse Glimmer 1.5"
   },
   {
     "id": "muse-spark-open",
@@ -330,6 +366,10 @@ export default [
   {
     "id": "muse-wonder",
     "label": "Muse Wonder"
+  },
+  {
+    "id": "nvidia-nemotron-3-5-lightning-30b-a3b",
+    "label": "NVIDIA Nemotron 3.5 Lightning 30B"
   },
   {
     "id": "nvidia-nemotron-3-5-super-vl-120b-a12b",
@@ -364,8 +404,16 @@ export default [
     "label": "GPT-5.4 Mini"
   },
   {
+    "id": "openai-gpt-54-pro",
+    "label": "GPT-5.4 Pro"
+  },
+  {
     "id": "openai-gpt-55",
     "label": "GPT-5.5"
+  },
+  {
+    "id": "openai-gpt-55-pro",
+    "label": "GPT-5.5 Pro"
   },
   {
     "id": "openai-gpt-56-luna",
@@ -396,6 +444,10 @@ export default [
     "label": "GPT-6 Astra"
   },
   {
+    "id": "openai-gpt-6-astra-pro",
+    "label": "GPT-6 Astra Pro"
+  },
+  {
     "id": "openai-gpt-6-luna",
     "label": "GPT-6 Luna"
   },
@@ -414,6 +466,10 @@ export default [
   {
     "id": "openai-gpt-62-astra",
     "label": "GPT-6.2 Astra"
+  },
+  {
+    "id": "openai-gpt-62-astra-pro",
+    "label": "GPT-6.2 Astra Pro"
   },
   {
     "id": "openai-gpt-62-sol",
@@ -526,6 +582,10 @@ export default [
   {
     "id": "thedrummer-cydonia-24b-v4-1",
     "label": "Cydonia 24B V4.1"
+  },
+  {
+    "id": "xiaomi-mimo-v2-6-flash",
+    "label": "MiMo-V2.6-Flash"
   },
   {
     "id": "xiaomi-mimo-v2-6-flash-rl",
