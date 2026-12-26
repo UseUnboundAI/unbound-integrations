@@ -9,6 +9,20 @@ from pathlib import Path
 URL = "https://useunbound.ai/opencode/models.json"
 API = "https://api.useunbound.ai/v1"
 ROOT = Path(__file__).resolve().parent
+MODEL_FIELDS = {"id", "name", "context_length", "max_output_tokens", "input_modalities",
+                "tools", "streaming", "reasoning", "pricing"}
+EFFORT_LEVELS = ("low", "medium", "high", "xhigh", "max")
+
+
+def validate_effort(effort):
+    if not isinstance(effort, dict) or set(effort) - {"levels", "default"}:
+        raise ValueError("Invalid effort metadata")
+    levels = effort.get("levels")
+    # The feed lists a unique, ordered subset of supported reasoning levels.
+    if (not isinstance(levels, list) or len(levels) < 2
+            or levels != [level for level in EFFORT_LEVELS if level in levels]
+            or ("default" in effort and effort["default"] not in levels)):
+        raise ValueError("Invalid effort levels or default")
 
 
 def validate(feed):
@@ -16,9 +30,13 @@ def validate(feed):
         raise ValueError("Unexpected price units")
     seen = set()
     for m in feed["data"]:
-        if set(m) != {"id", "name", "context_length", "max_output_tokens", "input_modalities",
-                     "tools", "streaming", "reasoning", "pricing"}:
+        if set(m) - {"family", "effort"} != MODEL_FIELDS:
             raise ValueError("Unexpected fields")
+        if "family" in m and (not isinstance(m["family"], str)
+                              or not re.fullmatch(r"[a-z][a-z0-9-]{0,39}", m["family"])):
+            raise ValueError("Invalid model family")
+        if "effort" in m:
+            validate_effort(m["effort"])
         identifier = m["id"]
         if not re.fullmatch(r"[a-z0-9][a-z0-9_.-]{0,159}", identifier) or identifier in seen:
             raise ValueError("Invalid or duplicate model ID")
@@ -60,18 +78,13 @@ def rows(feed, previous):
 def pricing(m):
     def per_token(key):
         return float(Decimal(m["pricing"][key]) / 1_000_000)
-    info = {
+    rates = {
         "input_cost_per_token": per_token("input"),
         "output_cost_per_token": per_token("output"),
-        "max_input_tokens": m["context_length"],
-        "max_output_tokens": m["max_output_tokens"],
-        "mode": "chat",
-        "supports_function_calling": m["tools"],
-        "supports_vision": "image" in m["input_modalities"],
     }
     if m["pricing"]["cached_input"] is not None:
-        info["cache_read_input_token_cost"] = per_token("cached_input")
-    return info
+        rates["cache_read_input_token_cost"] = per_token("cached_input")
+    return rates
 
 
 def dump(value):
@@ -88,20 +101,28 @@ def generate(models):
     for m in models:
         key = m["id"]
         labels.append({"id": key, "label": m["name"]})
-        info = pricing(m)
+        rates = pricing(m)
+        vision = "image" in m["input_modalities"]
         deployments.append({
             "model_name": "unbound/" + key,
             "litellm_params": {
                 "model": "openai/" + key,
                 "api_base": API,
                 "api_key": "os.environ/UNBOUND_API_KEY",
-                **{k: v for k, v in info.items() if "cost_per_token" in k},
+                **rates,
             },
-            "model_info": info,
+            "model_info": {
+                **rates,
+                "max_input_tokens": m["context_length"],
+                "max_output_tokens": m["max_output_tokens"],
+                "mode": "chat",
+                "supports_function_calling": m["tools"],
+                "supports_vision": vision,
+            },
         })
         p = m["pricing"]
         table.append(f"| {m['name']} | `{key}` | {m['context_length']:,} | {m['max_output_tokens']:,} | "
-                     f"{'Yes' if m['tools'] else 'No'} | {'Yes' if info['supports_vision'] else 'No'} | "
+                     f"{'Yes' if m['tools'] else 'No'} | {'Yes' if vision else 'No'} | "
                      f"{p['input']} | {p['cached_input'] or '-'} | {p['output']} |")
     return {"models.json": dump(models), "suggestions.js": "export default " + dump(labels).rstrip() + ";\n",
             "litellm.yaml": dump({"model_list": deployments}), "MODELS.md": "\n".join(table) + "\n"}

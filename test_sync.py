@@ -15,9 +15,42 @@ class CatalogTests(unittest.TestCase):
         for m, row in zip(self.models, config["model_list"]):
             self.assertEqual(row["model_name"], "unbound/" + m["id"])
             self.assertEqual(row["litellm_params"]["api_key"], "os.environ/UNBOUND_API_KEY")
-            for field in ("input", "output"):
-                price = Decimal(str(row["model_info"][field + "_cost_per_token"]))
-                self.assertEqual(price * 1_000_000, Decimal(m["pricing"][field]))
+            for section in ("model_info", "litellm_params"):
+                for field, key in (("input", "input_cost_per_token"), ("output", "output_cost_per_token"),
+                                   ("cached_input", "cache_read_input_token_cost")):
+                    expected = m["pricing"][field]
+                    if expected is None:
+                        self.assertNotIn(key, row[section])
+                    else:
+                        price = Decimal(str(row[section][key]))
+                        self.assertEqual(price * 1_000_000, Decimal(expected))
+
+    def test_optional_model_metadata(self):
+        base = {k: v for k, v in self.models[0].items() if k not in ("family", "effort")}
+        for metadata in ({}, {"family": "test-family"}, {"effort": {"levels": ["low", "high"]}},
+                         {"family": "gpt", "effort": {"levels": ["high", "xhigh", "max"], "default": "xhigh"}}):
+            with self.subTest(metadata=metadata):
+                model = {**base, **metadata}
+                rows = sync.rows({**self.feed, "data": [model]}, [])
+                files = sync.generate(rows)
+                self.assertEqual(json.loads(files.pop("models.json")), [model])
+                expected = sync.generate([base])
+                expected.pop("models.json")
+                self.assertEqual(files, expected)
+
+    def test_reject_invalid_model_metadata(self):
+        model = self.models[0]
+        for edit in ({"family": None}, {"family": "bad family"}, {"effort": None},
+                     {"effort": {}}, {"effort": {"levels": "high"}}, {"effort": {"levels": ["low"]}},
+                     {"effort": {"levels": ["low", "low"]}}, {"effort": {"levels": ["high", "low"]}},
+                     {"effort": {"levels": ["low", "unknown"]}},
+                     {"effort": {"levels": ["low", "high"], "default": "max"}},
+                     {"effort": {"levels": ["low", "high"], "extra": 1}},
+                     {"extra": True}, {"pricing": {**model["pricing"], "cached_input": "invalid"}}):
+            with self.subTest(edit=edit), self.assertRaises(ValueError):
+                sync.rows({**self.feed, "data": [{**model, **edit}]}, [])
+        with self.assertRaises(ValueError):
+            sync.rows({**self.feed, "data": [{k: v for k, v in model.items() if k != "pricing"}]}, [])
 
     def test_gaps_and_confirmed_retirement(self):
         missing = self.feed["data"].pop()
