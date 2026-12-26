@@ -21,7 +21,7 @@ Retail prices in USD per million tokens. Use the ID in your client. Reserve spac
 | Claude Opus 4.8 | `claude-opus-4-8` | 1,000,000 | 128,000 | Yes | Yes | 4.75 | 0.475 | 23.75 |
 | Claude Opus 5 | `claude-opus-5` | 1,000,000 | 128,000 | Yes | Yes | 4.75 | 0.475 | 23.75 |
 | Claude Opus 5.5 | `claude-opus-5-5` | 1,000,000 | 128,000 | Yes | Yes | 3.80 | 0.19 | 19.00 |
-| Claude Opus 5.5 Fast | `claude-opus-5-5-fast` | 1,000,000 | 8,192 | Yes | Yes | 10.309278351 | 0.515463918 | 51.546391753 |
+| Claude Opus 5.5 Fast | `claude-opus-5-5-fast` | 1,000,000 | 128,000 | Yes | Yes | 7.60 | 0.38 | 38.00 |
 | Claude Opus 5.6 | `claude-opus-5-6` | 1,000,000 | 128,000 | Yes | Yes | 3.80 | 0.19 | 19.00 |
 | Claude Opus 5 Fast | `claude-opus-5-fast` | 1,000,000 | 128,000 | Yes | Yes | 9.50 | 0.95 | 47.50 |
 | Claude Sonnet 4.6 | `claude-sonnet-4-6` | 1,000,000 | 128,000 | Yes | Yes | 2.85 | 0.285 | 14.25 |
