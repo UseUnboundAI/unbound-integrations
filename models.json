@@ -928,12 +928,6 @@
   },
   {
     "context_length": 1048576,
-    "effort": {
-      "levels": [
-        "low",
-        "high"
-      ]
-    },
     "family": "deepseek",
     "id": "deepseek-v4-pro",
     "input_modalities": [
@@ -3232,23 +3226,6 @@
       "cached_input": null,
       "input": "0.1425",
       "output": "0.7125"
-    },
-    "reasoning": null,
-    "streaming": true,
-    "tools": true
-  },
-  {
-    "context_length": 131072,
-    "id": "qwen3-235b-a22b-thinking-2507",
-    "input_modalities": [
-      "text"
-    ],
-    "max_output_tokens": 4096,
-    "name": "Qwen 3 235B A22B Thinking 2507",
-    "pricing": {
-      "cached_input": null,
-      "input": "0.49966689",
-      "output": "3.325"
     },
     "reasoning": null,
     "streaming": true,

@@ -141,7 +141,6 @@ Retail prices in USD per million tokens. Use the ID in your client. Reserve spac
 | Qwen 4 Max | `qwen-4-max` | 983,616 | 131,072 | Yes | Yes | 1.78125 | 0.0890625 | 5.34375 |
 | Qwen 4 Uncensored Roleplay | `qwen-4-uncensored-roleplay` | 1,000,000 | 128,000 | Yes | No | 0.355 | 0.0354375 | 2.13 |
 | Qwen 3 235B A22B Instruct 2507 | `qwen3-235b-a22b-instruct-2507` | 262,144 | 16,384 | Yes | No | 0.1425 | - | 0.7125 |
-| Qwen 3 235B A22B Thinking 2507 | `qwen3-235b-a22b-thinking-2507` | 131,072 | 4,096 | Yes | No | 0.49966689 | - | 3.325 |
 | Qwen 3.5 35B A3B | `qwen3-5-35b-a3b` | 262,144 | 131,072 | No | Yes | 0.15 | 0.0475 | 0.95 |
 | Qwen 3.5 397B | `qwen3-5-397b-a17b` | 262,144 | 81,920 | Yes | Yes | 0.7125 | - | 4.275 |
 | Qwen 3.6 27B | `qwen3-6-27b` | 262,144 | 65,536 | Yes | No | 0.30875 | - | 3.0875 |

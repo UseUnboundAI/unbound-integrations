@@ -548,10 +548,6 @@ export default [
     "label": "Qwen 3 235B A22B Instruct 2507"
   },
   {
-    "id": "qwen3-235b-a22b-thinking-2507",
-    "label": "Qwen 3 235B A22B Thinking 2507"
-  },
-  {
     "id": "qwen3-5-35b-a3b",
     "label": "Qwen 3.5 35B A3B"
   },
