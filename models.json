@@ -1612,12 +1612,12 @@
       "text",
       "image"
     ],
-    "max_output_tokens": 200000,
+    "max_output_tokens": 131072,
     "name": "Grok 4.20 Multi-Agent",
     "pricing": {
-      "cached_input": "0.223214287",
-      "input": "1.395089287",
-      "output": "2.790178573"
+      "cached_input": "0.2185",
+      "input": "1.349",
+      "output": "2.6885"
     },
     "reasoning": null,
     "streaming": true,
@@ -2529,8 +2529,8 @@
     "name": "GPT-5.5 Pro",
     "pricing": {
       "cached_input": null,
-      "input": "28.50",
-      "output": "171.00"
+      "input": "29.263392858",
+      "output": "175.580357144"
     },
     "reasoning": null,
     "streaming": true,
