@@ -947,9 +947,11 @@
   {
     "context_length": 1048576,
     "effort": {
+      "default": "high",
       "levels": [
         "low",
-        "high"
+        "high",
+        "max"
       ]
     },
     "family": "deepseek",
@@ -2341,9 +2343,9 @@
     "max_output_tokens": 16384,
     "name": "GPT-4o Mini",
     "pricing": {
-      "cached_input": "0.07125",
-      "input": "0.1425",
-      "output": "0.57"
+      "cached_input": "0.076029577",
+      "input": "0.152059153",
+      "output": "0.608236608"
     },
     "reasoning": false,
     "streaming": true,
