@@ -10,7 +10,7 @@ Retail prices in USD per million tokens. Use the ID in your client. Reserve spac
 | Aion 3.0 Mini | `aion-labs-aion-3-0-mini` | 131,072 | 32,768 | Yes | No | 0.83125 | 0.21375 | 1.6625 |
 | Aion 3.5 | `aion-labs-aion-3-5` | 262,144 | 32,768 | Yes | No | 3.5625 | 0.890625 | 7.125 |
 | Aion 3.5 Mini | `aion-labs-aion-3-5-mini` | 262,144 | 32,768 | Yes | No | 0.83125 | 0.21375 | 1.6625 |
-| Arlen | `arlen-1` | 1,048,576 | 1,048,576 | Yes | Yes | 3.5625 | 0.35625 | 11.875 |
+| Arlen | `arlen-1` | 1,048,576 | 943,718 | Yes | Yes | 3.5625 | 0.35625 | 11.875 |
 | Claude Fable 5 | `claude-fable-5` | 1,000,000 | 128,000 | Yes | Yes | 9.50 | 0.95 | 47.50 |
 | Claude Fable 5.1 | `claude-fable-5-1` | 1,000,000 | 128,000 | Yes | Yes | 9.50 | 0.2375 | 47.50 |
 | Claude Fable 5.2 | `claude-fable-5-2` | 1,000,000 | 128,000 | Yes | Yes | 7.60 | 0.19 | 38.00 |
@@ -33,7 +33,7 @@ Retail prices in USD per million tokens. Use the ID in your client. Reserve spac
 | DeepSeek V4.1 Flash 1017 Abliterated | `deepseek-v4-1-flash-1017-abliterated` | 512,000 | 131,072 | Yes | No | 0.483247424 | 0.019237177 | 1.932989692 |
 | DeepSeek V4.1 Flash 1017 Ultrafast | `deepseek-v4-1-flash-1017-ultrafast` | 1,048,576 | 131,072 | Yes | Yes | 1.485 | 0.0297 | 5.94 |
 | DeepSeek V4.1 Flash 1017 Uncensored | `deepseek-v4-1-flash-1017-uncensored` | 1,048,576 | 131,072 | Yes | Yes | 0.157 | 0.0078375 | 0.627 |
-| DeepSeek V4.1 Flash 1214 | `deepseek-v4-1-flash-1214` | 1,048,576 | 393,211 | Yes | Yes | 0.1425 | 0.010309279 | 0.57 |
+| DeepSeek V4.1 Flash 1214 | `deepseek-v4-1-flash-1214` | 1,048,576 | 393,211 | Yes | Yes | 0.1425 | 0.007125 | 0.57 |
 | DeepSeek V4.1 Flash 1214 Abliterated FP8 | `deepseek-v4-1-flash-1214-abliterated-fp8` | 1,048,576 | 131,072 | Yes | Yes | 0.1485 | 0.02565 | 0.513 |
 | DeepSeek V4.1 Flash 1214 Fast Abliterated FP8 | `deepseek-v4-1-flash-1214-fast-abliterated-fp8` | 1,048,576 | 131,072 | Yes | Yes | 0.162 | 0.03375 | 0.6075 |
 | DeepSeek V4.1 Flash 1214 Open Uncensored | `deepseek-v4-1-flash-1214-open-uncensored` | 1,048,576 | 131,072 | Yes | Yes | 0.17 | 0.0269325 | 0.64 |
@@ -58,7 +58,7 @@ Retail prices in USD per million tokens. Use the ID in your client. Reserve spac
 | Gemini 4 Neon | `gemini-4-neon` | 1,048,576 | 65,536 | Yes | Yes | 3.5625 | 0.178125 | 17.8125 |
 | Gemini Helium | `gemini-helium` | 1,048,576 | 65,536 | Yes | Yes | 1.188 | 0.0594 | 5.94 |
 | Gemma 4 26B Chimera X Heretic | `gemma-4-26b-chimera-x-heretic` | 262,144 | 32,768 | Yes | Yes | 0.17 | 0.08505 | 0.54 |
-| Gemma 4 31B Gembrain Uncensored | `gemma-4-31b-gembrain-uncensored` | 262,144 | 262,144 | Yes | Yes | 0.255 | - | 0.255 |
+| Gemma 4 31B Gembrain Uncensored | `gemma-4-31b-gembrain-uncensored` | 262,144 | 235,929 | Yes | Yes | 0.255 | - | 0.255 |
 | GLM 5.3 Abliterated NVFP4 | `glm-5-3-abliterated-nvfp4` | 1,048,576 | 131,072 | Yes | No | 1.35 | 0.2025 | 2.70 |
 | GLM 5.3 Flash Abliterated NVFP4 | `glm-5-3-flash-abliterated-nvfp4` | 1,048,576 | 131,072 | Yes | Yes | 0.162 | 0.03375 | 0.675 |
 | GLM 5.3 Flash Uncensored | `glm-5-3-flash-uncensored` | 1,048,576 | 32,768 | Yes | Yes | 0.078375 | 0.015675 | 0.26125 |
@@ -78,12 +78,12 @@ Retail prices in USD per million tokens. Use the ID in your client. Reserve spac
 | Inkling 2 Mini | `inkling-2-mini` | 1,048,576 | 65,536 | Yes | Yes | 0.114 | 0.0228 | 0.475 |
 | Kimi K2.6 | `kimi-k2-6` | 262,144 | 65,536 | Yes | Yes | 0.75 | 0.16 | 3.325 |
 | Kimi K2.7 Code | `kimi-k2-7-code` | 262,144 | 235,929 | Yes | Yes | 0.999333778 | 0.199866757 | 4.996668889 |
-| Kimi K3 | `kimi-k3` | 1,048,576 | 1,000,000 | Yes | Yes | 1.546391753 | 0.154639177 | 7.731958764 |
-| Kimi K3.1 Pro | `kimi-k3-1-pro` | 1,048,576 | 1,048,576 | Yes | Yes | 1.030927836 | 0.103092785 | 5.154639177 |
+| Kimi K3 | `kimi-k3` | 1,048,576 | 900,000 | Yes | Yes | 1.546391753 | 0.154639177 | 7.731958764 |
+| Kimi K3.1 Pro | `kimi-k3-1-pro` | 1,048,576 | 943,718 | Yes | Yes | 1.030927836 | 0.103092785 | 5.154639177 |
 | Kimi K3.1 Pro Abliterated | `kimi-k3-1-pro-abliterated` | 1,040,384 | 262,144 | Yes | No | 1.84275 | 0.184275 | 3.6855 |
 | Kimi K3.1 Pro Abliterated Vision | `kimi-k3-1-pro-abliterated-vision` | 980,000 | 262,144 | Yes | Yes | 1.9845 | 0.19845 | 3.969 |
-| Kimi K3.1 Pro Highspeed | `kimi-k3-1-pro-highspeed` | 1,048,576 | 1,048,576 | Yes | Yes | 4.75 | 0.375 | 23.75 |
-| Kimi K3.2 Flash | `kimi-k3-2-flash` | 1,048,576 | 1,048,576 | Yes | Yes | 0.285 | 0.0057 | 1.14 |
+| Kimi K3.1 Pro Highspeed | `kimi-k3-1-pro-highspeed` | 1,048,576 | 943,718 | Yes | Yes | 4.75 | 0.375 | 23.75 |
+| Kimi K3.2 Flash | `kimi-k3-2-flash` | 1,048,576 | 943,718 | Yes | Yes | 0.285 | 0.0057 | 1.14 |
 | Kimi K3 Fast | `kimi-k3-fast-api` | 1,000,000 | 131,072 | Yes | Yes | 4.275 | 0.4275 | 21.375 |
 | Llama 3.2 3B | `llama-3-2-3b` | 131,072 | 117,964 | No | No | 0.1425 | - | 0.57 |
 | Llama 3.3 70B | `llama-3-3-70b` | 131,072 | 16,384 | Yes | No | 0.665 | - | 2.66 |
