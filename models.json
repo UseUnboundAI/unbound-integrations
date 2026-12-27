@@ -947,9 +947,11 @@
   {
     "context_length": 1048576,
     "effort": {
+      "default": "high",
       "levels": [
         "low",
-        "high"
+        "high",
+        "max"
       ]
     },
     "family": "deepseek",
@@ -2123,9 +2125,9 @@
     "max_output_tokens": 262144,
     "name": "Mistral 5 Flash",
     "pricing": {
-      "cached_input": "0.011476006",
-      "input": "0.096398439",
-      "output": "0.275424108"
+      "cached_input": "0.011654577",
+      "input": "0.097898439",
+      "output": "0.279709822"
     },
     "reasoning": true,
     "streaming": true,
