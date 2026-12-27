@@ -2343,9 +2343,9 @@
     "max_output_tokens": 16384,
     "name": "GPT-4o Mini",
     "pricing": {
-      "cached_input": "0.076238841",
-      "input": "0.15247768",
-      "output": "0.609910715"
+      "cached_input": "0.07125",
+      "input": "0.1425",
+      "output": "0.57"
     },
     "reasoning": false,
     "streaming": true,
