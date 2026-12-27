@@ -429,7 +429,7 @@
   {
     "context_length": 1000000,
     "effort": {
-      "default": "medium",
+      "default": "high",
       "levels": [
         "low",
         "medium",
@@ -2189,9 +2189,9 @@
     "max_output_tokens": 65536,
     "name": "Muse Glimmer 1.5",
     "pricing": {
-      "cached_input": "0.038",
-      "input": "0.285",
-      "output": "1.14"
+      "cached_input": "0.039316965",
+      "input": "0.294877233",
+      "output": "1.179508929"
     },
     "reasoning": true,
     "streaming": true,
@@ -2343,9 +2343,9 @@
     "max_output_tokens": 16384,
     "name": "GPT-4o Mini",
     "pricing": {
-      "cached_input": "0.082608818",
-      "input": "0.165217635",
-      "output": "0.660870537"
+      "cached_input": "0.07125",
+      "input": "0.1425",
+      "output": "0.57"
     },
     "reasoning": false,
     "streaming": true,
