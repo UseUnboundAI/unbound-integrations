@@ -2125,9 +2125,9 @@
     "max_output_tokens": 262144,
     "name": "Mistral 5 Flash",
     "pricing": {
-      "cached_input": "0.011654577",
-      "input": "0.097898439",
-      "output": "0.279709822"
+      "cached_input": "0.0099",
+      "input": "0.08316",
+      "output": "0.2376"
     },
     "reasoning": true,
     "streaming": true,
@@ -2343,9 +2343,9 @@
     "max_output_tokens": 16384,
     "name": "GPT-4o Mini",
     "pricing": {
-      "cached_input": "0.076029577",
-      "input": "0.152059153",
-      "output": "0.608236608"
+      "cached_input": "0.07125",
+      "input": "0.1425",
+      "output": "0.57"
     },
     "reasoning": false,
     "streaming": true,
@@ -2531,8 +2531,8 @@
     "name": "GPT-5.5 Pro",
     "pricing": {
       "cached_input": null,
-      "input": "29.263392858",
-      "output": "175.580357144"
+      "input": "33.147321429",
+      "output": "198.883928573"
     },
     "reasoning": null,
     "streaming": true,

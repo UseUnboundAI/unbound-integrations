@@ -90,7 +90,7 @@ Retail prices in USD per million tokens. Use the ID in your client. Reserve spac
 | MiniMax M3.1 Flash | `minimax-m3-1-flash` | 1,000,000 | 943,718 | Yes | Yes | 0.1425 | 0.017812 | 0.57 |
 | MiniMax M3 Preview | `minimax-m3-preview` | 200,000 | 128,000 | Yes | No | 0.285 | 0.057 | 1.14 |
 | MiniMax M4 | `minimax-m4` | 1,000,000 | 131,072 | Yes | Yes | 0.95 | 0.059375 | 3.68125 |
-| Mistral 5 Flash | `mistral-5-flash` | 1,048,576 | 262,144 | Yes | Yes | 0.097898439 | 0.011654577 | 0.279709822 |
+| Mistral 5 Flash | `mistral-5-flash` | 1,048,576 | 262,144 | Yes | Yes | 0.08316 | 0.0099 | 0.2376 |
 | Mistral 5 Nano | `mistral-5-nano` | 1,048,576 | 262,144 | No | Yes | 0.048949778 | 0.005827289 | 0.139854912 |
 | Mistral Small 3.2 24B Instruct | `mistral-small-3-2-24b-instruct` | 128,000 | 16,384 | Yes | Yes | 0.07425 | 0.07425 | 0.198 |
 | Muse Glimmer 1.5 | `muse-glimmer-1-5` | 1,048,576 | 65,536 | Yes | Yes | 0.285 | 0.038 | 1.14 |
@@ -100,14 +100,14 @@ Retail prices in USD per million tokens. Use the ID in your client. Reserve spac
 | NVIDIA Nemotron 3.5 Super VL 120B | `nvidia-nemotron-3-5-super-vl-120b-a12b` | 262,144 | 131,072 | No | Yes | 0.20 | 0.038 | 0.475 |
 | NVIDIA Nemotron 3 Nano 30B | `nvidia-nemotron-3-nano-30b-a3b` | 262,144 | 235,929 | No | No | 0.099933379 | - | 0.399733512 |
 | GPT-4o | `openai-gpt-4o-2024-11-20` | 128,000 | 16,384 | Yes | Yes | 2.375 | 1.1875 | 9.50 |
-| GPT-4o Mini | `openai-gpt-4o-mini-2024-07-18` | 128,000 | 16,384 | Yes | No | 0.152059153 | 0.076029577 | 0.608236608 |
+| GPT-4o Mini | `openai-gpt-4o-mini-2024-07-18` | 128,000 | 16,384 | Yes | No | 0.1425 | 0.07125 | 0.57 |
 | GPT-5.2 | `openai-gpt-52` | 256,000 | 128,000 | Yes | No | 1.6625 | 0.16625 | 13.30 |
 | GPT-5.3 Codex | `openai-gpt-53-codex` | 400,000 | 128,000 | Yes | Yes | 1.6625 | 0.16625 | 13.30 |
 | GPT-5.4 | `openai-gpt-54` | 264,000 | 128,000 | Yes | Yes | 2.375 | 0.2375 | 14.25 |
 | GPT-5.4 Mini | `openai-gpt-54-mini` | 400,000 | 128,000 | Yes | Yes | 0.7125 | 0.07125 | 4.275 |
 | GPT-5.4 Pro | `openai-gpt-54-pro` | 264,000 | 128,000 | Yes | Yes | 28.50 | - | 171.00 |
 | GPT-5.5 | `openai-gpt-55` | 264,000 | 128,000 | Yes | Yes | 4.75 | 0.475 | 28.50 |
-| GPT-5.5 Pro | `openai-gpt-55-pro` | 264,000 | 128,000 | Yes | Yes | 29.263392858 | - | 175.580357144 |
+| GPT-5.5 Pro | `openai-gpt-55-pro` | 264,000 | 128,000 | Yes | Yes | 33.147321429 | - | 198.883928573 |
 | GPT-5.6 Luna | `openai-gpt-56-luna` | 264,000 | 128,000 | Yes | Yes | 0.19 | 0.019 | 1.14 |
 | GPT-5.6 Luna Pro | `openai-gpt-56-luna-pro` | 264,000 | 128,000 | Yes | Yes | 0.198 | 0.0198 | 1.188 |
 | GPT-5.6 Sol | `openai-gpt-56-sol` | 264,000 | 128,000 | Yes | Yes | 4.75 | 0.475 | 28.50 |
