@@ -1052,14 +1052,7 @@
     "tools": true
   },
   {
-    "context_length": 1000000,
-    "effort": {
-      "levels": [
-        "low",
-        "medium",
-        "high"
-      ]
-    },
+    "context_length": 1048576,
     "family": "gemini",
     "id": "gemini-3-5-flash",
     "input_modalities": [
@@ -1211,14 +1204,7 @@
     "tools": true
   },
   {
-    "context_length": 1000000,
-    "effort": {
-      "levels": [
-        "low",
-        "medium",
-        "high"
-      ]
-    },
+    "context_length": 1048576,
     "family": "gemini",
     "id": "gemini-4-argon",
     "input_modalities": [
@@ -1569,14 +1555,14 @@
     "tools": true
   },
   {
-    "context_length": 114688,
+    "context_length": 262144,
     "family": "gemma",
     "id": "google-gemma-4-31b-it",
     "input_modalities": [
       "text",
       "image"
     ],
-    "max_output_tokens": 65536,
+    "max_output_tokens": 131072,
     "name": "Google Gemma 4 31B Instruct",
     "pricing": {
       "cached_input": "0.0475",
@@ -1595,7 +1581,7 @@
       "text",
       "image"
     ],
-    "max_output_tokens": 128000,
+    "max_output_tokens": 192000,
     "name": "Grok 4.20",
     "pricing": {
       "cached_input": "0.2277",
@@ -2151,9 +2137,9 @@
     "max_output_tokens": 262144,
     "name": "Mistral 5 Nano",
     "pricing": {
-      "cached_input": "0.005738004",
-      "input": "0.048199778",
-      "output": "0.137712054"
+      "cached_input": "0.005827289",
+      "input": "0.048949778",
+      "output": "0.139854912"
     },
     "reasoning": null,
     "streaming": true,
@@ -2260,7 +2246,7 @@
     "input_modalities": [
       "text"
     ],
-    "max_output_tokens": 32768,
+    "max_output_tokens": 65536,
     "name": "NVIDIA Nemotron 3.5 Lightning 30B",
     "pricing": {
       "cached_input": "0.07425",
@@ -3018,13 +3004,6 @@
   },
   {
     "context_length": 1000000,
-    "effort": {
-      "levels": [
-        "low",
-        "medium",
-        "xhigh"
-      ]
-    },
     "family": "qwen",
     "id": "qwen-3-8-2-4t-a95b",
     "input_modalities": [
