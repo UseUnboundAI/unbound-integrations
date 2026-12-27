@@ -67,7 +67,7 @@ Retail prices in USD per million tokens. Use the ID in your client. Reserve spac
 | GLM 5.4 Uncensored | `glm-5-4-uncensored` | 1,048,576 | 131,072 | Yes | Yes | 1.62 | 0.216 | 2.97 |
 | Google Gemma 3 27B Instruct | `google-gemma-3-27b-it` | 40,000 | 16,384 | No | Yes | 0.114 | 0.114 | 0.19 |
 | Google Gemma 4 26B A4B Instruct | `google-gemma-4-26b-a4b-it` | 262,144 | 131,072 | Yes | Yes | 0.1235 | 0.0475 | 0.38 |
-| Google Gemma 4 31B Instruct | `google-gemma-4-31b-it` | 262,144 | 131,072 | Yes | Yes | 0.114 | 0.0475 | 0.342 |
+| Google Gemma 4 31B Instruct | `google-gemma-4-31b-it` | 114,688 | 65,536 | Yes | Yes | 0.114 | 0.0475 | 0.342 |
 | Grok 4.20 | `grok-4-20` | 192,000 | 192,000 | Yes | Yes | 1.4058 | 0.2277 | 2.8017 |
 | Grok 4.20 Multi-Agent | `grok-4-20-multi-agent` | 200,000 | 200,000 | No | Yes | 1.395089287 | 0.223214287 | 2.790178573 |
 | Grok 4.3 | `grok-4-3` | 192,000 | 192,000 | Yes | Yes | 1.349 | 0.2185 | 2.6885 |

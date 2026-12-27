@@ -1051,6 +1051,13 @@
   },
   {
     "context_length": 1048576,
+    "effort": {
+      "levels": [
+        "low",
+        "medium",
+        "high"
+      ]
+    },
     "family": "gemini",
     "id": "gemini-3-5-flash",
     "input_modalities": [
@@ -1203,6 +1210,13 @@
   },
   {
     "context_length": 1048576,
+    "effort": {
+      "levels": [
+        "low",
+        "medium",
+        "high"
+      ]
+    },
     "family": "gemini",
     "id": "gemini-4-argon",
     "input_modalities": [
@@ -1553,14 +1567,14 @@
     "tools": true
   },
   {
-    "context_length": 262144,
+    "context_length": 114688,
     "family": "gemma",
     "id": "google-gemma-4-31b-it",
     "input_modalities": [
       "text",
       "image"
     ],
-    "max_output_tokens": 131072,
+    "max_output_tokens": 65536,
     "name": "Google Gemma 4 31B Instruct",
     "pricing": {
       "cached_input": "0.0475",
@@ -3002,6 +3016,13 @@
   },
   {
     "context_length": 1000000,
+    "effort": {
+      "levels": [
+        "low",
+        "medium",
+        "xhigh"
+      ]
+    },
     "family": "qwen",
     "id": "qwen-3-8-2-4t-a95b",
     "input_modalities": [
