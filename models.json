@@ -429,7 +429,7 @@
   {
     "context_length": 1000000,
     "effort": {
-      "default": "medium",
+      "default": "high",
       "levels": [
         "low",
         "medium",
@@ -447,9 +447,9 @@
     "max_output_tokens": 128000,
     "name": "Claude Opus 5.5 Fast",
     "pricing": {
-      "cached_input": "0.38",
-      "input": "7.60",
-      "output": "38.00"
+      "cached_input": "0.446428573",
+      "input": "8.928571429",
+      "output": "44.642857144"
     },
     "reasoning": null,
     "streaming": true,
@@ -1581,7 +1581,7 @@
     "pricing": {
       "cached_input": "0.0475",
       "input": "0.114",
-      "output": "0.3515625"
+      "output": "0.342"
     },
     "reasoning": null,
     "streaming": true,
@@ -1789,11 +1789,11 @@
       "text",
       "image"
     ],
-    "max_output_tokens": 65536,
+    "max_output_tokens": 16384,
     "name": "Kimi K2.6",
     "pricing": {
-      "cached_input": "0.16",
-      "input": "0.75",
+      "cached_input": "0.162371135",
+      "input": "0.811855671",
       "output": "3.325"
     },
     "reasoning": null,
@@ -2151,9 +2151,9 @@
     "max_output_tokens": 262144,
     "name": "Mistral 5 Nano",
     "pricing": {
-      "cached_input": "0.005827289",
-      "input": "0.048949778",
-      "output": "0.139854912"
+      "cached_input": "0.005009766",
+      "input": "0.04208259",
+      "output": "0.120234376"
     },
     "reasoning": null,
     "streaming": true,
@@ -2343,9 +2343,9 @@
     "max_output_tokens": 16384,
     "name": "GPT-4o Mini",
     "pricing": {
-      "cached_input": "0.07125",
-      "input": "0.1425",
-      "output": "0.57"
+      "cached_input": "0.08123605",
+      "input": "0.162472099",
+      "output": "0.649888394"
     },
     "reasoning": false,
     "streaming": true,
