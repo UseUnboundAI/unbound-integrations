@@ -947,11 +947,9 @@
   {
     "context_length": 1048576,
     "effort": {
-      "default": "high",
       "levels": [
         "low",
-        "high",
-        "max"
+        "high"
       ]
     },
     "family": "deepseek",
