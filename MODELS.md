@@ -33,7 +33,7 @@ Retail prices in USD per million tokens. Use the ID in your client. Reserve spac
 | DeepSeek V4.1 Flash 1017 Abliterated | `deepseek-v4-1-flash-1017-abliterated` | 512,000 | 131,072 | Yes | No | 0.483247424 | 0.019237177 | 1.932989692 |
 | DeepSeek V4.1 Flash 1017 Ultrafast | `deepseek-v4-1-flash-1017-ultrafast` | 1,048,576 | 131,072 | Yes | Yes | 1.485 | 0.0297 | 5.94 |
 | DeepSeek V4.1 Flash 1017 Uncensored | `deepseek-v4-1-flash-1017-uncensored` | 1,048,576 | 131,072 | Yes | Yes | 0.157 | 0.0078375 | 0.627 |
-| DeepSeek V4.1 Flash 1214 | `deepseek-v4-1-flash-1214` | 1,048,576 | 393,211 | Yes | Yes | 0.1425 | 0.010309279 | 0.57 |
+| DeepSeek V4.1 Flash 1214 | `deepseek-v4-1-flash-1214` | 1,048,576 | 393,211 | Yes | Yes | 0.1425 | 0.007125 | 0.57 |
 | DeepSeek V4.1 Flash 1214 Abliterated FP8 | `deepseek-v4-1-flash-1214-abliterated-fp8` | 1,048,576 | 131,072 | Yes | Yes | 0.1485 | 0.02565 | 0.513 |
 | DeepSeek V4.1 Flash 1214 Fast Abliterated FP8 | `deepseek-v4-1-flash-1214-fast-abliterated-fp8` | 1,048,576 | 131,072 | Yes | Yes | 0.162 | 0.03375 | 0.6075 |
 | DeepSeek V4.1 Flash 1214 Open Uncensored | `deepseek-v4-1-flash-1214-open-uncensored` | 1,048,576 | 131,072 | Yes | Yes | 0.17 | 0.0269325 | 0.64 |
@@ -113,7 +113,7 @@ Retail prices in USD per million tokens. Use the ID in your client. Reserve spac
 | GPT-5.6 Sol | `openai-gpt-56-sol` | 264,000 | 128,000 | Yes | Yes | 4.75 | 0.475 | 28.50 |
 | GPT-5.6 Sol Pro | `openai-gpt-56-sol-pro` | 1,050,000 | 128,000 | Yes | Yes | 4.75 | 0.475 | 28.50 |
 | GPT-5.6 Terra | `openai-gpt-56-terra` | 264,000 | 128,000 | Yes | Yes | 1.90 | 0.19 | 11.40 |
-| GPT-5.6 Terra Pro | `openai-gpt-56-terra-pro` | 264,000 | 128,000 | Yes | Yes | 1.98 | 0.198 | 11.88 |
+| GPT-5.6 Terra Pro | `openai-gpt-56-terra-pro` | 264,000 | 128,000 | Yes | Yes | 2.166294644 | 0.216629465 | 12.997767858 |
 | GPT-6 Astra | `openai-gpt-6-astra` | 272,000 | 128,000 | No | No | 3.221649485 | 0.32216495 | 16.108247424 |
 | GPT-6 Astra Pro | `openai-gpt-6-astra-pro` | 264,000 | 128,000 | Yes | Yes | 9.50 | 0.95 | 47.50 |
 | GPT-6 Luna | `openai-gpt-6-luna` | 272,000 | 128,000 | Yes | No | 0.032216496 | 0.002853883 | 0.142694065 |
