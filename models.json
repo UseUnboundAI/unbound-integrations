@@ -746,7 +746,7 @@
   {
     "context_length": 1048576,
     "effort": {
-      "default": "high",
+      "default": "low",
       "levels": [
         "low",
         "high",
@@ -762,7 +762,7 @@
     "max_output_tokens": 393211,
     "name": "DeepSeek V4.1 Flash 1214",
     "pricing": {
-      "cached_input": "0.007125",
+      "cached_input": "0.010309279",
       "input": "0.1425",
       "output": "0.57"
     },
@@ -947,11 +947,9 @@
   {
     "context_length": 1048576,
     "effort": {
-      "default": "high",
       "levels": [
         "low",
-        "high",
-        "max"
+        "high"
       ]
     },
     "family": "deepseek",
@@ -2125,9 +2123,9 @@
     "max_output_tokens": 262144,
     "name": "Mistral 5 Flash",
     "pricing": {
-      "cached_input": "0.010499443",
-      "input": "0.088195314",
-      "output": "0.251986608"
+      "cached_input": "0.0099",
+      "input": "0.08316",
+      "output": "0.2376"
     },
     "reasoning": true,
     "streaming": true,
@@ -2343,9 +2341,9 @@
     "max_output_tokens": 16384,
     "name": "GPT-4o Mini",
     "pricing": {
-      "cached_input": "0.073158483",
-      "input": "0.146316965",
-      "output": "0.585267858"
+      "cached_input": "0.078147322",
+      "input": "0.156294644",
+      "output": "0.625178573"
     },
     "reasoning": false,
     "streaming": true,
@@ -2578,9 +2576,9 @@
     "max_output_tokens": 128000,
     "name": "GPT-5.6 Luna Pro",
     "pricing": {
-      "cached_input": "0.0198",
-      "input": "0.198",
-      "output": "1.188"
+      "cached_input": "0.02008259",
+      "input": "0.200825894",
+      "output": "1.204955358"
     },
     "reasoning": true,
     "streaming": true,
