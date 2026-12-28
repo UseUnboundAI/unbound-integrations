@@ -21,7 +21,7 @@ Retail prices in USD per million tokens. Use the ID in your client. Reserve spac
 | Claude Opus 4.8 | `claude-opus-4-8` | 1,000,000 | 128,000 | Yes | Yes | 4.75 | 0.475 | 23.75 |
 | Claude Opus 5 | `claude-opus-5` | 1,000,000 | 128,000 | Yes | Yes | 4.75 | 0.475 | 23.75 |
 | Claude Opus 5.5 | `claude-opus-5-5` | 1,000,000 | 128,000 | Yes | Yes | 3.80 | 0.19 | 19.00 |
-| Claude Opus 5.5 Fast | `claude-opus-5-5-fast` | 1,000,000 | 128,000 | Yes | Yes | 7.60 | 0.38 | 38.00 |
+| Claude Opus 5.5 Fast | `claude-opus-5-5-fast` | 1,000,000 | 128,000 | Yes | Yes | 8.928571429 | 0.446428573 | 44.642857144 |
 | Claude Opus 5.6 | `claude-opus-5-6` | 1,000,000 | 128,000 | Yes | Yes | 3.80 | 0.19 | 19.00 |
 | Claude Opus 5 Fast | `claude-opus-5-fast` | 1,000,000 | 128,000 | Yes | Yes | 9.50 | 0.95 | 47.50 |
 | Claude Sonnet 4.6 | `claude-sonnet-4-6` | 1,000,000 | 128,000 | Yes | Yes | 2.85 | 0.285 | 14.25 |
@@ -93,14 +93,14 @@ Retail prices in USD per million tokens. Use the ID in your client. Reserve spac
 | Mistral 5 Flash | `mistral-5-flash` | 1,048,576 | 262,144 | Yes | Yes | 0.088195314 | 0.010499443 | 0.251986608 |
 | Mistral 5 Nano | `mistral-5-nano` | 1,048,576 | 262,144 | No | Yes | 0.048949778 | 0.005827289 | 0.139854912 |
 | Mistral Small 3.2 24B Instruct | `mistral-small-3-2-24b-instruct` | 128,000 | 16,384 | Yes | Yes | 0.07425 | 0.07425 | 0.198 |
-| Muse Glimmer 1.5 | `muse-glimmer-1-5` | 1,048,576 | 65,536 | Yes | Yes | 0.294877233 | 0.039316965 | 1.179508929 |
+| Muse Glimmer 1.5 | `muse-glimmer-1-5` | 1,048,576 | 65,536 | Yes | Yes | 0.331473215 | 0.044196429 | 1.325892858 |
 | Muse Spark Open | `muse-spark-open` | 1,048,576 | 65,536 | Yes | Yes | 1.484375 | 0.178125 | 5.046875 |
 | Muse Wonder | `muse-wonder` | 1,048,576 | 943,718 | Yes | Yes | 4.75 | 0.2375 | 23.75 |
 | NVIDIA Nemotron 3.5 Lightning 30B | `nvidia-nemotron-3-5-lightning-30b-a3b` | 262,144 | 65,536 | Yes | No | 0.07425 | 0.07425 | 0.297 |
 | NVIDIA Nemotron 3.5 Super VL 120B | `nvidia-nemotron-3-5-super-vl-120b-a12b` | 262,144 | 131,072 | No | Yes | 0.20 | 0.038 | 0.475 |
 | NVIDIA Nemotron 3 Nano 30B | `nvidia-nemotron-3-nano-30b-a3b` | 262,144 | 235,929 | No | No | 0.099933379 | - | 0.399733512 |
 | GPT-4o | `openai-gpt-4o-2024-11-20` | 128,000 | 16,384 | Yes | Yes | 2.375 | 1.1875 | 9.50 |
-| GPT-4o Mini | `openai-gpt-4o-mini-2024-07-18` | 128,000 | 16,384 | Yes | No | 0.1425 | 0.07125 | 0.57 |
+| GPT-4o Mini | `openai-gpt-4o-mini-2024-07-18` | 128,000 | 16,384 | Yes | No | 0.146316965 | 0.073158483 | 0.585267858 |
 | GPT-5.2 | `openai-gpt-52` | 256,000 | 128,000 | Yes | No | 1.6625 | 0.16625 | 13.30 |
 | GPT-5.3 Codex | `openai-gpt-53-codex` | 400,000 | 128,000 | Yes | Yes | 1.6625 | 0.16625 | 13.30 |
 | GPT-5.4 | `openai-gpt-54` | 264,000 | 128,000 | Yes | Yes | 2.375 | 0.2375 | 14.25 |
