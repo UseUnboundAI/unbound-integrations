@@ -76,7 +76,7 @@ Retail prices in USD per million tokens. Use the ID in your client. Reserve spac
 | Grok 4.7 | `grok-4-7` | 192,000 | 192,000 | Yes | Yes | 2.1565 | 0.5415 | 6.46 |
 | Tencent HY4 | `hy4` | 1,048,576 | 65,536 | Yes | Yes | 0.990375 | 0.049875 | 2.9699375 |
 | Inkling 2 Mini | `inkling-2-mini` | 1,048,576 | 65,536 | Yes | Yes | 0.114 | 0.0228 | 0.475 |
-| Kimi K2.6 | `kimi-k2-6` | 262,144 | 16,384 | Yes | Yes | 0.75 | 0.16 | 3.325 |
+| Kimi K2.6 | `kimi-k2-6` | 262,144 | 16,384 | Yes | Yes | 0.811855671 | 0.162371135 | 3.325 |
 | Kimi K2.7 Code | `kimi-k2-7-code` | 262,144 | 235,929 | Yes | Yes | 0.999333778 | 0.199866757 | 4.996668889 |
 | Kimi K3 | `kimi-k3` | 1,048,576 | 900,000 | Yes | Yes | 1.546391753 | 0.154639177 | 7.731958764 |
 | Kimi K3.1 Pro | `kimi-k3-1-pro` | 1,048,576 | 943,718 | Yes | Yes | 1.030927836 | 0.103092785 | 5.154639177 |
@@ -90,7 +90,7 @@ Retail prices in USD per million tokens. Use the ID in your client. Reserve spac
 | MiniMax M3.1 Flash | `minimax-m3-1-flash` | 1,000,000 | 943,718 | Yes | Yes | 0.1425 | 0.017812 | 0.57 |
 | MiniMax M3 Preview | `minimax-m3-preview` | 200,000 | 128,000 | Yes | No | 0.285 | 0.057 | 1.14 |
 | MiniMax M4 | `minimax-m4` | 1,000,000 | 131,072 | Yes | Yes | 0.95 | 0.059375 | 3.68125 |
-| Mistral 5 Flash | `mistral-5-flash` | 1,048,576 | 262,144 | Yes | Yes | 0.096398439 | 0.011476006 | 0.275424108 |
+| Mistral 5 Flash | `mistral-5-flash` | 1,048,576 | 262,144 | Yes | Yes | 0.097898439 | 0.011654577 | 0.279709822 |
 | Mistral 5 Nano | `mistral-5-nano` | 1,048,576 | 262,144 | No | Yes | 0.048949778 | 0.005827289 | 0.139854912 |
 | Mistral Small 3.2 24B Instruct | `mistral-small-3-2-24b-instruct` | 128,000 | 16,384 | Yes | Yes | 0.07425 | 0.07425 | 0.198 |
 | Muse Glimmer 1.5 | `muse-glimmer-1-5` | 1,048,576 | 65,536 | Yes | Yes | 0.285 | 0.038 | 1.14 |
@@ -102,7 +102,7 @@ Retail prices in USD per million tokens. Use the ID in your client. Reserve spac
 | GPT-4o | `openai-gpt-4o-2024-11-20` | 128,000 | 16,384 | Yes | Yes | 2.375 | 1.1875 | 9.50 |
 | GPT-4o Mini | `openai-gpt-4o-mini-2024-07-18` | 128,000 | 16,384 | Yes | No | 0.1425 | 0.07125 | 0.57 |
 | GPT-5.2 | `openai-gpt-52` | 256,000 | 128,000 | Yes | No | 1.6625 | 0.16625 | 13.30 |
-| GPT-5.3 Codex | `openai-gpt-53-codex` | 400,000 | 128,000 | Yes | Yes | 1.6625 | 0.16625 | 13.30 |
+| GPT-5.3 Codex | `openai-gpt-53-codex` | 400,000 | 128,000 | Yes | Yes | 1.707031251 | 0.170703126 | 13.65625 |
 | GPT-5.4 | `openai-gpt-54` | 264,000 | 128,000 | Yes | Yes | 2.375 | 0.2375 | 14.25 |
 | GPT-5.4 Mini | `openai-gpt-54-mini` | 400,000 | 128,000 | Yes | Yes | 0.7125 | 0.07125 | 4.275 |
 | GPT-5.4 Pro | `openai-gpt-54-pro` | 264,000 | 128,000 | Yes | Yes | 28.50 | - | 171.00 |
