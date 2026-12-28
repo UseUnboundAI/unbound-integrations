@@ -2343,9 +2343,9 @@
     "max_output_tokens": 16384,
     "name": "GPT-4o Mini",
     "pricing": {
-      "cached_input": "0.07125",
-      "input": "0.1425",
-      "output": "0.57"
+      "cached_input": "0.076690849",
+      "input": "0.153381697",
+      "output": "0.613526787"
     },
     "reasoning": false,
     "streaming": true,
@@ -2396,9 +2396,9 @@
     "max_output_tokens": 128000,
     "name": "GPT-5.3 Codex",
     "pricing": {
-      "cached_input": "0.170078126",
-      "input": "1.700781251",
-      "output": "13.60625"
+      "cached_input": "0.16625",
+      "input": "1.6625",
+      "output": "13.30"
     },
     "reasoning": true,
     "streaming": true,
