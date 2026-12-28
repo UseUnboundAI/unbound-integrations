@@ -33,7 +33,7 @@ Retail prices in USD per million tokens. Use the ID in your client. Reserve spac
 | DeepSeek V4.1 Flash 1017 Abliterated | `deepseek-v4-1-flash-1017-abliterated` | 512,000 | 131,072 | Yes | No | 0.483247424 | 0.019237177 | 1.932989692 |
 | DeepSeek V4.1 Flash 1017 Ultrafast | `deepseek-v4-1-flash-1017-ultrafast` | 1,048,576 | 131,072 | Yes | Yes | 1.485 | 0.0297 | 5.94 |
 | DeepSeek V4.1 Flash 1017 Uncensored | `deepseek-v4-1-flash-1017-uncensored` | 1,048,576 | 131,072 | Yes | Yes | 0.157 | 0.0078375 | 0.627 |
-| DeepSeek V4.1 Flash 1214 | `deepseek-v4-1-flash-1214` | 1,048,576 | 393,211 | Yes | Yes | 0.1425 | 0.007125 | 0.57 |
+| DeepSeek V4.1 Flash 1214 | `deepseek-v4-1-flash-1214` | 1,048,576 | 393,211 | Yes | Yes | 0.1425 | 0.010309279 | 0.57 |
 | DeepSeek V4.1 Flash 1214 Abliterated FP8 | `deepseek-v4-1-flash-1214-abliterated-fp8` | 1,048,576 | 131,072 | Yes | Yes | 0.1485 | 0.02565 | 0.513 |
 | DeepSeek V4.1 Flash 1214 Fast Abliterated FP8 | `deepseek-v4-1-flash-1214-fast-abliterated-fp8` | 1,048,576 | 131,072 | Yes | Yes | 0.162 | 0.03375 | 0.6075 |
 | DeepSeek V4.1 Flash 1214 Open Uncensored | `deepseek-v4-1-flash-1214-open-uncensored` | 1,048,576 | 131,072 | Yes | Yes | 0.17 | 0.0269325 | 0.64 |
@@ -71,12 +71,12 @@ Retail prices in USD per million tokens. Use the ID in your client. Reserve spac
 | Grok 4.20 | `grok-4-20` | 192,000 | 192,000 | Yes | Yes | 1.4058 | 0.2277 | 2.8017 |
 | Grok 4.20 Multi-Agent | `grok-4-20-multi-agent` | 200,000 | 131,072 | No | Yes | 1.349 | 0.2185 | 2.6885 |
 | Grok 4.3 | `grok-4-3` | 192,000 | 192,000 | Yes | Yes | 1.349 | 0.2185 | 2.6885 |
-| Grok 4.5 | `grok-4-5` | 192,000 | 128,000 | Yes | Yes | 2.209821429 | 0.331473215 | 6.629464287 |
+| Grok 4.5 | `grok-4-5` | 192,000 | 128,000 | Yes | Yes | 2.1565 | 0.323 | 6.46 |
 | Grok 4.6 | `grok-4-6` | 192,000 | 192,000 | Yes | Yes | 2.1565 | 0.5415 | 6.46 |
 | Grok 4.7 | `grok-4-7` | 192,000 | 192,000 | Yes | Yes | 2.1565 | 0.5415 | 6.46 |
 | Tencent HY4 | `hy4` | 1,048,576 | 65,536 | Yes | Yes | 0.990375 | 0.049875 | 2.9699375 |
 | Inkling 2 Mini | `inkling-2-mini` | 1,048,576 | 65,536 | Yes | Yes | 0.114 | 0.0228 | 0.475 |
-| Kimi K2.6 | `kimi-k2-6` | 262,144 | 65,536 | Yes | Yes | 0.75 | 0.16 | 3.325 |
+| Kimi K2.6 | `kimi-k2-6` | 262,144 | 16,384 | Yes | Yes | 0.75 | 0.16 | 3.325 |
 | Kimi K2.7 Code | `kimi-k2-7-code` | 262,144 | 235,929 | Yes | Yes | 0.999333778 | 0.199866757 | 4.996668889 |
 | Kimi K3 | `kimi-k3` | 1,048,576 | 900,000 | Yes | Yes | 1.546391753 | 0.154639177 | 7.731958764 |
 | Kimi K3.1 Pro | `kimi-k3-1-pro` | 1,048,576 | 943,718 | Yes | Yes | 1.030927836 | 0.103092785 | 5.154639177 |
@@ -90,10 +90,10 @@ Retail prices in USD per million tokens. Use the ID in your client. Reserve spac
 | MiniMax M3.1 Flash | `minimax-m3-1-flash` | 1,000,000 | 943,718 | Yes | Yes | 0.1425 | 0.017812 | 0.57 |
 | MiniMax M3 Preview | `minimax-m3-preview` | 200,000 | 128,000 | Yes | No | 0.285 | 0.057 | 1.14 |
 | MiniMax M4 | `minimax-m4` | 1,000,000 | 131,072 | Yes | Yes | 0.95 | 0.059375 | 3.68125 |
-| Mistral 5 Flash | `mistral-5-flash` | 1,048,576 | 262,144 | Yes | Yes | 0.08316 | 0.0099 | 0.2376 |
+| Mistral 5 Flash | `mistral-5-flash` | 1,048,576 | 262,144 | Yes | Yes | 0.096398439 | 0.011476006 | 0.275424108 |
 | Mistral 5 Nano | `mistral-5-nano` | 1,048,576 | 262,144 | No | Yes | 0.048949778 | 0.005827289 | 0.139854912 |
 | Mistral Small 3.2 24B Instruct | `mistral-small-3-2-24b-instruct` | 128,000 | 16,384 | Yes | Yes | 0.07425 | 0.07425 | 0.198 |
-| Muse Glimmer 1.5 | `muse-glimmer-1-5` | 1,048,576 | 65,536 | Yes | Yes | 0.331473215 | 0.044196429 | 1.325892858 |
+| Muse Glimmer 1.5 | `muse-glimmer-1-5` | 1,048,576 | 65,536 | Yes | Yes | 0.285 | 0.038 | 1.14 |
 | Muse Spark Open | `muse-spark-open` | 1,048,576 | 65,536 | Yes | Yes | 1.484375 | 0.178125 | 5.046875 |
 | Muse Wonder | `muse-wonder` | 1,048,576 | 943,718 | Yes | Yes | 4.75 | 0.2375 | 23.75 |
 | NVIDIA Nemotron 3.5 Lightning 30B | `nvidia-nemotron-3-5-lightning-30b-a3b` | 262,144 | 65,536 | Yes | No | 0.07425 | 0.07425 | 0.297 |
