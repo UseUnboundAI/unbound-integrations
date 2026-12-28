@@ -429,7 +429,7 @@
   {
     "context_length": 1000000,
     "effort": {
-      "default": "high",
+      "default": "medium",
       "levels": [
         "low",
         "medium",
@@ -447,9 +447,9 @@
     "max_output_tokens": 128000,
     "name": "Claude Opus 5.5 Fast",
     "pricing": {
-      "cached_input": "0.446428573",
-      "input": "8.928571429",
-      "output": "44.642857144"
+      "cached_input": "0.38",
+      "input": "7.60",
+      "output": "38.00"
     },
     "reasoning": null,
     "streaming": true,
@@ -2341,9 +2341,9 @@
     "max_output_tokens": 16384,
     "name": "GPT-4o Mini",
     "pricing": {
-      "cached_input": "0.078147322",
-      "input": "0.156294644",
-      "output": "0.625178573"
+      "cached_input": "0.07125",
+      "input": "0.1425",
+      "output": "0.57"
     },
     "reasoning": false,
     "streaming": true,
