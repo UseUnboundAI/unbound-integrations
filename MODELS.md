@@ -102,14 +102,14 @@ Retail prices in USD per million tokens. Use the ID in your client. Reserve spac
 | GPT-4o | `openai-gpt-4o-2024-11-20` | 128,000 | 16,384 | Yes | Yes | 2.375 | 1.1875 | 9.50 |
 | GPT-4o Mini | `openai-gpt-4o-mini-2024-07-18` | 128,000 | 16,384 | Yes | No | 0.1425 | 0.07125 | 0.57 |
 | GPT-5.2 | `openai-gpt-52` | 256,000 | 128,000 | Yes | No | 1.6625 | 0.16625 | 13.30 |
-| GPT-5.3 Codex | `openai-gpt-53-codex` | 400,000 | 128,000 | Yes | Yes | 1.707031251 | 0.170703126 | 13.65625 |
+| GPT-5.3 Codex | `openai-gpt-53-codex` | 400,000 | 128,000 | Yes | Yes | 1.6625 | 0.16625 | 13.30 |
 | GPT-5.4 | `openai-gpt-54` | 264,000 | 128,000 | Yes | Yes | 2.375 | 0.2375 | 14.25 |
 | GPT-5.4 Mini | `openai-gpt-54-mini` | 400,000 | 128,000 | Yes | Yes | 0.7125 | 0.07125 | 4.275 |
 | GPT-5.4 Pro | `openai-gpt-54-pro` | 264,000 | 128,000 | Yes | Yes | 28.50 | - | 171.00 |
 | GPT-5.5 | `openai-gpt-55` | 264,000 | 128,000 | Yes | Yes | 4.75 | 0.475 | 28.50 |
 | GPT-5.5 Pro | `openai-gpt-55-pro` | 264,000 | 128,000 | Yes | Yes | 33.147321429 | - | 198.883928573 |
 | GPT-5.6 Luna | `openai-gpt-56-luna` | 264,000 | 128,000 | Yes | Yes | 0.19 | 0.019 | 1.14 |
-| GPT-5.6 Luna Pro | `openai-gpt-56-luna-pro` | 264,000 | 128,000 | Yes | Yes | 0.200825894 | 0.02008259 | 1.204955358 |
+| GPT-5.6 Luna Pro | `openai-gpt-56-luna-pro` | 264,000 | 128,000 | Yes | Yes | 0.204598215 | 0.020459822 | 1.227589287 |
 | GPT-5.6 Sol | `openai-gpt-56-sol` | 264,000 | 128,000 | Yes | Yes | 4.75 | 0.475 | 28.50 |
 | GPT-5.6 Sol Pro | `openai-gpt-56-sol-pro` | 1,050,000 | 128,000 | Yes | Yes | 4.75 | 0.475 | 28.50 |
 | GPT-5.6 Terra | `openai-gpt-56-terra` | 264,000 | 128,000 | Yes | Yes | 1.90 | 0.19 | 11.40 |

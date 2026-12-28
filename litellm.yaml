@@ -2048,18 +2048,18 @@
       "litellm_params": {
         "api_base": "https://api.useunbound.ai/v1",
         "api_key": "os.environ/UNBOUND_API_KEY",
-        "cache_read_input_token_cost": 1.70703126e-07,
-        "input_cost_per_token": 1.707031251e-06,
+        "cache_read_input_token_cost": 1.6625e-07,
+        "input_cost_per_token": 1.6625e-06,
         "model": "openai/openai-gpt-53-codex",
-        "output_cost_per_token": 1.365625e-05
+        "output_cost_per_token": 1.33e-05
       },
       "model_info": {
-        "cache_read_input_token_cost": 1.70703126e-07,
-        "input_cost_per_token": 1.707031251e-06,
+        "cache_read_input_token_cost": 1.6625e-07,
+        "input_cost_per_token": 1.6625e-06,
         "max_input_tokens": 400000,
         "max_output_tokens": 128000,
         "mode": "chat",
-        "output_cost_per_token": 1.365625e-05,
+        "output_cost_per_token": 1.33e-05,
         "supports_function_calling": true,
         "supports_vision": true
       },
@@ -2191,18 +2191,18 @@
       "litellm_params": {
         "api_base": "https://api.useunbound.ai/v1",
         "api_key": "os.environ/UNBOUND_API_KEY",
-        "cache_read_input_token_cost": 2.008259e-08,
-        "input_cost_per_token": 2.00825894e-07,
+        "cache_read_input_token_cost": 2.0459822e-08,
+        "input_cost_per_token": 2.04598215e-07,
         "model": "openai/openai-gpt-56-luna-pro",
-        "output_cost_per_token": 1.204955358e-06
+        "output_cost_per_token": 1.227589287e-06
       },
       "model_info": {
-        "cache_read_input_token_cost": 2.008259e-08,
-        "input_cost_per_token": 2.00825894e-07,
+        "cache_read_input_token_cost": 2.0459822e-08,
+        "input_cost_per_token": 2.04598215e-07,
         "max_input_tokens": 264000,
         "max_output_tokens": 128000,
         "mode": "chat",
-        "output_cost_per_token": 1.204955358e-06,
+        "output_cost_per_token": 1.227589287e-06,
         "supports_function_calling": true,
         "supports_vision": true
       },

@@ -2394,9 +2394,9 @@
     "max_output_tokens": 128000,
     "name": "GPT-5.3 Codex",
     "pricing": {
-      "cached_input": "0.170703126",
-      "input": "1.707031251",
-      "output": "13.65625"
+      "cached_input": "0.16625",
+      "input": "1.6625",
+      "output": "13.30"
     },
     "reasoning": true,
     "streaming": true,
@@ -2576,9 +2576,9 @@
     "max_output_tokens": 128000,
     "name": "GPT-5.6 Luna Pro",
     "pricing": {
-      "cached_input": "0.02008259",
-      "input": "0.200825894",
-      "output": "1.204955358"
+      "cached_input": "0.020459822",
+      "input": "0.204598215",
+      "output": "1.227589287"
     },
     "reasoning": true,
     "streaming": true,
