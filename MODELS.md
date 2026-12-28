@@ -69,7 +69,7 @@ Retail prices in USD per million tokens. Use the ID in your client. Reserve spac
 | Google Gemma 4 26B A4B Instruct | `google-gemma-4-26b-a4b-it` | 262,144 | 131,072 | Yes | Yes | 0.1235 | 0.0475 | 0.38 |
 | Google Gemma 4 31B Instruct | `google-gemma-4-31b-it` | 114,688 | 65,536 | Yes | Yes | 0.114 | 0.0475 | 0.342 |
 | Grok 4.20 | `grok-4-20` | 192,000 | 192,000 | Yes | Yes | 1.4058 | 0.2277 | 2.8017 |
-| Grok 4.20 Multi-Agent | `grok-4-20-multi-agent` | 200,000 | 131,072 | No | Yes | 1.349 | 0.2185 | 2.6885 |
+| Grok 4.20 Multi-Agent | `grok-4-20-multi-agent` | 200,000 | 200,000 | No | Yes | 1.395089287 | 0.223214287 | 2.790178573 |
 | Grok 4.3 | `grok-4-3` | 192,000 | 192,000 | Yes | Yes | 1.349 | 0.2185 | 2.6885 |
 | Grok 4.5 | `grok-4-5` | 192,000 | 128,000 | Yes | Yes | 2.1565 | 0.323 | 6.46 |
 | Grok 4.6 | `grok-4-6` | 192,000 | 192,000 | Yes | Yes | 2.1565 | 0.5415 | 6.46 |
@@ -109,11 +109,11 @@ Retail prices in USD per million tokens. Use the ID in your client. Reserve spac
 | GPT-5.5 | `openai-gpt-55` | 264,000 | 128,000 | Yes | Yes | 4.75 | 0.475 | 28.50 |
 | GPT-5.5 Pro | `openai-gpt-55-pro` | 264,000 | 128,000 | Yes | Yes | 33.147321429 | - | 198.883928573 |
 | GPT-5.6 Luna | `openai-gpt-56-luna` | 264,000 | 128,000 | Yes | Yes | 0.19 | 0.019 | 1.14 |
-| GPT-5.6 Luna Pro | `openai-gpt-56-luna-pro` | 264,000 | 128,000 | Yes | Yes | 0.204598215 | 0.020459822 | 1.227589287 |
+| GPT-5.6 Luna Pro | `openai-gpt-56-luna-pro` | 264,000 | 128,000 | Yes | Yes | 0.21091518 | 0.021091519 | 1.265491073 |
 | GPT-5.6 Sol | `openai-gpt-56-sol` | 264,000 | 128,000 | Yes | Yes | 4.75 | 0.475 | 28.50 |
 | GPT-5.6 Sol Pro | `openai-gpt-56-sol-pro` | 1,050,000 | 128,000 | Yes | Yes | 4.75 | 0.475 | 28.50 |
 | GPT-5.6 Terra | `openai-gpt-56-terra` | 264,000 | 128,000 | Yes | Yes | 1.90 | 0.19 | 11.40 |
-| GPT-5.6 Terra Pro | `openai-gpt-56-terra-pro` | 264,000 | 128,000 | Yes | Yes | 2.166294644 | 0.216629465 | 12.997767858 |
+| GPT-5.6 Terra Pro | `openai-gpt-56-terra-pro` | 264,000 | 128,000 | Yes | Yes | 1.98 | 0.198 | 11.88 |
 | GPT-6 Astra | `openai-gpt-6-astra` | 272,000 | 128,000 | No | No | 3.221649485 | 0.32216495 | 16.108247424 |
 | GPT-6 Astra Pro | `openai-gpt-6-astra-pro` | 264,000 | 128,000 | Yes | Yes | 9.50 | 0.95 | 47.50 |
 | GPT-6 Luna | `openai-gpt-6-luna` | 272,000 | 128,000 | Yes | No | 0.032216496 | 0.002853883 | 0.142694065 |

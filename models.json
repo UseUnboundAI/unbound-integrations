@@ -1612,12 +1612,12 @@
       "text",
       "image"
     ],
-    "max_output_tokens": 131072,
+    "max_output_tokens": 200000,
     "name": "Grok 4.20 Multi-Agent",
     "pricing": {
-      "cached_input": "0.2185",
-      "input": "1.349",
-      "output": "2.6885"
+      "cached_input": "0.223214287",
+      "input": "1.395089287",
+      "output": "2.790178573"
     },
     "reasoning": null,
     "streaming": true,
@@ -2576,9 +2576,9 @@
     "max_output_tokens": 128000,
     "name": "GPT-5.6 Luna Pro",
     "pricing": {
-      "cached_input": "0.020459822",
-      "input": "0.204598215",
-      "output": "1.227589287"
+      "cached_input": "0.021091519",
+      "input": "0.21091518",
+      "output": "1.265491073"
     },
     "reasoning": true,
     "streaming": true,
@@ -2672,9 +2672,9 @@
     "max_output_tokens": 128000,
     "name": "GPT-5.6 Terra Pro",
     "pricing": {
-      "cached_input": "0.216629465",
-      "input": "2.166294644",
-      "output": "12.997767858"
+      "cached_input": "0.198",
+      "input": "1.98",
+      "output": "11.88"
     },
     "reasoning": true,
     "streaming": true,

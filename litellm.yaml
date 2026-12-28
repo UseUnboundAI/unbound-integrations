@@ -1361,18 +1361,18 @@
       "litellm_params": {
         "api_base": "https://api.useunbound.ai/v1",
         "api_key": "os.environ/UNBOUND_API_KEY",
-        "cache_read_input_token_cost": 2.185e-07,
-        "input_cost_per_token": 1.349e-06,
+        "cache_read_input_token_cost": 2.23214287e-07,
+        "input_cost_per_token": 1.395089287e-06,
         "model": "openai/grok-4-20-multi-agent",
-        "output_cost_per_token": 2.6885e-06
+        "output_cost_per_token": 2.790178573e-06
       },
       "model_info": {
-        "cache_read_input_token_cost": 2.185e-07,
-        "input_cost_per_token": 1.349e-06,
+        "cache_read_input_token_cost": 2.23214287e-07,
+        "input_cost_per_token": 1.395089287e-06,
         "max_input_tokens": 200000,
-        "max_output_tokens": 131072,
+        "max_output_tokens": 200000,
         "mode": "chat",
-        "output_cost_per_token": 2.6885e-06,
+        "output_cost_per_token": 2.790178573e-06,
         "supports_function_calling": false,
         "supports_vision": true
       },
@@ -2191,18 +2191,18 @@
       "litellm_params": {
         "api_base": "https://api.useunbound.ai/v1",
         "api_key": "os.environ/UNBOUND_API_KEY",
-        "cache_read_input_token_cost": 2.0459822e-08,
-        "input_cost_per_token": 2.04598215e-07,
+        "cache_read_input_token_cost": 2.1091519e-08,
+        "input_cost_per_token": 2.1091518e-07,
         "model": "openai/openai-gpt-56-luna-pro",
-        "output_cost_per_token": 1.227589287e-06
+        "output_cost_per_token": 1.265491073e-06
       },
       "model_info": {
-        "cache_read_input_token_cost": 2.0459822e-08,
-        "input_cost_per_token": 2.04598215e-07,
+        "cache_read_input_token_cost": 2.1091519e-08,
+        "input_cost_per_token": 2.1091518e-07,
         "max_input_tokens": 264000,
         "max_output_tokens": 128000,
         "mode": "chat",
-        "output_cost_per_token": 1.227589287e-06,
+        "output_cost_per_token": 1.265491073e-06,
         "supports_function_calling": true,
         "supports_vision": true
       },
@@ -2275,18 +2275,18 @@
       "litellm_params": {
         "api_base": "https://api.useunbound.ai/v1",
         "api_key": "os.environ/UNBOUND_API_KEY",
-        "cache_read_input_token_cost": 2.16629465e-07,
-        "input_cost_per_token": 2.166294644e-06,
+        "cache_read_input_token_cost": 1.98e-07,
+        "input_cost_per_token": 1.98e-06,
         "model": "openai/openai-gpt-56-terra-pro",
-        "output_cost_per_token": 1.2997767858e-05
+        "output_cost_per_token": 1.188e-05
       },
       "model_info": {
-        "cache_read_input_token_cost": 2.16629465e-07,
-        "input_cost_per_token": 2.166294644e-06,
+        "cache_read_input_token_cost": 1.98e-07,
+        "input_cost_per_token": 1.98e-06,
         "max_input_tokens": 264000,
         "max_output_tokens": 128000,
         "mode": "chat",
-        "output_cost_per_token": 1.2997767858e-05,
+        "output_cost_per_token": 1.188e-05,
         "supports_function_calling": true,
         "supports_vision": true
       },
