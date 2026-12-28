@@ -2322,7 +2322,7 @@
     "input_modalities": [
       "text"
     ],
-    "max_output_tokens": 16384,
+    "max_output_tokens": 182520,
     "name": "NVIDIA Nemotron 3 Ultra",
     "pricing": {
       "cached_input": "0.095",
