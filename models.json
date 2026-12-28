@@ -2343,9 +2343,9 @@
     "max_output_tokens": 16384,
     "name": "GPT-4o Mini",
     "pricing": {
-      "cached_input": "0.076690849",
-      "input": "0.153381697",
-      "output": "0.613526787"
+      "cached_input": "0.07125",
+      "input": "0.1425",
+      "output": "0.57"
     },
     "reasoning": false,
     "streaming": true,
@@ -2578,9 +2578,9 @@
     "max_output_tokens": 128000,
     "name": "GPT-5.6 Luna Pro",
     "pricing": {
-      "cached_input": "0.021091519",
-      "input": "0.21091518",
-      "output": "1.265491073"
+      "cached_input": "0.0198",
+      "input": "0.198",
+      "output": "1.188"
     },
     "reasoning": true,
     "streaming": true,
