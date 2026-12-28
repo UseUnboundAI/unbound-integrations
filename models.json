@@ -2187,9 +2187,9 @@
     "max_output_tokens": 65536,
     "name": "Muse Glimmer 1.5",
     "pricing": {
-      "cached_input": "0.044196429",
-      "input": "0.331473215",
-      "output": "1.325892858"
+      "cached_input": "0.04025",
+      "input": "0.301875",
+      "output": "1.2075"
     },
     "reasoning": true,
     "streaming": true,
