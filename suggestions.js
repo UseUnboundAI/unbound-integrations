@@ -380,6 +380,10 @@ export default [
     "label": "NVIDIA Nemotron 3 Nano 30B"
   },
   {
+    "id": "nvidia-nemotron-3-ultra-550b-a55b",
+    "label": "NVIDIA Nemotron 3 Ultra"
+  },
+  {
     "id": "openai-gpt-4o-2024-11-20",
     "label": "GPT-4o"
   },

@@ -99,6 +99,7 @@ Retail prices in USD per million tokens. Use the ID in your client. Reserve spac
 | NVIDIA Nemotron 3.5 Lightning 30B | `nvidia-nemotron-3-5-lightning-30b-a3b` | 262,144 | 65,536 | Yes | No | 0.07425 | 0.07425 | 0.297 |
 | NVIDIA Nemotron 3.5 Super VL 120B | `nvidia-nemotron-3-5-super-vl-120b-a12b` | 262,144 | 131,072 | No | Yes | 0.20 | 0.038 | 0.475 |
 | NVIDIA Nemotron 3 Nano 30B | `nvidia-nemotron-3-nano-30b-a3b` | 262,144 | 235,929 | No | No | 0.099933379 | - | 0.399733512 |
+| NVIDIA Nemotron 3 Ultra | `nvidia-nemotron-3-ultra-550b-a55b` | 202,800 | 16,384 | Yes | No | 0.475 | 0.095 | 2.157844 |
 | GPT-4o | `openai-gpt-4o-2024-11-20` | 128,000 | 16,384 | Yes | Yes | 2.375 | 1.1875 | 9.50 |
 | GPT-4o Mini | `openai-gpt-4o-mini-2024-07-18` | 128,000 | 16,384 | Yes | No | 0.1425 | 0.07125 | 0.57 |
 | GPT-5.2 | `openai-gpt-52` | 256,000 | 128,000 | Yes | No | 1.6625 | 0.16625 | 13.30 |
@@ -114,16 +115,16 @@ Retail prices in USD per million tokens. Use the ID in your client. Reserve spac
 | GPT-5.6 Sol Pro | `openai-gpt-56-sol-pro` | 1,050,000 | 128,000 | Yes | Yes | 4.75 | 0.475 | 28.50 |
 | GPT-5.6 Terra | `openai-gpt-56-terra` | 264,000 | 128,000 | Yes | Yes | 1.90 | 0.19 | 11.40 |
 | GPT-5.6 Terra Pro | `openai-gpt-56-terra-pro` | 264,000 | 128,000 | Yes | Yes | 1.98 | 0.198 | 11.88 |
-| GPT-6 Astra | `openai-gpt-6-astra` | 272,000 | 128,000 | No | No | 3.221649485 | 0.32216495 | 16.108247424 |
+| GPT-6 Astra | `openai-gpt-6-astra` | 272,000 | 128,000 | No | No | 9.50 | 0.95 | 47.50 |
 | GPT-6 Astra Pro | `openai-gpt-6-astra-pro` | 264,000 | 128,000 | Yes | Yes | 9.50 | 0.95 | 47.50 |
-| GPT-6 Luna | `openai-gpt-6-luna` | 272,000 | 128,000 | Yes | No | 0.032216496 | 0.002853883 | 0.142694065 |
-| GPT-6 Sol | `openai-gpt-6-sol` | 272,000 | 128,000 | Yes | No | 0.570776256 | 0.057077627 | 2.853881279 |
-| GPT-6.1 Sol | `openai-gpt-61-sol` | 272,000 | 128,000 | No | No | 0.570776256 | 0.028538814 | 2.853881279 |
-| GPT-6.1 Terra | `openai-gpt-61-terra` | 272,000 | 128,000 | No | No | 0.285388129 | 0.014269408 | 1.42694064 |
-| GPT-6.2 Astra | `openai-gpt-62-astra` | 272,000 | 128,000 | No | No | 2.283105024 | 0.114155252 | 11.415525115 |
+| GPT-6 Luna | `openai-gpt-6-luna` | 272,000 | 128,000 | Yes | No | 0.095 | 0.0095 | 0.475 |
+| GPT-6 Sol | `openai-gpt-6-sol` | 272,000 | 128,000 | Yes | No | 1.90 | 0.19 | 9.50 |
+| GPT-6.1 Sol | `openai-gpt-61-sol` | 272,000 | 128,000 | No | No | 1.90 | 0.095 | 9.50 |
+| GPT-6.1 Terra | `openai-gpt-61-terra` | 272,000 | 128,000 | No | No | 0.95 | 0.0475 | 4.75 |
+| GPT-6.2 Astra | `openai-gpt-62-astra` | 272,000 | 128,000 | No | No | 7.60 | 0.38 | 38.00 |
 | GPT-6.2 Astra Pro | `openai-gpt-62-astra-pro` | 264,000 | 128,000 | Yes | Yes | 7.60 | 0.38 | 38.00 |
-| GPT-6.2 Sol | `openai-gpt-62-sol` | 272,000 | 128,000 | No | No | 0.570776256 | 0.028538814 | 2.853881279 |
-| GPT-6.3 Astra | `openai-gpt-63-astra` | 272,000 | 128,000 | Yes | Yes | 2.283105024 | 0.114155252 | 11.415525115 |
+| GPT-6.2 Sol | `openai-gpt-62-sol` | 272,000 | 128,000 | No | No | 1.90 | 0.095 | 9.50 |
+| GPT-6.3 Astra | `openai-gpt-63-astra` | 272,000 | 128,000 | Yes | Yes | 7.60 | 0.38 | 38.00 |
 | OpenAI GPT OSS 120B | `openai-gpt-oss-120b` | 131,072 | 65,536 | Yes | No | 0.0665 | 0.0665 | 0.285 |
 | Qwen 3.6 Plus Uncensored | `qwen-3-6-plus` | 256,000 | 65,536 | Yes | Yes | 0.59375 | 0.059375 | 3.5625 |
 | Qwen 3.7 Max | `qwen-3-7-max` | 1,000,000 | 131,072 | Yes | No | 2.565 | - | 7.6475 |

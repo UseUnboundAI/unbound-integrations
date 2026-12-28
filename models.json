@@ -2316,6 +2316,24 @@
     "tools": false
   },
   {
+    "context_length": 202800,
+    "family": "nemotron",
+    "id": "nvidia-nemotron-3-ultra-550b-a55b",
+    "input_modalities": [
+      "text"
+    ],
+    "max_output_tokens": 16384,
+    "name": "NVIDIA Nemotron 3 Ultra",
+    "pricing": {
+      "cached_input": "0.095",
+      "input": "0.475",
+      "output": "2.157844"
+    },
+    "reasoning": true,
+    "streaming": true,
+    "tools": true
+  },
+  {
     "context_length": 128000,
     "family": "gpt",
     "id": "openai-gpt-4o-2024-11-20",
@@ -2734,9 +2752,9 @@
     "max_output_tokens": 128000,
     "name": "GPT-6 Astra",
     "pricing": {
-      "cached_input": "0.32216495",
-      "input": "3.221649485",
-      "output": "16.108247424"
+      "cached_input": "0.95",
+      "input": "9.50",
+      "output": "47.50"
     },
     "reasoning": null,
     "streaming": true,
@@ -2790,9 +2808,9 @@
     "max_output_tokens": 128000,
     "name": "GPT-6 Luna",
     "pricing": {
-      "cached_input": "0.002853883",
-      "input": "0.032216496",
-      "output": "0.142694065"
+      "cached_input": "0.0095",
+      "input": "0.095",
+      "output": "0.475"
     },
     "reasoning": null,
     "streaming": true,
@@ -2818,9 +2836,9 @@
     "max_output_tokens": 128000,
     "name": "GPT-6 Sol",
     "pricing": {
-      "cached_input": "0.057077627",
-      "input": "0.570776256",
-      "output": "2.853881279"
+      "cached_input": "0.19",
+      "input": "1.90",
+      "output": "9.50"
     },
     "reasoning": null,
     "streaming": true,
@@ -2846,9 +2864,9 @@
     "max_output_tokens": 128000,
     "name": "GPT-6.1 Sol",
     "pricing": {
-      "cached_input": "0.028538814",
-      "input": "0.570776256",
-      "output": "2.853881279"
+      "cached_input": "0.095",
+      "input": "1.90",
+      "output": "9.50"
     },
     "reasoning": null,
     "streaming": true,
@@ -2874,9 +2892,9 @@
     "max_output_tokens": 128000,
     "name": "GPT-6.1 Terra",
     "pricing": {
-      "cached_input": "0.014269408",
-      "input": "0.285388129",
-      "output": "1.42694064"
+      "cached_input": "0.0475",
+      "input": "0.95",
+      "output": "4.75"
     },
     "reasoning": null,
     "streaming": true,
@@ -2901,9 +2919,9 @@
     "max_output_tokens": 128000,
     "name": "GPT-6.2 Astra",
     "pricing": {
-      "cached_input": "0.114155252",
-      "input": "2.283105024",
-      "output": "11.415525115"
+      "cached_input": "0.38",
+      "input": "7.60",
+      "output": "38.00"
     },
     "reasoning": null,
     "streaming": true,
@@ -2956,9 +2974,9 @@
     "max_output_tokens": 128000,
     "name": "GPT-6.2 Sol",
     "pricing": {
-      "cached_input": "0.028538814",
-      "input": "0.570776256",
-      "output": "2.853881279"
+      "cached_input": "0.095",
+      "input": "1.90",
+      "output": "9.50"
     },
     "reasoning": null,
     "streaming": true,
@@ -2985,9 +3003,9 @@
     "max_output_tokens": 128000,
     "name": "GPT-6.3 Astra",
     "pricing": {
-      "cached_input": "0.114155252",
-      "input": "2.283105024",
-      "output": "11.415525115"
+      "cached_input": "0.38",
+      "input": "7.60",
+      "output": "38.00"
     },
     "reasoning": true,
     "streaming": true,
