@@ -746,7 +746,7 @@
   {
     "context_length": 1048576,
     "effort": {
-      "default": "low",
+      "default": "high",
       "levels": [
         "low",
         "high",
@@ -762,7 +762,7 @@
     "max_output_tokens": 393211,
     "name": "DeepSeek V4.1 Flash 1214",
     "pricing": {
-      "cached_input": "0.010309279",
+      "cached_input": "0.007125",
       "input": "0.1425",
       "output": "0.57"
     },
