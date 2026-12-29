@@ -91,7 +91,7 @@ Retail prices in USD per million tokens. Use the ID in your client. Reserve spac
 | MiniMax M3 Preview | `minimax-m3-preview` | 200,000 | 128,000 | Yes | No | 0.285 | 0.057 | 1.14 |
 | MiniMax M4 | `minimax-m4` | 1,000,000 | 131,072 | Yes | Yes | 0.95 | 0.059375 | 3.68125 |
 | Mistral 5 Flash | `mistral-5-flash` | 1,048,576 | 262,144 | Yes | Yes | 0.096398439 | 0.011476006 | 0.275424108 |
-| Mistral 5 Nano | `mistral-5-nano` | 1,048,576 | 262,144 | No | Yes | 0.044859376 | 0.005340403 | 0.128169644 |
+| Mistral 5 Nano | `mistral-5-nano` | 1,048,576 | 262,144 | No | Yes | 0.048949778 | 0.005827289 | 0.139854912 |
 | Mistral Small 3.2 24B Instruct | `mistral-small-3-2-24b-instruct` | 128,000 | 16,384 | Yes | Yes | 0.07425 | 0.07425 | 0.198 |
 | Muse Glimmer 1.5 | `muse-glimmer-1-5` | 1,048,576 | 65,536 | Yes | Yes | 0.314732144 | 0.041964287 | 1.258928573 |
 | Muse Spark Open | `muse-spark-open` | 1,048,576 | 65,536 | Yes | Yes | 1.484375 | 0.178125 | 5.046875 |

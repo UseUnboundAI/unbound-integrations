@@ -948,9 +948,11 @@
   {
     "context_length": 1048576,
     "effort": {
+      "default": "high",
       "levels": [
         "low",
-        "high"
+        "high",
+        "max"
       ]
     },
     "family": "deepseek",
@@ -2150,9 +2152,9 @@
     "max_output_tokens": 262144,
     "name": "Mistral 5 Nano",
     "pricing": {
-      "cached_input": "0.005340403",
-      "input": "0.044859376",
-      "output": "0.128169644"
+      "cached_input": "0.005827289",
+      "input": "0.048949778",
+      "output": "0.139854912"
     },
     "reasoning": null,
     "streaming": true,
