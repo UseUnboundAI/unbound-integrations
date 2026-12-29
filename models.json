@@ -429,7 +429,7 @@
   {
     "context_length": 1000000,
     "effort": {
-      "default": "medium",
+      "default": "high",
       "levels": [
         "low",
         "medium",
@@ -447,9 +447,9 @@
     "max_output_tokens": 128000,
     "name": "Claude Opus 5.5 Fast",
     "pricing": {
-      "cached_input": "0.38",
-      "input": "7.60",
-      "output": "38.00"
+      "cached_input": "0.446428573",
+      "input": "8.928571429",
+      "output": "44.642857144"
     },
     "reasoning": null,
     "streaming": true,
@@ -948,9 +948,11 @@
   {
     "context_length": 1048576,
     "effort": {
+      "default": "high",
       "levels": [
         "low",
-        "high"
+        "high",
+        "max"
       ]
     },
     "family": "deepseek",
@@ -1613,12 +1615,12 @@
       "text",
       "image"
     ],
-    "max_output_tokens": 200000,
+    "max_output_tokens": 131072,
     "name": "Grok 4.20 Multi-Agent",
     "pricing": {
-      "cached_input": "0.223214287",
-      "input": "1.395089287",
-      "output": "2.790178573"
+      "cached_input": "0.2185",
+      "input": "1.349",
+      "output": "2.6885"
     },
     "reasoning": null,
     "streaming": true,
@@ -1873,7 +1875,7 @@
     "tools": true
   },
   {
-    "context_length": 1048576,
+    "context_length": 1040384,
     "effort": {
       "levels": [
         "low",
@@ -1886,7 +1888,7 @@
     "input_modalities": [
       "text"
     ],
-    "max_output_tokens": 131072,
+    "max_output_tokens": 262144,
     "name": "Kimi K3.1 Pro Abliterated",
     "pricing": {
       "cached_input": "0.184275",
@@ -3255,6 +3257,7 @@
   {
     "context_length": 1048576,
     "effort": {
+      "default": "high",
       "levels": [
         "low",
         "high",
