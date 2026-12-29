@@ -1697,9 +1697,9 @@
     "max_output_tokens": 192000,
     "name": "Grok 4.6",
     "pricing": {
-      "cached_input": "0.552455358",
-      "input": "2.209821429",
-      "output": "6.629464287"
+      "cached_input": "0.5415",
+      "input": "2.1565",
+      "output": "6.46"
     },
     "reasoning": true,
     "streaming": true,
@@ -2124,9 +2124,9 @@
     "max_output_tokens": 262144,
     "name": "Mistral 5 Flash",
     "pricing": {
-      "cached_input": "0.011654577",
-      "input": "0.097898439",
-      "output": "0.279709822"
+      "cached_input": "0.0099",
+      "input": "0.08316",
+      "output": "0.2376"
     },
     "reasoning": true,
     "streaming": true,
@@ -2150,9 +2150,9 @@
     "max_output_tokens": 262144,
     "name": "Mistral 5 Nano",
     "pricing": {
-      "cached_input": "0.005827289",
-      "input": "0.048949778",
-      "output": "0.139854912"
+      "cached_input": "0.005",
+      "input": "0.042",
+      "output": "0.12"
     },
     "reasoning": null,
     "streaming": true,
