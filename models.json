@@ -495,9 +495,9 @@
     "max_output_tokens": 128000,
     "name": "Claude Opus 5 Fast",
     "pricing": {
-      "cached_input": "1.040178573",
-      "input": "10.401785715",
-      "output": "52.008928573"
+      "cached_input": "0.95",
+      "input": "9.50",
+      "output": "47.50"
     },
     "reasoning": null,
     "streaming": true,
@@ -746,7 +746,7 @@
   {
     "context_length": 1048576,
     "effort": {
-      "default": "high",
+      "default": "low",
       "levels": [
         "low",
         "high",
