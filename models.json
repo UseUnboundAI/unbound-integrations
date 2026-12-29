@@ -746,7 +746,7 @@
   {
     "context_length": 1048576,
     "effort": {
-      "default": "low",
+      "default": "high",
       "levels": [
         "low",
         "high",
@@ -1615,12 +1615,12 @@
       "text",
       "image"
     ],
-    "max_output_tokens": 200000,
+    "max_output_tokens": 131072,
     "name": "Grok 4.20 Multi-Agent",
     "pricing": {
-      "cached_input": "0.223214287",
-      "input": "1.395089287",
-      "output": "2.790178573"
+      "cached_input": "0.2185",
+      "input": "1.349",
+      "output": "2.6885"
     },
     "reasoning": null,
     "streaming": true,
@@ -1699,9 +1699,9 @@
     "max_output_tokens": 192000,
     "name": "Grok 4.6",
     "pricing": {
-      "cached_input": "0.5415",
-      "input": "2.1565",
-      "output": "6.46"
+      "cached_input": "0.552455358",
+      "input": "2.209821429",
+      "output": "6.629464287"
     },
     "reasoning": true,
     "streaming": true,
@@ -2152,9 +2152,9 @@
     "max_output_tokens": 262144,
     "name": "Mistral 5 Nano",
     "pricing": {
-      "cached_input": "0.005827289",
-      "input": "0.048949778",
-      "output": "0.139854912"
+      "cached_input": "0.005",
+      "input": "0.042",
+      "output": "0.12"
     },
     "reasoning": null,
     "streaming": true,
