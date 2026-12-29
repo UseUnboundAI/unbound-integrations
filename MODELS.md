@@ -21,7 +21,7 @@ Retail prices in USD per million tokens. Use the ID in your client. Reserve spac
 | Claude Opus 4.8 | `claude-opus-4-8` | 1,000,000 | 128,000 | Yes | Yes | 4.75 | 0.475 | 23.75 |
 | Claude Opus 5 | `claude-opus-5` | 1,000,000 | 128,000 | Yes | Yes | 4.75 | 0.475 | 23.75 |
 | Claude Opus 5.5 | `claude-opus-5-5` | 1,000,000 | 128,000 | Yes | Yes | 3.80 | 0.19 | 19.00 |
-| Claude Opus 5.5 Fast | `claude-opus-5-5-fast` | 1,000,000 | 128,000 | Yes | Yes | 8.928571429 | 0.446428573 | 44.642857144 |
+| Claude Opus 5.5 Fast | `claude-opus-5-5-fast` | 1,000,000 | 128,000 | Yes | Yes | 7.60 | 0.38 | 38.00 |
 | Claude Opus 5.6 | `claude-opus-5-6` | 1,000,000 | 128,000 | Yes | Yes | 3.80 | 0.19 | 19.00 |
 | Claude Opus 5 Fast | `claude-opus-5-fast` | 1,000,000 | 128,000 | Yes | Yes | 9.50 | 0.95 | 47.50 |
 | Claude Sonnet 4.6 | `claude-sonnet-4-6` | 1,000,000 | 128,000 | Yes | Yes | 2.85 | 0.285 | 14.25 |
@@ -48,7 +48,7 @@ Retail prices in USD per million tokens. Use the ID in your client. Reserve spac
 | Gemini 3.1 Pro Preview | `gemini-3-1-pro-preview` | 200,000 | 65,536 | Yes | Yes | 1.417525775 | 0.141752578 | 8.50515464 |
 | Gemini 3.5 Flash | `gemini-3-5-flash` | 1,048,576 | 65,536 | No | No | 1.4725 | - | 8.9775 |
 | Gemini 3.5 Flash-Lite | `gemini-3-5-flash-lite` | 1,048,576 | 65,536 | Yes | Yes | 0.35625 | 0.035625 | 2.96875 |
-| Gemini 3.6 Flash | `gemini-3-6-flash` | 1,048,576 | 65,536 | Yes | Yes | 0.531572166 | 0.053157218 | 2.657860826 |
+| Gemini 3.6 Flash | `gemini-3-6-flash` | 1,048,576 | 65,536 | Yes | Yes | 0.289948455 | 0.028994846 | 1.449742269 |
 | Gemini 3.7 Flash | `gemini-3-7-flash` | 1,048,576 | 65,536 | Yes | Yes | 0.890625 | 0.0890625 | 4.453125 |
 | Gemini 3.8 Flash | `gemini-3-8-flash` | 1,048,576 | 65,536 | Yes | Yes | 0.890625 | 0.0890625 | 4.453125 |
 | Gemini 3 Flash Preview | `gemini-3-flash-preview` | 256,000 | 65,536 | Yes | Yes | 0.665 | 0.0665 | 3.5625 |

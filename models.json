@@ -429,7 +429,7 @@
   {
     "context_length": 1000000,
     "effort": {
-      "default": "high",
+      "default": "medium",
       "levels": [
         "low",
         "medium",
@@ -447,9 +447,9 @@
     "max_output_tokens": 128000,
     "name": "Claude Opus 5.5 Fast",
     "pricing": {
-      "cached_input": "0.446428573",
-      "input": "8.928571429",
-      "output": "44.642857144"
+      "cached_input": "0.38",
+      "input": "7.60",
+      "output": "38.00"
     },
     "reasoning": null,
     "streaming": true,
@@ -1122,9 +1122,9 @@
     "max_output_tokens": 65536,
     "name": "Gemini 3.6 Flash",
     "pricing": {
-      "cached_input": "0.053157218",
-      "input": "0.531572166",
-      "output": "2.657860826"
+      "cached_input": "0.028994846",
+      "input": "0.289948455",
+      "output": "1.449742269"
     },
     "reasoning": null,
     "streaming": true,
