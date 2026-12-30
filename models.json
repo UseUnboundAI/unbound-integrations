@@ -421,7 +421,7 @@
   {
     "context_length": 1000000,
     "effort": {
-      "default": "medium",
+      "default": "high",
       "levels": [
         "low",
         "medium",
@@ -439,9 +439,9 @@
     "max_output_tokens": 128000,
     "name": "Claude Opus 5.5 Fast",
     "pricing": {
-      "cached_input": "0.38",
-      "input": "7.60",
-      "output": "38.00"
+      "cached_input": "0.446428573",
+      "input": "8.928571429",
+      "output": "44.642857144"
     },
     "reasoning": null,
     "streaming": true,
@@ -2145,9 +2145,9 @@
     "max_output_tokens": 262144,
     "name": "Mistral 5 Nano",
     "pricing": {
-      "cached_input": "0.005827289",
-      "input": "0.048949778",
-      "output": "0.139854912"
+      "cached_input": "0.005477121",
+      "input": "0.046007814",
+      "output": "0.131450894"
     },
     "reasoning": null,
     "streaming": true,
@@ -3070,7 +3070,7 @@
     "max_output_tokens": 65536,
     "name": "Qwen 3.7 Plus",
     "pricing": {
-      "cached_input": "0.057210655",
+      "cached_input": "0.077481842",
       "input": "0.475",
       "output": "1.90"
     },
