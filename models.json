@@ -9,9 +9,9 @@
     "max_output_tokens": 262144,
     "name": "Abliterated Large Flash",
     "pricing": {
-      "cached_input": "0.11875",
-      "input": "1.1875",
-      "output": "2.375"
+      "cached_input": "0.101039262",
+      "input": "1.004592424",
+      "output": "2.009184846"
     },
     "reasoning": null,
     "streaming": true,
@@ -663,7 +663,7 @@
     "max_output_tokens": 393216,
     "name": "DeepSeek v4.1 Flash (1017)",
     "pricing": {
-      "cached_input": null,
+      "cached_input": "0.0057",
       "input": "0.209",
       "output": "0.8455"
     },
@@ -681,9 +681,9 @@
     "max_output_tokens": 131072,
     "name": "DeepSeek V4.1 Flash 1017 Abliterated",
     "pricing": {
-      "cached_input": "0.019237177",
-      "input": "0.483247424",
-      "output": "1.932989692"
+      "cached_input": "0.004185269",
+      "input": "0.209263394",
+      "output": "0.837053573"
     },
     "reasoning": null,
     "streaming": true,
@@ -735,7 +735,7 @@
     "max_output_tokens": 131072,
     "name": "DeepSeek V4.1 Flash 1017 Uncensored",
     "pricing": {
-      "cached_input": "0.0078375",
+      "cached_input": "0.006053269",
       "input": "0.157",
       "output": "0.627"
     },
@@ -843,8 +843,8 @@
     "name": "DeepSeek V4.1 Flash 1214 Open Uncensored",
     "pricing": {
       "cached_input": "0.0269325",
-      "input": "0.17",
-      "output": "0.64"
+      "input": "0.1425",
+      "output": "0.57"
     },
     "reasoning": null,
     "streaming": true,
@@ -999,9 +999,9 @@
     "max_output_tokens": 131072,
     "name": "Ergo 1.0",
     "pricing": {
-      "cached_input": "0.054",
-      "input": "1.35",
-      "output": "4.05"
+      "cached_input": "0.0285",
+      "input": "0.95",
+      "output": "2.85"
     },
     "reasoning": null,
     "streaming": true,
@@ -1069,7 +1069,7 @@
     "max_output_tokens": 65536,
     "name": "Gemini 3.5 Flash",
     "pricing": {
-      "cached_input": null,
+      "cached_input": "0.14725",
       "input": "1.4725",
       "output": "8.9775"
     },
@@ -1746,9 +1746,9 @@
     "max_output_tokens": 65536,
     "name": "Tencent HY4",
     "pricing": {
-      "cached_input": "0.049875",
-      "input": "0.990375",
-      "output": "2.9699375"
+      "cached_input": "0.0399",
+      "input": "0.7923",
+      "output": "2.37595"
     },
     "reasoning": true,
     "streaming": true,
@@ -1790,11 +1790,11 @@
       "text",
       "image"
     ],
-    "max_output_tokens": 16384,
+    "max_output_tokens": 65536,
     "name": "Kimi K2.6",
     "pricing": {
-      "cached_input": "0.162371135",
-      "input": "0.811855671",
+      "cached_input": "0.152",
+      "input": "0.7125",
       "output": "3.325"
     },
     "reasoning": null,
@@ -1982,6 +1982,7 @@
   {
     "context_length": 1000000,
     "effort": {
+      "default": "max",
       "levels": [
         "low",
         "high",
@@ -2060,7 +2061,7 @@
     "max_output_tokens": 943718,
     "name": "MiniMax M3.1 Flash",
     "pricing": {
-      "cached_input": "0.017812",
+      "cached_input": "0.01425",
       "input": "0.1425",
       "output": "0.57"
     },
@@ -2126,9 +2127,9 @@
     "max_output_tokens": 262144,
     "name": "Mistral 5 Flash",
     "pricing": {
-      "cached_input": "0.0099",
-      "input": "0.08316",
-      "output": "0.2376"
+      "cached_input": "0.011476006",
+      "input": "0.096398439",
+      "output": "0.275424108"
     },
     "reasoning": true,
     "streaming": true,
@@ -2152,9 +2153,9 @@
     "max_output_tokens": 262144,
     "name": "Mistral 5 Nano",
     "pricing": {
-      "cached_input": "0.005",
-      "input": "0.042",
-      "output": "0.12"
+      "cached_input": "0.005738004",
+      "input": "0.048199778",
+      "output": "0.137712054"
     },
     "reasoning": null,
     "streaming": true,
@@ -3040,9 +3041,9 @@
     "max_output_tokens": 65536,
     "name": "Qwen 3.6 Plus Uncensored",
     "pricing": {
-      "cached_input": "0.059375",
-      "input": "0.59375",
-      "output": "3.5625"
+      "cached_input": "0.036272322",
+      "input": "0.362723215",
+      "output": "2.176339287"
     },
     "reasoning": null,
     "streaming": true,
@@ -3058,7 +3059,7 @@
     "max_output_tokens": 131072,
     "name": "Qwen 3.7 Max",
     "pricing": {
-      "cached_input": null,
+      "cached_input": "0.329241073",
       "input": "2.565",
       "output": "7.6475"
     },
@@ -3077,7 +3078,7 @@
     "max_output_tokens": 65536,
     "name": "Qwen 3.7 Plus",
     "pricing": {
-      "cached_input": null,
+      "cached_input": "0.077481842",
       "input": "0.475",
       "output": "1.90"
     },
@@ -3698,9 +3699,9 @@
     "max_output_tokens": 65536,
     "name": "GLM 4.7",
     "pricing": {
-      "cached_input": "0.292968752",
+      "cached_input": "0.076",
       "input": "0.38",
-      "output": "1.75"
+      "output": "1.6625"
     },
     "reasoning": null,
     "streaming": true,
