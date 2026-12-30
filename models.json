@@ -9,9 +9,9 @@
     "max_output_tokens": 262144,
     "name": "Abliterated Large Flash",
     "pricing": {
-      "cached_input": "0.059375",
-      "input": "0.59375",
-      "output": "1.1875"
+      "cached_input": "0.097656251",
+      "input": "0.9765625",
+      "output": "1.953125"
     },
     "reasoning": null,
     "streaming": true,
@@ -125,9 +125,9 @@
     "max_output_tokens": 943718,
     "name": "Arlen",
     "pricing": {
-      "cached_input": "0.178125",
-      "input": "1.78125",
-      "output": "5.9375"
+      "cached_input": "0.334821429",
+      "input": "3.348214287",
+      "output": "11.160714287"
     },
     "reasoning": true,
     "streaming": true,
@@ -738,7 +738,7 @@
   {
     "context_length": 1048576,
     "effort": {
-      "default": "low",
+      "default": "high",
       "levels": [
         "low",
         "high",
@@ -756,7 +756,7 @@
     "pricing": {
       "cached_input": "0.007125",
       "input": "0.1425",
-      "output": "0.968523004"
+      "output": "0.57"
     },
     "reasoning": null,
     "streaming": true,
