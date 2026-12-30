@@ -116,7 +116,7 @@
     "tools": true
   },
   {
-    "context_length": 1048576,
+    "context_length": 1000000,
     "effort": {
       "default": "high",
       "levels": [
@@ -130,7 +130,7 @@
       "text",
       "image"
     ],
-    "max_output_tokens": 943718,
+    "max_output_tokens": 131072,
     "name": "Arlen",
     "pricing": {
       "cached_input": "0.35625",
@@ -948,11 +948,9 @@
   {
     "context_length": 1048576,
     "effort": {
-      "default": "high",
       "levels": [
         "low",
-        "high",
-        "max"
+        "high"
       ]
     },
     "family": "deepseek",

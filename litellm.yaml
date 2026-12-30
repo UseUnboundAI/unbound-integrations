@@ -138,8 +138,8 @@
       "model_info": {
         "cache_read_input_token_cost": 3.5625e-07,
         "input_cost_per_token": 3.5625e-06,
-        "max_input_tokens": 1048576,
-        "max_output_tokens": 943718,
+        "max_input_tokens": 1000000,
+        "max_output_tokens": 131072,
         "mode": "chat",
         "output_cost_per_token": 1.1875e-05,
         "supports_function_calling": true,

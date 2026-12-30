@@ -10,7 +10,7 @@ Retail prices in USD per million tokens. Use the ID in your client. Reserve spac
 | Aion 3.0 Mini | `aion-labs-aion-3-0-mini` | 131,072 | 32,768 | Yes | No | 0.83125 | 0.21375 | 1.6625 |
 | Aion 3.5 | `aion-labs-aion-3-5` | 262,144 | 32,768 | Yes | No | 3.5625 | 0.890625 | 7.125 |
 | Aion 3.5 Mini | `aion-labs-aion-3-5-mini` | 262,144 | 32,768 | Yes | No | 0.83125 | 0.21375 | 1.6625 |
-| Arlen | `arlen-1` | 1,048,576 | 943,718 | Yes | Yes | 3.5625 | 0.35625 | 11.875 |
+| Arlen | `arlen-1` | 1,000,000 | 131,072 | Yes | Yes | 3.5625 | 0.35625 | 11.875 |
 | Claude Fable 5 | `claude-fable-5` | 1,000,000 | 128,000 | Yes | Yes | 9.50 | 0.95 | 47.50 |
 | Claude Fable 5.1 | `claude-fable-5-1` | 1,000,000 | 128,000 | Yes | Yes | 9.50 | 0.2375 | 47.50 |
 | Claude Fable 5.2 | `claude-fable-5-2` | 1,000,000 | 128,000 | Yes | Yes | 7.60 | 0.19 | 38.00 |
