@@ -4,13 +4,13 @@ Retail prices in USD per million tokens. Use the ID in your client. Reserve spac
 
 | Model | ID | Context | Max output | Tools | Vision | Input | Cached input | Output |
 |---|---|---:|---:|:---:|:---:|---:|---:|---:|
-| Abliterated Large Flash | `abliteration-abliterated-model-large-flash` | 1,048,576 | 262,144 | Yes | Yes | 1.004592424 | 0.101039262 | 2.009184846 |
+| Abliterated Large Flash | `abliteration-abliterated-model-large-flash` | 1,048,576 | 262,144 | Yes | Yes | 0.59375 | 0.059375 | 1.1875 |
 | Abliterated Large Flash v2 | `abliteration-abliterated-model-large-flash-v2` | 1,048,576 | 262,144 | Yes | Yes | 1.1875 | 0.11875 | 2.375 |
-| Aion 3.0 | `aion-labs-aion-3-0` | 131,072 | 32,768 | Yes | No | 3.5625 | 0.890625 | 7.125 |
-| Aion 3.0 Mini | `aion-labs-aion-3-0-mini` | 131,072 | 32,768 | Yes | No | 0.83125 | 0.21375 | 1.6625 |
-| Aion 3.5 | `aion-labs-aion-3-5` | 262,144 | 32,768 | Yes | No | 3.5625 | 0.890625 | 7.125 |
-| Aion 3.5 Mini | `aion-labs-aion-3-5-mini` | 262,144 | 32,768 | Yes | No | 0.83125 | 0.21375 | 1.6625 |
-| Arlen | `arlen-1` | 1,000,000 | 131,072 | Yes | Yes | 3.5625 | 0.35625 | 11.875 |
+| Aion 3.0 | `aion-labs-aion-3-0` | 131,072 | 32,768 | Yes | No | 1.78125 | 0.4453125 | 3.5625 |
+| Aion 3.0 Mini | `aion-labs-aion-3-0-mini` | 131,072 | 32,768 | Yes | No | 0.415625 | 0.106875 | 0.83125 |
+| Aion 3.5 | `aion-labs-aion-3-5` | 262,144 | 32,768 | Yes | No | 1.78125 | 0.4453125 | 3.5625 |
+| Aion 3.5 Mini | `aion-labs-aion-3-5-mini` | 262,144 | 32,768 | Yes | No | 0.415625 | 0.106875 | 0.83125 |
+| Arlen | `arlen-1` | 1,048,576 | 943,718 | Yes | Yes | 1.78125 | 0.178125 | 5.9375 |
 | Claude Fable 5 | `claude-fable-5` | 1,000,000 | 128,000 | Yes | Yes | 9.50 | 0.95 | 47.50 |
 | Claude Fable 5.1 | `claude-fable-5-1` | 1,000,000 | 128,000 | Yes | Yes | 9.50 | 0.2375 | 47.50 |
 | Claude Fable 5.2 | `claude-fable-5-2` | 1,000,000 | 128,000 | Yes | Yes | 7.60 | 0.19 | 38.00 |
@@ -21,7 +21,7 @@ Retail prices in USD per million tokens. Use the ID in your client. Reserve spac
 | Claude Opus 4.8 | `claude-opus-4-8` | 1,000,000 | 128,000 | Yes | Yes | 4.75 | 0.475 | 23.75 |
 | Claude Opus 5 | `claude-opus-5` | 1,000,000 | 128,000 | Yes | Yes | 4.75 | 0.475 | 23.75 |
 | Claude Opus 5.5 | `claude-opus-5-5` | 1,000,000 | 128,000 | Yes | Yes | 3.80 | 0.19 | 19.00 |
-| Claude Opus 5.5 Fast | `claude-opus-5-5-fast` | 1,000,000 | 128,000 | Yes | Yes | 8.928571429 | 0.446428573 | 44.642857144 |
+| Claude Opus 5.5 Fast | `claude-opus-5-5-fast` | 1,000,000 | 128,000 | Yes | Yes | 7.60 | 0.38 | 38.00 |
 | Claude Opus 5.6 | `claude-opus-5-6` | 1,000,000 | 128,000 | Yes | Yes | 3.80 | 0.19 | 19.00 |
 | Claude Opus 5 Fast | `claude-opus-5-fast` | 1,000,000 | 128,000 | Yes | Yes | 9.50 | 0.95 | 47.50 |
 | Claude Sonnet 4.6 | `claude-sonnet-4-6` | 1,000,000 | 128,000 | Yes | Yes | 2.85 | 0.285 | 14.25 |
@@ -128,7 +128,7 @@ Retail prices in USD per million tokens. Use the ID in your client. Reserve spac
 | OpenAI GPT OSS 120B | `openai-gpt-oss-120b` | 131,072 | 65,536 | Yes | No | 0.0665 | 0.0665 | 0.285 |
 | Qwen 3.6 Plus Uncensored | `qwen-3-6-plus` | 256,000 | 65,536 | Yes | Yes | 0.362723215 | 0.036272322 | 2.176339287 |
 | Qwen 3.7 Max | `qwen-3-7-max` | 1,000,000 | 131,072 | Yes | No | 2.565 | 0.329241073 | 7.6475 |
-| Qwen 3.7 Plus | `qwen-3-7-plus` | 991,808 | 65,536 | Yes | Yes | 0.475 | 0.077481842 | 1.90 |
+| Qwen 3.7 Plus | `qwen-3-7-plus` | 991,808 | 65,536 | Yes | Yes | 0.475 | 0.057210655 | 1.90 |
 | Qwen 3.8 2.4T | `qwen-3-8-2-4t-a95b` | 1,000,000 | 262,144 | Yes | No | 1.90 | 0.2375 | 5.70 |
 | Qwen 3.8 27B | `qwen-3-8-27b` | 1,048,576 | 65,536 | Yes | Yes | 0.21375 | - | 1.52 |
 | Qwen 3.8 27B Fable | `qwen-3-8-27b-fable` | 1,048,576 | 32,768 | Yes | No | 0.135309279 | 0.06765464 | 0.82 |

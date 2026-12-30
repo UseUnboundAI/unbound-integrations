@@ -9,9 +9,9 @@
     "max_output_tokens": 262144,
     "name": "Abliterated Large Flash",
     "pricing": {
-      "cached_input": "0.101039262",
-      "input": "1.004592424",
-      "output": "2.009184846"
+      "cached_input": "0.059375",
+      "input": "0.59375",
+      "output": "1.1875"
     },
     "reasoning": null,
     "streaming": true,
@@ -53,9 +53,9 @@
     "max_output_tokens": 32768,
     "name": "Aion 3.0",
     "pricing": {
-      "cached_input": "0.890625",
-      "input": "3.5625",
-      "output": "7.125"
+      "cached_input": "0.4453125",
+      "input": "1.78125",
+      "output": "3.5625"
     },
     "reasoning": null,
     "streaming": true,
@@ -71,9 +71,9 @@
     "max_output_tokens": 32768,
     "name": "Aion 3.0 Mini",
     "pricing": {
-      "cached_input": "0.21375",
-      "input": "0.83125",
-      "output": "1.6625"
+      "cached_input": "0.106875",
+      "input": "0.415625",
+      "output": "0.83125"
     },
     "reasoning": null,
     "streaming": true,
@@ -89,9 +89,9 @@
     "max_output_tokens": 32768,
     "name": "Aion 3.5",
     "pricing": {
-      "cached_input": "0.890625",
-      "input": "3.5625",
-      "output": "7.125"
+      "cached_input": "0.4453125",
+      "input": "1.78125",
+      "output": "3.5625"
     },
     "reasoning": null,
     "streaming": true,
@@ -107,35 +107,27 @@
     "max_output_tokens": 32768,
     "name": "Aion 3.5 Mini",
     "pricing": {
-      "cached_input": "0.21375",
-      "input": "0.83125",
-      "output": "1.6625"
+      "cached_input": "0.106875",
+      "input": "0.415625",
+      "output": "0.83125"
     },
     "reasoning": null,
     "streaming": true,
     "tools": true
   },
   {
-    "context_length": 1000000,
-    "effort": {
-      "default": "high",
-      "levels": [
-        "low",
-        "high",
-        "max"
-      ]
-    },
+    "context_length": 1048576,
     "id": "arlen-1",
     "input_modalities": [
       "text",
       "image"
     ],
-    "max_output_tokens": 131072,
+    "max_output_tokens": 943718,
     "name": "Arlen",
     "pricing": {
-      "cached_input": "0.35625",
-      "input": "3.5625",
-      "output": "11.875"
+      "cached_input": "0.178125",
+      "input": "1.78125",
+      "output": "5.9375"
     },
     "reasoning": true,
     "streaming": true,
@@ -429,7 +421,7 @@
   {
     "context_length": 1000000,
     "effort": {
-      "default": "high",
+      "default": "medium",
       "levels": [
         "low",
         "medium",
@@ -447,9 +439,9 @@
     "max_output_tokens": 128000,
     "name": "Claude Opus 5.5 Fast",
     "pricing": {
-      "cached_input": "0.446428573",
-      "input": "8.928571429",
-      "output": "44.642857144"
+      "cached_input": "0.38",
+      "input": "7.60",
+      "output": "38.00"
     },
     "reasoning": null,
     "streaming": true,
@@ -948,9 +940,11 @@
   {
     "context_length": 1048576,
     "effort": {
+      "default": "high",
       "levels": [
         "low",
-        "high"
+        "high",
+        "max"
       ]
     },
     "family": "deepseek",
@@ -3076,7 +3070,7 @@
     "max_output_tokens": 65536,
     "name": "Qwen 3.7 Plus",
     "pricing": {
-      "cached_input": "0.077481842",
+      "cached_input": "0.057210655",
       "input": "0.475",
       "output": "1.90"
     },
