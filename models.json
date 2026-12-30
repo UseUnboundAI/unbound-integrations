@@ -89,9 +89,9 @@
     "max_output_tokens": 32768,
     "name": "Aion 3.5",
     "pricing": {
-      "cached_input": "0.618164063",
-      "input": "2.472656251",
-      "output": "4.9453125"
+      "cached_input": "0.4453125",
+      "input": "1.78125",
+      "output": "3.5625"
     },
     "reasoning": null,
     "streaming": true,
@@ -940,11 +940,9 @@
   {
     "context_length": 1048576,
     "effort": {
-      "default": "high",
       "levels": [
         "low",
-        "high",
-        "max"
+        "high"
       ]
     },
     "family": "deepseek",
@@ -2171,9 +2169,9 @@
     "max_output_tokens": 262144,
     "name": "Mistral 5 Nano",
     "pricing": {
-      "cached_input": "0.005",
-      "input": "0.042",
-      "output": "0.12"
+      "cached_input": "0.005738004",
+      "input": "0.048199778",
+      "output": "0.137712054"
     },
     "reasoning": null,
     "streaming": true,
