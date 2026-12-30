@@ -7,9 +7,9 @@ Retail prices in USD per million tokens. Use the ID in your client. Reserve spac
 | Abliterated Large Flash | `abliteration-abliterated-model-large-flash` | 1,048,576 | 262,144 | Yes | Yes | 0.59375 | 0.059375 | 1.1875 |
 | Abliterated Large Flash v2 | `abliteration-abliterated-model-large-flash-v2` | 1,048,576 | 262,144 | Yes | Yes | 1.1875 | 0.11875 | 2.375 |
 | Aion 3.0 | `aion-labs-aion-3-0` | 131,072 | 32,768 | Yes | No | 1.78125 | 0.4453125 | 3.5625 |
-| Aion 3.0 Mini | `aion-labs-aion-3-0-mini` | 131,072 | 32,768 | Yes | No | 0.415625 | 0.106875 | 0.83125 |
-| Aion 3.5 | `aion-labs-aion-3-5` | 262,144 | 32,768 | Yes | No | 3.348214287 | 0.837053573 | 6.696428573 |
-| Aion 3.5 Mini | `aion-labs-aion-3-5-mini` | 262,144 | 32,768 | Yes | No | 0.415625 | 0.106875 | 0.83125 |
+| Aion 3.0 Mini | `aion-labs-aion-3-0-mini` | 131,072 | 32,768 | Yes | No | 0.453281251 | 0.116558037 | 0.9065625 |
+| Aion 3.5 | `aion-labs-aion-3-5` | 262,144 | 32,768 | Yes | No | 2.472656251 | 0.618164063 | 4.9453125 |
+| Aion 3.5 Mini | `aion-labs-aion-3-5-mini` | 262,144 | 32,768 | Yes | No | 0.576953126 | 0.148359376 | 1.153906251 |
 | Arlen | `arlen-1` | 1,048,576 | 943,718 | Yes | Yes | 1.78125 | 0.178125 | 5.9375 |
 | Claude Fable 5 | `claude-fable-5` | 1,000,000 | 128,000 | Yes | Yes | 9.50 | 0.95 | 47.50 |
 | Claude Fable 5.1 | `claude-fable-5-1` | 1,000,000 | 128,000 | Yes | Yes | 9.50 | 0.2375 | 47.50 |
@@ -48,12 +48,12 @@ Retail prices in USD per million tokens. Use the ID in your client. Reserve spac
 | Gemini 3.1 Pro Preview | `gemini-3-1-pro-preview` | 200,000 | 65,536 | Yes | Yes | 1.417525775 | 0.141752578 | 8.50515464 |
 | Gemini 3.5 Flash | `gemini-3-5-flash` | 1,048,576 | 65,536 | No | No | 1.4725 | 0.14725 | 8.9775 |
 | Gemini 3.5 Flash-Lite | `gemini-3-5-flash-lite` | 1,048,576 | 65,536 | Yes | Yes | 0.35625 | 0.035625 | 2.96875 |
-| Gemini 3.6 Flash | `gemini-3-6-flash` | 1,048,576 | 65,536 | Yes | Yes | 0.531572166 | 0.053157218 | 2.657860826 |
+| Gemini 3.6 Flash | `gemini-3-6-flash` | 1,048,576 | 65,536 | Yes | Yes | 0.289948455 | 0.028994846 | 1.449742269 |
 | Gemini 3.7 Flash | `gemini-3-7-flash` | 1,048,576 | 65,536 | Yes | Yes | 0.890625 | 0.0890625 | 4.453125 |
 | Gemini 3.8 Flash | `gemini-3-8-flash` | 1,048,576 | 65,536 | Yes | Yes | 0.890625 | 0.0890625 | 4.453125 |
 | Gemini 3 Flash Preview | `gemini-3-flash-preview` | 256,000 | 65,536 | Yes | Yes | 0.665 | 0.0665 | 3.5625 |
 | Gemini 4 Argon | `gemini-4-argon` | 1,048,576 | 65,536 | No | No | 4.75 | 0.2375 | 23.75 |
-| Gemini 4 Carbon | `gemini-4-carbon` | 1,048,576 | 32,768 | Yes | Yes | 5.154639177 | 0.257731959 | 25.773195877 |
+| Gemini 4 Carbon | `gemini-4-carbon` | 1,048,576 | 32,768 | Yes | Yes | 2.835051548 | 0.141752578 | 14.175257733 |
 | Gemini 4 Hydrogen | `gemini-4-hydrogen` | 1,048,576 | 65,536 | Yes | Yes | 1.78125 | 0.089062 | 8.90625 |
 | Gemini 4 Neon | `gemini-4-neon` | 1,048,576 | 65,536 | Yes | Yes | 3.5625 | 0.178125 | 17.8125 |
 | Gemini Helium | `gemini-helium` | 1,048,576 | 65,536 | Yes | Yes | 1.188 | 0.0594 | 5.94 |
@@ -127,7 +127,7 @@ Retail prices in USD per million tokens. Use the ID in your client. Reserve spac
 | GPT-6.2 Sol | `openai-gpt-62-sol` | 272,000 | 128,000 | No | No | 1.90 | 0.095 | 9.50 |
 | GPT-6.3 Astra | `openai-gpt-63-astra` | 272,000 | 128,000 | Yes | Yes | 7.60 | 0.38 | 38.00 |
 | OpenAI GPT OSS 120B | `openai-gpt-oss-120b` | 131,072 | 65,536 | Yes | No | 0.0665 | 0.0665 | 0.285 |
-| Qwen 3.6 Plus Uncensored | `qwen-3-6-plus` | 256,000 | 65,536 | Yes | Yes | 0.453404019 | 0.036272322 | 2.176339287 |
+| Qwen 3.6 Plus Uncensored | `qwen-3-6-plus` | 256,000 | 65,536 | Yes | Yes | 0.362723215 | 0.036272322 | 2.176339287 |
 | Qwen 3.7 Max | `qwen-3-7-max` | 1,000,000 | 131,072 | Yes | No | 2.565 | 0.329241073 | 7.6475 |
 | Qwen 3.7 Plus | `qwen-3-7-plus` | 991,808 | 65,536 | Yes | Yes | 0.475 | 0.077481842 | 1.90 |
 | Qwen 3.8 2.4T | `qwen-3-8-2-4t-a95b` | 1,000,000 | 262,144 | Yes | No | 1.90 | 0.2375 | 5.70 |
@@ -149,7 +149,7 @@ Retail prices in USD per million tokens. Use the ID in your client. Reserve spac
 | Qwen 3.6 35B A3B | `qwen3-6-35b-a3b` | 262,144 | 235,929 | Yes | No | 0.095 | - | 0.95 |
 | Qwen 3 Next 80b | `qwen3-next-80b` | 262,144 | 235,929 | Yes | No | 0.3325 | - | 1.805 |
 | Qwen3 VL 30B A3B | `qwen3-vl-30b-a3b` | 262,144 | 16,384 | Yes | Yes | 0.2375 | 0.2375 | 0.855 |
-| Seed 2.1 Turbo | `seed-2-1-turbo` | 262,144 | 235,929 | Yes | Yes | 0.59375 | 0.558035715 | 2.96875 |
+| Seed 2.1 Turbo | `seed-2-1-turbo` | 262,144 | 235,929 | Yes | Yes | 0.59375 | 0.11875 | 2.96875 |
 | Cydonia 24B V4.1 | `thedrummer-cydonia-24b-v4-1` | 131,072 | 117,964 | No | No | 0.405 | 0.2025 | 0.675 |
 | MiMo-V2.6-Flash | `xiaomi-mimo-v2-6-flash` | 1,048,576 | 131,072 | Yes | Yes | 0.133 | 0.00266 | 0.266 |
 | MiMo V2.6 Flash RL | `xiaomi-mimo-v2-6-flash-rl` | 1,048,576 | 131,072 | No | No | 0.233177883 | 0.004663559 | 0.466355764 |
@@ -161,5 +161,5 @@ Retail prices in USD per million tokens. Use the ID in your client. Reserve spac
 | GLM 4.6 | `zai-org-glm-4-6` | 198,000 | 131,072 | Yes | No | 0.4085 | 0.076 | 1.6625 |
 | GLM 4.7 | `zai-org-glm-4-7` | 200,000 | 65,536 | Yes | No | 0.38 | 0.076 | 1.6625 |
 | GLM 5 | `zai-org-glm-5` | 202,752 | 131,072 | Yes | No | 1.748834113 | 1.748834113 | 5.596269156 |
-| GLM 5.1 | `zai-org-glm-5-1` | 202,752 | 131,072 | Yes | No | 2.638530929 | 0.42216495 | 8.389175259 |
+| GLM 5.1 | `zai-org-glm-5-1` | 202,752 | 131,072 | Yes | No | 1.643904065 | 0.297546637 | 5.159060628 |
 | GLM 5.2 | `zai-org-glm-5-2` | 1,048,576 | 131,072 | Yes | No | 1.33 | 0.247 | 4.18 |
