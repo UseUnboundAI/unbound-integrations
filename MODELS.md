@@ -128,7 +128,7 @@ Retail prices in USD per million tokens. Use the ID in your client. Reserve spac
 | OpenAI GPT OSS 120B | `openai-gpt-oss-120b` | 131,072 | 65,536 | Yes | No | 0.0665 | 0.0665 | 0.285 |
 | Qwen 3.6 Plus Uncensored | `qwen-3-6-plus` | 256,000 | 65,536 | Yes | Yes | 0.362723215 | 0.036272322 | 2.176339287 |
 | Qwen 3.7 Max | `qwen-3-7-max` | 1,000,000 | 131,072 | Yes | No | 2.565 | 0.329241073 | 7.6475 |
-| Qwen 3.7 Plus | `qwen-3-7-plus` | 991,808 | 65,536 | Yes | Yes | 0.475 | 0.077481842 | 1.90 |
+| Qwen 3.7 Plus | `qwen-3-7-plus` | 991,808 | 65,536 | Yes | Yes | 0.475 | 0.057210655 | 1.90 |
 | Qwen 3.8 2.4T | `qwen-3-8-2-4t-a95b` | 1,000,000 | 262,144 | Yes | No | 1.90 | 0.2375 | 5.70 |
 | Qwen 3.8 27B | `qwen-3-8-27b` | 1,048,576 | 65,536 | Yes | Yes | 0.21375 | - | 1.52 |
 | Qwen 3.8 27B Fable | `qwen-3-8-27b-fable` | 1,048,576 | 32,768 | Yes | No | 0.135309279 | 0.06765464 | 0.82 |

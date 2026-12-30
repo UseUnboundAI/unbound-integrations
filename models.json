@@ -3070,7 +3070,7 @@
     "max_output_tokens": 65536,
     "name": "Qwen 3.7 Plus",
     "pricing": {
-      "cached_input": "0.077481842",
+      "cached_input": "0.057210655",
       "input": "0.475",
       "output": "1.90"
     },
@@ -3250,7 +3250,6 @@
   {
     "context_length": 1048576,
     "effort": {
-      "default": "high",
       "levels": [
         "low",
         "high",
