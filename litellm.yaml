@@ -67,18 +67,18 @@
       "litellm_params": {
         "api_base": "https://api.useunbound.ai/v1",
         "api_key": "os.environ/UNBOUND_API_KEY",
-        "cache_read_input_token_cost": 1.06875e-07,
-        "input_cost_per_token": 4.15625e-07,
+        "cache_read_input_token_cost": 1.16558037e-07,
+        "input_cost_per_token": 4.53281251e-07,
         "model": "openai/aion-labs-aion-3-0-mini",
-        "output_cost_per_token": 8.3125e-07
+        "output_cost_per_token": 9.065625e-07
       },
       "model_info": {
-        "cache_read_input_token_cost": 1.06875e-07,
-        "input_cost_per_token": 4.15625e-07,
+        "cache_read_input_token_cost": 1.16558037e-07,
+        "input_cost_per_token": 4.53281251e-07,
         "max_input_tokens": 131072,
         "max_output_tokens": 32768,
         "mode": "chat",
-        "output_cost_per_token": 8.3125e-07,
+        "output_cost_per_token": 9.065625e-07,
         "supports_function_calling": true,
         "supports_vision": false
       },
@@ -130,18 +130,18 @@
       "litellm_params": {
         "api_base": "https://api.useunbound.ai/v1",
         "api_key": "os.environ/UNBOUND_API_KEY",
-        "cache_read_input_token_cost": 1.78125e-07,
-        "input_cost_per_token": 1.78125e-06,
+        "cache_read_input_token_cost": 3.34821429e-07,
+        "input_cost_per_token": 3.348214287e-06,
         "model": "openai/arlen-1",
-        "output_cost_per_token": 5.9375e-06
+        "output_cost_per_token": 1.1160714287e-05
       },
       "model_info": {
-        "cache_read_input_token_cost": 1.78125e-07,
-        "input_cost_per_token": 1.78125e-06,
+        "cache_read_input_token_cost": 3.34821429e-07,
+        "input_cost_per_token": 3.348214287e-06,
         "max_input_tokens": 1048576,
         "max_output_tokens": 943718,
         "mode": "chat",
-        "output_cost_per_token": 5.9375e-06,
+        "output_cost_per_token": 1.1160714287e-05,
         "supports_function_calling": true,
         "supports_vision": true
       },
@@ -1584,7 +1584,7 @@
         "cache_read_input_token_cost": 1.54639177e-07,
         "input_cost_per_token": 1.546391753e-06,
         "max_input_tokens": 1048576,
-        "max_output_tokens": 131072,
+        "max_output_tokens": 900000,
         "mode": "chat",
         "output_cost_per_token": 7.731958764e-06,
         "supports_function_calling": true,
@@ -1823,18 +1823,18 @@
       "litellm_params": {
         "api_base": "https://api.useunbound.ai/v1",
         "api_key": "os.environ/UNBOUND_API_KEY",
-        "cache_read_input_token_cost": 1.1476006e-08,
-        "input_cost_per_token": 9.6398439e-08,
+        "cache_read_input_token_cost": 1.1654577e-08,
+        "input_cost_per_token": 9.7898439e-08,
         "model": "openai/mistral-5-flash",
-        "output_cost_per_token": 2.75424108e-07
+        "output_cost_per_token": 2.79709822e-07
       },
       "model_info": {
-        "cache_read_input_token_cost": 1.1476006e-08,
-        "input_cost_per_token": 9.6398439e-08,
+        "cache_read_input_token_cost": 1.1654577e-08,
+        "input_cost_per_token": 9.7898439e-08,
         "max_input_tokens": 1048576,
         "max_output_tokens": 262144,
         "mode": "chat",
-        "output_cost_per_token": 2.75424108e-07,
+        "output_cost_per_token": 2.79709822e-07,
         "supports_function_calling": true,
         "supports_vision": true
       },
@@ -1844,18 +1844,18 @@
       "litellm_params": {
         "api_base": "https://api.useunbound.ai/v1",
         "api_key": "os.environ/UNBOUND_API_KEY",
-        "cache_read_input_token_cost": 5.738004e-09,
-        "input_cost_per_token": 4.8199778e-08,
+        "cache_read_input_token_cost": 5.827289e-09,
+        "input_cost_per_token": 4.8949778e-08,
         "model": "openai/mistral-5-nano",
-        "output_cost_per_token": 1.37712054e-07
+        "output_cost_per_token": 1.39854912e-07
       },
       "model_info": {
-        "cache_read_input_token_cost": 5.738004e-09,
-        "input_cost_per_token": 4.8199778e-08,
+        "cache_read_input_token_cost": 5.827289e-09,
+        "input_cost_per_token": 4.8949778e-08,
         "max_input_tokens": 1048576,
         "max_output_tokens": 262144,
         "mode": "chat",
-        "output_cost_per_token": 1.37712054e-07,
+        "output_cost_per_token": 1.39854912e-07,
         "supports_function_calling": false,
         "supports_vision": true
       },
@@ -2615,13 +2615,13 @@
       "litellm_params": {
         "api_base": "https://api.useunbound.ai/v1",
         "api_key": "os.environ/UNBOUND_API_KEY",
-        "cache_read_input_token_cost": 5.7210655e-08,
+        "cache_read_input_token_cost": 7.7481842e-08,
         "input_cost_per_token": 4.75e-07,
         "model": "openai/qwen-3-7-plus",
         "output_cost_per_token": 1.9e-06
       },
       "model_info": {
-        "cache_read_input_token_cost": 5.7210655e-08,
+        "cache_read_input_token_cost": 7.7481842e-08,
         "input_cost_per_token": 4.75e-07,
         "max_input_tokens": 991808,
         "max_output_tokens": 65536,
