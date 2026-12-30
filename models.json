@@ -1606,19 +1606,19 @@
     "tools": true
   },
   {
-    "context_length": 200000,
+    "context_length": 192000,
     "family": "grok",
     "id": "grok-4-20-multi-agent",
     "input_modalities": [
       "text",
       "image"
     ],
-    "max_output_tokens": 200000,
+    "max_output_tokens": 128000,
     "name": "Grok 4.20 Multi-Agent",
     "pricing": {
-      "cached_input": "0.223214287",
-      "input": "1.395089287",
-      "output": "2.790178573"
+      "cached_input": "0.2185",
+      "input": "1.349",
+      "output": "2.6885"
     },
     "reasoning": null,
     "streaming": true,
