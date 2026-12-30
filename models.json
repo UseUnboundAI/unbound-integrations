@@ -746,7 +746,7 @@
   {
     "context_length": 1048576,
     "effort": {
-      "default": "high",
+      "default": "low",
       "levels": [
         "low",
         "high",
