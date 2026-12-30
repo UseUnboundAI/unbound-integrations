@@ -948,9 +948,11 @@
   {
     "context_length": 1048576,
     "effort": {
+      "default": "high",
       "levels": [
         "low",
-        "high"
+        "high",
+        "max"
       ]
     },
     "family": "deepseek",
@@ -2188,9 +2190,9 @@
     "max_output_tokens": 65536,
     "name": "Muse Glimmer 1.5",
     "pricing": {
-      "cached_input": "0.041964287",
-      "input": "0.314732144",
-      "output": "1.258928573"
+      "cached_input": "0.038",
+      "input": "0.285",
+      "output": "1.14"
     },
     "reasoning": true,
     "streaming": true,
