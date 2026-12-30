@@ -68,7 +68,7 @@ Retail prices in USD per million tokens. Use the ID in your client. Reserve spac
 | Google Gemma 3 27B Instruct | `google-gemma-3-27b-it` | 40,000 | 16,384 | No | Yes | 0.114 | 0.114 | 0.19 |
 | Google Gemma 4 26B A4B Instruct | `google-gemma-4-26b-a4b-it` | 262,144 | 131,072 | Yes | Yes | 0.1235 | 0.0475 | 0.38 |
 | Google Gemma 4 31B Instruct | `google-gemma-4-31b-it` | 114,688 | 65,536 | Yes | Yes | 0.114 | 0.0475 | 0.342 |
-| Grok 4.20 | `grok-4-20` | 192,000 | 192,000 | Yes | Yes | 1.4058 | 0.2277 | 2.8017 |
+| Grok 4.20 | `grok-4-20` | 192,000 | 128,000 | Yes | Yes | 1.4058 | 0.2277 | 2.8017 |
 | Grok 4.20 Multi-Agent | `grok-4-20-multi-agent` | 200,000 | 200,000 | No | Yes | 1.395089287 | 0.223214287 | 2.790178573 |
 | Grok 4.3 | `grok-4-3` | 192,000 | 192,000 | Yes | Yes | 1.349 | 0.2185 | 2.6885 |
 | Grok 4.5 | `grok-4-5` | 192,000 | 128,000 | Yes | Yes | 2.1565 | 0.323 | 6.46 |
@@ -93,7 +93,7 @@ Retail prices in USD per million tokens. Use the ID in your client. Reserve spac
 | Mistral 5 Flash | `mistral-5-flash` | 1,048,576 | 262,144 | Yes | Yes | 0.08316 | 0.0099 | 0.2376 |
 | Mistral 5 Nano | `mistral-5-nano` | 1,048,576 | 262,144 | No | Yes | 0.048949778 | 0.005827289 | 0.139854912 |
 | Mistral Small 3.2 24B Instruct | `mistral-small-3-2-24b-instruct` | 128,000 | 16,384 | Yes | Yes | 0.07425 | 0.07425 | 0.198 |
-| Muse Glimmer 1.5 | `muse-glimmer-1-5` | 1,048,576 | 65,536 | Yes | Yes | 0.285 | 0.038 | 1.14 |
+| Muse Glimmer 1.5 | `muse-glimmer-1-5` | 1,048,576 | 65,536 | Yes | Yes | 0.304787948 | 0.040638394 | 1.219151787 |
 | Muse Spark Open | `muse-spark-open` | 1,048,576 | 65,536 | Yes | Yes | 1.484375 | 0.178125 | 5.046875 |
 | Muse Wonder | `muse-wonder` | 1,048,576 | 943,718 | Yes | Yes | 4.75 | 0.2375 | 23.75 |
 | NVIDIA Nemotron 3.5 Lightning 30B | `nvidia-nemotron-3-5-lightning-30b-a3b` | 262,144 | 65,536 | Yes | No | 0.07425 | 0.07425 | 0.297 |

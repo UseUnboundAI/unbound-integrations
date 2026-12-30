@@ -1596,7 +1596,7 @@
       "text",
       "image"
     ],
-    "max_output_tokens": 192000,
+    "max_output_tokens": 128000,
     "name": "Grok 4.20",
     "pricing": {
       "cached_input": "0.2277",
@@ -2190,9 +2190,9 @@
     "max_output_tokens": 65536,
     "name": "Muse Glimmer 1.5",
     "pricing": {
-      "cached_input": "0.038",
-      "input": "0.285",
-      "output": "1.14"
+      "cached_input": "0.040638394",
+      "input": "0.304787948",
+      "output": "1.219151787"
     },
     "reasoning": true,
     "streaming": true,
