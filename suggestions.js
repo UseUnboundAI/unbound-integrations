@@ -284,6 +284,10 @@ export default [
     "label": "Tencent HY4"
   },
   {
+    "id": "hy4-uncensored",
+    "label": "Tencent HY4 Uncensored"
+  },
+  {
     "id": "inkling-2-mini",
     "label": "Inkling 2 Mini"
   },
