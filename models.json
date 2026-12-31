@@ -728,8 +728,8 @@
     "name": "DeepSeek V4.1 Flash 1017 Uncensored",
     "pricing": {
       "cached_input": "0.006053269",
-      "input": "0.157",
-      "output": "0.627"
+      "input": "0.166334759",
+      "output": "0.665339032"
     },
     "reasoning": true,
     "streaming": true,
