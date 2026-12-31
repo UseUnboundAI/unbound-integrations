@@ -6,11 +6,11 @@ Retail prices in USD per million tokens. Use the ID in your client. Reserve spac
 |---|---|---:|---:|:---:|:---:|---:|---:|---:|
 | Abliterated Large Flash | `abliteration-abliterated-model-large-flash` | 1,048,576 | 262,144 | Yes | Yes | 0.59375 | 0.059375 | 1.1875 |
 | Abliterated Large Flash v2 | `abliteration-abliterated-model-large-flash-v2` | 1,048,576 | 262,144 | Yes | Yes | 1.1875 | 0.11875 | 2.375 |
-| Aion 3.0 | `aion-labs-aion-3-0` | 131,072 | 32,768 | Yes | No | 1.78125 | 0.4453125 | 3.5625 |
-| Aion 3.0 Mini | `aion-labs-aion-3-0-mini` | 131,072 | 32,768 | Yes | No | 0.415625 | 0.106875 | 0.83125 |
-| Aion 3.5 | `aion-labs-aion-3-5` | 262,144 | 32,768 | Yes | No | 1.78125 | 0.4453125 | 3.5625 |
-| Aion 3.5 Mini | `aion-labs-aion-3-5-mini` | 262,144 | 32,768 | Yes | No | 0.415625 | 0.106875 | 0.83125 |
-| Arlen | `arlen-1` | 1,048,576 | 943,718 | Yes | Yes | 1.78125 | 0.178125 | 5.9375 |
+| Aion 3.0 | `aion-labs-aion-3-0` | 131,072 | 32,768 | Yes | No | 3.348214287 | 0.837053573 | 6.696428573 |
+| Aion 3.0 Mini | `aion-labs-aion-3-0-mini` | 131,072 | 32,768 | Yes | No | 0.453281251 | 0.116558037 | 0.9065625 |
+| Aion 3.5 | `aion-labs-aion-3-5` | 262,144 | 32,768 | Yes | No | 3.348214287 | 0.837053573 | 6.696428573 |
+| Aion 3.5 Mini | `aion-labs-aion-3-5-mini` | 262,144 | 32,768 | Yes | No | 0.576953126 | 0.148359376 | 1.153906251 |
+| Arlen | `arlen-1` | 1,048,576 | 943,718 | Yes | Yes | 3.348214287 | 0.334821429 | 11.160714287 |
 | Claude Fable 5 | `claude-fable-5` | 1,000,000 | 128,000 | Yes | Yes | 9.50 | 0.95 | 47.50 |
 | Claude Fable 5.1 | `claude-fable-5-1` | 1,000,000 | 128,000 | Yes | Yes | 9.50 | 0.2375 | 47.50 |
 | Claude Fable 5.2 | `claude-fable-5-2` | 1,000,000 | 128,000 | Yes | Yes | 7.60 | 0.19 | 38.00 |
@@ -79,7 +79,7 @@ Retail prices in USD per million tokens. Use the ID in your client. Reserve spac
 | Inkling 2 Mini | `inkling-2-mini` | 1,048,576 | 65,536 | Yes | Yes | 0.114 | 0.0228 | 0.475 |
 | Kimi K2.6 | `kimi-k2-6` | 262,144 | 65,536 | Yes | Yes | 0.7125 | 0.152 | 3.325 |
 | Kimi K2.7 Code | `kimi-k2-7-code` | 262,144 | 235,929 | Yes | Yes | 0.999333778 | 0.199866757 | 4.996668889 |
-| Kimi K3 | `kimi-k3` | 1,048,576 | 900,000 | Yes | Yes | 1.546391753 | 0.154639177 | 7.731958764 |
+| Kimi K3 | `kimi-k3` | 1,048,576 | 131,072 | Yes | Yes | 1.546391753 | 0.154639177 | 7.731958764 |
 | Kimi K3.1 Pro | `kimi-k3-1-pro` | 1,048,576 | 943,718 | Yes | Yes | 1.030927836 | 0.103092785 | 5.154639177 |
 | Kimi K3.1 Pro Abliterated | `kimi-k3-1-pro-abliterated` | 1,040,384 | 262,144 | Yes | No | 1.84275 | 0.184275 | 3.6855 |
 | Kimi K3.1 Pro Abliterated Vision | `kimi-k3-1-pro-abliterated-vision` | 980,000 | 262,144 | Yes | Yes | 1.9845 | 0.19845 | 3.969 |
