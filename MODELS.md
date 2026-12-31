@@ -7,10 +7,10 @@ Retail prices in USD per million tokens. Use the ID in your client. Reserve spac
 | Abliterated Large Flash | `abliteration-abliterated-model-large-flash` | 1,048,576 | 262,144 | Yes | Yes | 0.59375 | 0.059375 | 1.1875 |
 | Abliterated Large Flash v2 | `abliteration-abliterated-model-large-flash-v2` | 1,048,576 | 262,144 | Yes | Yes | 1.1875 | 0.11875 | 2.375 |
 | Aion 3.0 | `aion-labs-aion-3-0` | 131,072 | 32,768 | Yes | No | 1.78125 | 0.4453125 | 3.5625 |
-| Aion 3.0 Mini | `aion-labs-aion-3-0-mini` | 131,072 | 32,768 | Yes | No | 0.415625 | 0.106875 | 0.83125 |
+| Aion 3.0 Mini | `aion-labs-aion-3-0-mini` | 131,072 | 32,768 | Yes | No | 0.453281251 | 0.116558037 | 0.9065625 |
 | Aion 3.5 | `aion-labs-aion-3-5` | 262,144 | 32,768 | Yes | No | 1.78125 | 0.4453125 | 3.5625 |
 | Aion 3.5 Mini | `aion-labs-aion-3-5-mini` | 262,144 | 32,768 | Yes | No | 0.415625 | 0.106875 | 0.83125 |
-| Arlen | `arlen-1` | 1,048,576 | 943,718 | Yes | Yes | 3.348214287 | 0.334821429 | 11.160714287 |
+| Arlen | `arlen-1` | 1,048,576 | 943,718 | Yes | Yes | 1.78125 | 0.178125 | 5.9375 |
 | Claude Fable 5 | `claude-fable-5` | 1,000,000 | 128,000 | Yes | Yes | 9.50 | 0.95 | 47.50 |
 | Claude Fable 5.1 | `claude-fable-5-1` | 1,000,000 | 128,000 | Yes | Yes | 9.50 | 0.2375 | 47.50 |
 | Claude Fable 5.2 | `claude-fable-5-2` | 1,000,000 | 128,000 | Yes | Yes | 7.60 | 0.19 | 38.00 |
@@ -33,7 +33,7 @@ Retail prices in USD per million tokens. Use the ID in your client. Reserve spac
 | DeepSeek V4.1 Flash 1017 Abliterated | `deepseek-v4-1-flash-1017-abliterated` | 512,000 | 131,072 | Yes | No | 0.209263394 | 0.004185269 | 0.837053573 |
 | DeepSeek V4.1 Flash 1017 Ultrafast | `deepseek-v4-1-flash-1017-ultrafast` | 1,048,576 | 131,072 | Yes | Yes | 1.485 | 0.0297 | 5.94 |
 | DeepSeek V4.1 Flash 1017 Uncensored | `deepseek-v4-1-flash-1017-uncensored` | 1,048,576 | 131,072 | Yes | Yes | 0.157 | 0.006053269 | 0.627 |
-| DeepSeek V4.1 Flash 1214 | `deepseek-v4-1-flash-1214` | 1,048,576 | 393,211 | Yes | Yes | 0.1425 | 0.007125 | 0.968523004 |
+| DeepSeek V4.1 Flash 1214 | `deepseek-v4-1-flash-1214` | 1,048,576 | 393,211 | Yes | Yes | 0.1425 | 0.007125 | 0.57 |
 | DeepSeek V4.1 Flash 1214 Abliterated FP8 | `deepseek-v4-1-flash-1214-abliterated-fp8` | 1,048,576 | 131,072 | Yes | Yes | 0.1485 | 0.02565 | 0.513 |
 | DeepSeek V4.1 Flash 1214 Fast Abliterated FP8 | `deepseek-v4-1-flash-1214-fast-abliterated-fp8` | 1,048,576 | 131,072 | Yes | Yes | 0.162 | 0.03375 | 0.6075 |
 | DeepSeek V4.1 Flash 1214 Open Uncensored | `deepseek-v4-1-flash-1214-open-uncensored` | 1,048,576 | 131,072 | Yes | Yes | 0.1425 | 0.0269325 | 0.57 |
@@ -92,7 +92,7 @@ Retail prices in USD per million tokens. Use the ID in your client. Reserve spac
 | MiniMax M3 Preview | `minimax-m3-preview` | 200,000 | 128,000 | Yes | No | 0.285 | 0.057 | 1.14 |
 | MiniMax M4 | `minimax-m4` | 1,000,000 | 131,072 | Yes | Yes | 0.95 | 0.059375 | 3.68125 |
 | Mistral 5 Flash | `mistral-5-flash` | 1,048,576 | 262,144 | Yes | Yes | 0.08316 | 0.0099 | 0.2376 |
-| Mistral 5 Nano | `mistral-5-nano` | 1,048,576 | 262,144 | No | Yes | 0.048199778 | 0.005738004 | 0.137712054 |
+| Mistral 5 Nano | `mistral-5-nano` | 1,048,576 | 262,144 | No | Yes | 0.048949778 | 0.005827289 | 0.139854912 |
 | Mistral Small 3.2 24B Instruct | `mistral-small-3-2-24b-instruct` | 128,000 | 16,384 | Yes | Yes | 0.07425 | 0.07425 | 0.198 |
 | Muse Glimmer 1.5 | `muse-glimmer-1-5` | 1,048,576 | 65,536 | Yes | Yes | 0.285 | 0.038 | 1.14 |
 | Muse Spark Open | `muse-spark-open` | 1,048,576 | 65,536 | Yes | Yes | 1.484375 | 0.178125 | 5.046875 |
@@ -159,7 +159,7 @@ Retail prices in USD per million tokens. Use the ID in your client. Reserve spac
 | GLM-5.4 | `z-ai-glm-5-4` | 1,000,000 | 128,000 | Yes | Yes | 1.33 | 0.247 | 4.18 |
 | GLM 5V Turbo | `z-ai-glm-5v-turbo` | 202,800 | 131,072 | Yes | Yes | 1.425 | 0.285 | 4.75 |
 | GLM 4.6 | `zai-org-glm-4-6` | 198,000 | 131,072 | Yes | No | 0.4085 | 0.076 | 1.6625 |
-| GLM 4.7 | `zai-org-glm-4-7` | 200,000 | 65,536 | Yes | No | 0.38 | 0.08525 | 1.6625 |
+| GLM 4.7 | `zai-org-glm-4-7` | 200,000 | 65,536 | Yes | No | 0.38 | 0.076 | 1.6625 |
 | GLM 5 | `zai-org-glm-5` | 202,752 | 131,072 | Yes | No | 1.748834113 | 1.748834113 | 5.596269156 |
 | GLM 5.1 | `zai-org-glm-5-1` | 202,752 | 131,072 | Yes | No | 1.643904065 | 0.297546637 | 5.159060628 |
 | GLM 5.2 | `zai-org-glm-5-2` | 1,048,576 | 131,072 | Yes | No | 1.33 | 0.247 | 4.18 |

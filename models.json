@@ -71,9 +71,9 @@
     "max_output_tokens": 32768,
     "name": "Aion 3.0 Mini",
     "pricing": {
-      "cached_input": "0.106875",
-      "input": "0.415625",
-      "output": "0.83125"
+      "cached_input": "0.116558037",
+      "input": "0.453281251",
+      "output": "0.9065625"
     },
     "reasoning": null,
     "streaming": true,
@@ -125,9 +125,9 @@
     "max_output_tokens": 943718,
     "name": "Arlen",
     "pricing": {
-      "cached_input": "0.334821429",
-      "input": "3.348214287",
-      "output": "11.160714287"
+      "cached_input": "0.178125",
+      "input": "1.78125",
+      "output": "5.9375"
     },
     "reasoning": true,
     "streaming": true,
@@ -738,7 +738,7 @@
   {
     "context_length": 1048576,
     "effort": {
-      "default": "low",
+      "default": "high",
       "levels": [
         "low",
         "high",
@@ -756,7 +756,7 @@
     "pricing": {
       "cached_input": "0.007125",
       "input": "0.1425",
-      "output": "0.968523004"
+      "output": "0.57"
     },
     "reasoning": null,
     "streaming": true,
@@ -2172,9 +2172,9 @@
     "max_output_tokens": 262144,
     "name": "Mistral 5 Nano",
     "pricing": {
-      "cached_input": "0.005738004",
-      "input": "0.048199778",
-      "output": "0.137712054"
+      "cached_input": "0.005827289",
+      "input": "0.048949778",
+      "output": "0.139854912"
     },
     "reasoning": null,
     "streaming": true,
@@ -3716,7 +3716,7 @@
     "max_output_tokens": 65536,
     "name": "GLM 4.7",
     "pricing": {
-      "cached_input": "0.08525",
+      "cached_input": "0.076",
       "input": "0.38",
       "output": "1.6625"
     },
