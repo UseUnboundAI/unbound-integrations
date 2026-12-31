@@ -71,9 +71,9 @@
     "max_output_tokens": 32768,
     "name": "Aion 3.0 Mini",
     "pricing": {
-      "cached_input": "0.116558037",
-      "input": "0.453281251",
-      "output": "0.9065625"
+      "cached_input": "0.106875",
+      "input": "0.415625",
+      "output": "0.83125"
     },
     "reasoning": null,
     "streaming": true,
@@ -125,9 +125,9 @@
     "max_output_tokens": 943718,
     "name": "Arlen",
     "pricing": {
-      "cached_input": "0.334821429",
-      "input": "3.348214287",
-      "output": "11.160714287"
+      "cached_input": "0.178125",
+      "input": "1.78125",
+      "output": "5.9375"
     },
     "reasoning": true,
     "streaming": true,
@@ -738,7 +738,7 @@
   {
     "context_length": 1048576,
     "effort": {
-      "default": "high",
+      "default": "low",
       "levels": [
         "low",
         "high",
@@ -1856,7 +1856,7 @@
       "text",
       "image"
     ],
-    "max_output_tokens": 131072,
+    "max_output_tokens": 900000,
     "name": "Kimi K3",
     "pricing": {
       "cached_input": "0.154639177",
