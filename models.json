@@ -738,7 +738,7 @@
   {
     "context_length": 1048576,
     "effort": {
-      "default": "low",
+      "default": "high",
       "levels": [
         "low",
         "high",
@@ -3132,6 +3132,13 @@
   },
   {
     "context_length": 1048576,
+    "effort": {
+      "levels": [
+        "low",
+        "medium",
+        "xhigh"
+      ]
+    },
     "family": "qwen",
     "id": "qwen-3-8-27b",
     "input_modalities": [
