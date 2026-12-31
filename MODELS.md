@@ -48,7 +48,7 @@ Retail prices in USD per million tokens. Use the ID in your client. Reserve spac
 | Gemini 3.1 Pro Preview | `gemini-3-1-pro-preview` | 200,000 | 65,536 | Yes | Yes | 1.417525775 | 0.141752578 | 8.50515464 |
 | Gemini 3.5 Flash | `gemini-3-5-flash` | 1,048,576 | 65,536 | No | No | 1.4725 | 0.14725 | 8.9775 |
 | Gemini 3.5 Flash-Lite | `gemini-3-5-flash-lite` | 1,048,576 | 65,536 | Yes | Yes | 0.35625 | 0.035625 | 2.96875 |
-| Gemini 3.6 Flash | `gemini-3-6-flash` | 1,048,576 | 65,536 | Yes | Yes | 0.289948455 | 0.028994846 | 1.449742269 |
+| Gemini 3.6 Flash | `gemini-3-6-flash` | 1,048,576 | 65,536 | Yes | Yes | 0.531572166 | 0.053157218 | 2.657860826 |
 | Gemini 3.7 Flash | `gemini-3-7-flash` | 1,048,576 | 65,536 | Yes | Yes | 0.890625 | 0.0890625 | 4.453125 |
 | Gemini 3.8 Flash | `gemini-3-8-flash` | 1,048,576 | 65,536 | Yes | Yes | 0.890625 | 0.0890625 | 4.453125 |
 | Gemini 3 Flash Preview | `gemini-3-flash-preview` | 256,000 | 65,536 | Yes | Yes | 0.665 | 0.0665 | 3.5625 |
@@ -69,7 +69,7 @@ Retail prices in USD per million tokens. Use the ID in your client. Reserve spac
 | Google Gemma 4 26B A4B Instruct | `google-gemma-4-26b-a4b-it` | 262,144 | 131,072 | Yes | Yes | 0.1235 | 0.0475 | 0.38 |
 | Google Gemma 4 31B Instruct | `google-gemma-4-31b-it` | 114,688 | 65,536 | Yes | Yes | 0.114 | 0.0475 | 0.342 |
 | Grok 4.20 | `grok-4-20` | 192,000 | 128,000 | Yes | Yes | 1.4058 | 0.2277 | 2.8017 |
-| Grok 4.20 Multi-Agent | `grok-4-20-multi-agent` | 192,000 | 128,000 | No | Yes | 1.349 | 0.2185 | 2.6885 |
+| Grok 4.20 Multi-Agent | `grok-4-20-multi-agent` | 200,000 | 200,000 | No | Yes | 1.395089287 | 0.223214287 | 2.790178573 |
 | Grok 4.3 | `grok-4-3` | 192,000 | 192,000 | Yes | Yes | 1.381138394 | 0.220982144 | 2.762276787 |
 | Grok 4.5 | `grok-4-5` | 192,000 | 128,000 | Yes | Yes | 2.1565 | 0.323 | 6.46 |
 | Grok 4.6 | `grok-4-6` | 192,000 | 192,000 | Yes | Yes | 2.1565 | 0.5415 | 6.46 |
