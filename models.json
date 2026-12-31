@@ -1692,9 +1692,9 @@
     "max_output_tokens": 192000,
     "name": "Grok 4.6",
     "pricing": {
-      "cached_input": "0.5415",
-      "input": "2.1565",
-      "output": "6.46"
+      "cached_input": "0.552455358",
+      "input": "2.209821429",
+      "output": "6.629464287"
     },
     "reasoning": true,
     "streaming": true,
@@ -3716,7 +3716,7 @@
     "max_output_tokens": 65536,
     "name": "GLM 4.7",
     "pricing": {
-      "cached_input": "0.076",
+      "cached_input": "0.08525",
       "input": "0.38",
       "output": "1.6625"
     },

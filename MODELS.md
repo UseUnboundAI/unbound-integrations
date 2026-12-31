@@ -72,7 +72,7 @@ Retail prices in USD per million tokens. Use the ID in your client. Reserve spac
 | Grok 4.20 Multi-Agent | `grok-4-20-multi-agent` | 192,000 | 128,000 | No | Yes | 1.349 | 0.2185 | 2.6885 |
 | Grok 4.3 | `grok-4-3` | 192,000 | 192,000 | Yes | Yes | 1.349 | 0.2185 | 2.6885 |
 | Grok 4.5 | `grok-4-5` | 192,000 | 128,000 | Yes | Yes | 2.1565 | 0.323 | 6.46 |
-| Grok 4.6 | `grok-4-6` | 192,000 | 192,000 | Yes | Yes | 2.1565 | 0.5415 | 6.46 |
+| Grok 4.6 | `grok-4-6` | 192,000 | 192,000 | Yes | Yes | 2.209821429 | 0.552455358 | 6.629464287 |
 | Grok 4.7 | `grok-4-7` | 192,000 | 192,000 | Yes | Yes | 2.1565 | 0.5415 | 6.46 |
 | Tencent HY4 | `hy4` | 1,048,576 | 65,536 | Yes | Yes | 0.7923 | 0.0399 | 2.37595 |
 | Tencent HY4 Uncensored | `hy4-uncensored` | 1,048,576 | 65,536 | Yes | Yes | 2.16 | 0.405 | 4.32 |
@@ -159,7 +159,7 @@ Retail prices in USD per million tokens. Use the ID in your client. Reserve spac
 | GLM-5.4 | `z-ai-glm-5-4` | 1,000,000 | 128,000 | Yes | Yes | 1.33 | 0.247 | 4.18 |
 | GLM 5V Turbo | `z-ai-glm-5v-turbo` | 202,800 | 131,072 | Yes | Yes | 1.425 | 0.285 | 4.75 |
 | GLM 4.6 | `zai-org-glm-4-6` | 198,000 | 131,072 | Yes | No | 0.4085 | 0.076 | 1.6625 |
-| GLM 4.7 | `zai-org-glm-4-7` | 200,000 | 65,536 | Yes | No | 0.38 | 0.076 | 1.6625 |
+| GLM 4.7 | `zai-org-glm-4-7` | 200,000 | 65,536 | Yes | No | 0.38 | 0.08525 | 1.6625 |
 | GLM 5 | `zai-org-glm-5` | 202,752 | 131,072 | Yes | No | 1.748834113 | 1.748834113 | 5.596269156 |
 | GLM 5.1 | `zai-org-glm-5-1` | 202,752 | 131,072 | Yes | No | 1.643904065 | 0.297546637 | 5.159060628 |
 | GLM 5.2 | `zai-org-glm-5-2` | 1,048,576 | 131,072 | Yes | No | 1.33 | 0.247 | 4.18 |
