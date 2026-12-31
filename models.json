@@ -738,7 +738,7 @@
   {
     "context_length": 1048576,
     "effort": {
-      "default": "high",
+      "default": "low",
       "levels": [
         "low",
         "high",
@@ -756,7 +756,7 @@
     "pricing": {
       "cached_input": "0.007125",
       "input": "0.1425",
-      "output": "0.57"
+      "output": "0.968523004"
     },
     "reasoning": null,
     "streaming": true,
