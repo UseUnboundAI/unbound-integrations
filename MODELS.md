@@ -6,7 +6,7 @@ Retail prices in USD per million tokens. Use the ID in your client. Reserve spac
 |---|---|---:|---:|:---:|:---:|---:|---:|---:|
 | Abliterated Large Flash | `abliteration-abliterated-model-large-flash` | 1,048,576 | 262,144 | Yes | Yes | 0.9765625 | 0.097656251 | 1.953125 |
 | Abliterated Large Flash v2 | `abliteration-abliterated-model-large-flash-v2` | 1,048,576 | 262,144 | Yes | Yes | 1.1875 | 0.11875 | 2.375 |
-| Aion 3.0 | `aion-labs-aion-3-0` | 131,072 | 32,768 | Yes | No | 1.78125 | 0.4453125 | 3.5625 |
+| Aion 3.0 | `aion-labs-aion-3-0` | 131,072 | 32,768 | Yes | No | 3.348214287 | 0.837053573 | 6.696428573 |
 | Aion 3.0 Mini | `aion-labs-aion-3-0-mini` | 131,072 | 32,768 | Yes | No | 0.453281251 | 0.116558037 | 0.9065625 |
 | Aion 3.5 | `aion-labs-aion-3-5` | 262,144 | 32,768 | Yes | No | 2.472656251 | 0.618164063 | 4.9453125 |
 | Aion 3.5 Mini | `aion-labs-aion-3-5-mini` | 262,144 | 32,768 | Yes | No | 0.576953126 | 0.148359376 | 1.153906251 |
@@ -32,7 +32,7 @@ Retail prices in USD per million tokens. Use the ID in your client. Reserve spac
 | DeepSeek v4.1 Flash (1017) | `deepseek-v4-1-flash-1017` | 1,048,576 | 393,216 | Yes | Yes | 0.209 | 0.0057 | 0.8455 |
 | DeepSeek V4.1 Flash 1017 Abliterated | `deepseek-v4-1-flash-1017-abliterated` | 512,000 | 131,072 | Yes | No | 0.209263394 | 0.004185269 | 0.837053573 |
 | DeepSeek V4.1 Flash 1017 Ultrafast | `deepseek-v4-1-flash-1017-ultrafast` | 1,048,576 | 131,072 | Yes | Yes | 1.485 | 0.0297 | 5.94 |
-| DeepSeek V4.1 Flash 1017 Uncensored | `deepseek-v4-1-flash-1017-uncensored` | 1,000,000 | 131,072 | Yes | Yes | 0.157 | 0.006053269 | 0.627 |
+| DeepSeek V4.1 Flash 1017 Uncensored | `deepseek-v4-1-flash-1017-uncensored` | 1,000,000 | 131,072 | Yes | Yes | 0.197137492 | 0.006053269 | 0.788549964 |
 | DeepSeek V4.1 Flash 1214 | `deepseek-v4-1-flash-1214` | 1,048,576 | 393,211 | Yes | Yes | 0.1425 | 0.007125 | 0.57 |
 | DeepSeek V4.1 Flash 1214 Abliterated FP8 | `deepseek-v4-1-flash-1214-abliterated-fp8` | 1,048,576 | 131,072 | Yes | Yes | 0.1485 | 0.02565 | 0.513 |
 | DeepSeek V4.1 Flash 1214 Fast Abliterated FP8 | `deepseek-v4-1-flash-1214-fast-abliterated-fp8` | 1,048,576 | 131,072 | Yes | Yes | 0.162 | 0.03375 | 0.6075 |
