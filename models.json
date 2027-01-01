@@ -71,9 +71,9 @@
     "max_output_tokens": 32768,
     "name": "Aion 3.0 Mini",
     "pricing": {
-      "cached_input": "0.116558037",
-      "input": "0.453281251",
-      "output": "0.9065625"
+      "cached_input": "0.106875",
+      "input": "0.415625",
+      "output": "0.83125"
     },
     "reasoning": null,
     "streaming": true,
@@ -89,9 +89,9 @@
     "max_output_tokens": 32768,
     "name": "Aion 3.5",
     "pricing": {
-      "cached_input": "0.837053573",
-      "input": "3.348214287",
-      "output": "6.696428573"
+      "cached_input": "0.618164063",
+      "input": "2.472656251",
+      "output": "4.9453125"
     },
     "reasoning": null,
     "streaming": true,
@@ -107,9 +107,9 @@
     "max_output_tokens": 32768,
     "name": "Aion 3.5 Mini",
     "pricing": {
-      "cached_input": "0.148359376",
-      "input": "0.576953126",
-      "output": "1.153906251"
+      "cached_input": "0.106875",
+      "input": "0.415625",
+      "output": "0.83125"
     },
     "reasoning": null,
     "streaming": true,
@@ -738,7 +738,7 @@
   {
     "context_length": 1048576,
     "effort": {
-      "default": "high",
+      "default": "low",
       "levels": [
         "low",
         "high",
@@ -2170,9 +2170,9 @@
     "max_output_tokens": 262144,
     "name": "Mistral 5 Nano",
     "pricing": {
-      "cached_input": "0.005",
-      "input": "0.042",
-      "output": "0.12"
+      "cached_input": "0.005738004",
+      "input": "0.048199778",
+      "output": "0.137712054"
     },
     "reasoning": null,
     "streaming": true,
