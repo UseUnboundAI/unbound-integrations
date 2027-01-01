@@ -80,7 +80,7 @@ Retail prices in USD per million tokens. Use the ID in your client. Reserve spac
 | Kimi K2.7 Code | `kimi-k2-7-code` | 262,144 | 235,929 | Yes | Yes | 0.999333778 | 0.199866757 | 4.996668889 |
 | Kimi K3 | `kimi-k3` | 1,048,576 | 131,072 | Yes | Yes | 1.546391753 | 0.154639177 | 7.731958764 |
 | Kimi K3.1 Pro | `kimi-k3-1-pro` | 1,048,576 | 943,718 | Yes | Yes | 1.030927836 | 0.103092785 | 5.154639177 |
-| Kimi K3.1 Pro Abliterated | `kimi-k3-1-pro-abliterated` | 1,048,576 | 131,072 | Yes | No | 1.84275 | 0.184275 | 3.6855 |
+| Kimi K3.1 Pro Abliterated | `kimi-k3-1-pro-abliterated` | 1,040,384 | 262,144 | Yes | No | 1.84275 | 0.184275 | 3.6855 |
 | Kimi K3.1 Pro Abliterated Vision | `kimi-k3-1-pro-abliterated-vision` | 980,000 | 262,144 | Yes | Yes | 1.9845 | 0.19845 | 3.969 |
 | Kimi K3.1 Pro Highspeed | `kimi-k3-1-pro-highspeed` | 1,048,576 | 943,718 | Yes | Yes | 4.75 | 0.375 | 23.75 |
 | Kimi K3.2 Flash | `kimi-k3-2-flash` | 1,048,576 | 943,718 | Yes | Yes | 0.285 | 0.0057 | 1.14 |
