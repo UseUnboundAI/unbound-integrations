@@ -1854,7 +1854,7 @@
       "text",
       "image"
     ],
-    "max_output_tokens": 900000,
+    "max_output_tokens": 131072,
     "name": "Kimi K3",
     "pricing": {
       "cached_input": "0.154639177",

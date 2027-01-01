@@ -79,7 +79,7 @@ Retail prices in USD per million tokens. Use the ID in your client. Reserve spac
 | Inkling 2 Mini | `inkling-2-mini` | 1,048,576 | 65,536 | Yes | Yes | 0.114 | 0.0228 | 0.475 |
 | Kimi K2.6 | `kimi-k2-6` | 262,144 | 65,536 | Yes | Yes | 0.7125 | 0.152 | 3.325 |
 | Kimi K2.7 Code | `kimi-k2-7-code` | 262,144 | 235,929 | Yes | Yes | 0.999333778 | 0.199866757 | 4.996668889 |
-| Kimi K3 | `kimi-k3` | 1,048,576 | 900,000 | Yes | Yes | 1.546391753 | 0.154639177 | 7.731958764 |
+| Kimi K3 | `kimi-k3` | 1,048,576 | 131,072 | Yes | Yes | 1.546391753 | 0.154639177 | 7.731958764 |
 | Kimi K3.1 Pro | `kimi-k3-1-pro` | 1,048,576 | 943,718 | Yes | Yes | 1.030927836 | 0.103092785 | 5.154639177 |
 | Kimi K3.1 Pro Abliterated | `kimi-k3-1-pro-abliterated` | 1,048,576 | 131,072 | Yes | No | 1.84275 | 0.184275 | 3.6855 |
 | Kimi K3.1 Pro Abliterated Vision | `kimi-k3-1-pro-abliterated-vision` | 980,000 | 262,144 | Yes | Yes | 1.9845 | 0.19845 | 3.969 |
