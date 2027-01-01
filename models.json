@@ -9,9 +9,9 @@
     "max_output_tokens": 262144,
     "name": "Abliterated Large Flash",
     "pricing": {
-      "cached_input": "0.097656251",
-      "input": "0.9765625",
-      "output": "1.953125"
+      "cached_input": "0.059375",
+      "input": "0.59375",
+      "output": "1.1875"
     },
     "reasoning": null,
     "streaming": true,
@@ -784,33 +784,6 @@
       "cached_input": "0.02565",
       "input": "0.1485",
       "output": "0.513"
-    },
-    "reasoning": null,
-    "streaming": true,
-    "tools": true
-  },
-  {
-    "context_length": 1048576,
-    "effort": {
-      "default": "low",
-      "levels": [
-        "low",
-        "high",
-        "max"
-      ]
-    },
-    "family": "deepseek",
-    "id": "deepseek-v4-1-flash-1214-fast-abliterated-fp8",
-    "input_modalities": [
-      "text",
-      "image"
-    ],
-    "max_output_tokens": 131072,
-    "name": "DeepSeek V4.1 Flash 1214 Fast Abliterated FP8",
-    "pricing": {
-      "cached_input": "0.03375",
-      "input": "0.162",
-      "output": "0.6075"
     },
     "reasoning": null,
     "streaming": true,
@@ -2144,9 +2117,9 @@
     "max_output_tokens": 262144,
     "name": "Mistral 5 Flash",
     "pricing": {
-      "cached_input": "0.01794922",
-      "input": "0.150773439",
-      "output": "0.430781251"
+      "cached_input": "0.016481586",
+      "input": "0.138445314",
+      "output": "0.395558037"
     },
     "reasoning": true,
     "streaming": true,

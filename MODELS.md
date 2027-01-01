@@ -4,7 +4,7 @@ Retail prices in USD per million tokens. Use the ID in your client. Reserve spac
 
 | Model | ID | Context | Max output | Tools | Vision | Input | Cached input | Output |
 |---|---|---:|---:|:---:|:---:|---:|---:|---:|
-| Abliterated Large Flash | `abliteration-abliterated-model-large-flash` | 1,048,576 | 262,144 | Yes | Yes | 0.9765625 | 0.097656251 | 1.953125 |
+| Abliterated Large Flash | `abliteration-abliterated-model-large-flash` | 1,048,576 | 262,144 | Yes | Yes | 0.59375 | 0.059375 | 1.1875 |
 | Abliterated Large Flash v2 | `abliteration-abliterated-model-large-flash-v2` | 1,048,576 | 262,144 | Yes | Yes | 1.1875 | 0.11875 | 2.375 |
 | Aion 3.0 | `aion-labs-aion-3-0` | 131,072 | 32,768 | Yes | No | 1.78125 | 0.4453125 | 3.5625 |
 | Aion 3.0 Mini | `aion-labs-aion-3-0-mini` | 131,072 | 32,768 | Yes | No | 0.415625 | 0.106875 | 0.83125 |
@@ -35,7 +35,6 @@ Retail prices in USD per million tokens. Use the ID in your client. Reserve spac
 | DeepSeek V4.1 Flash 1017 Uncensored | `deepseek-v4-1-flash-1017-uncensored` | 1,048,576 | 131,072 | Yes | Yes | 0.157 | 0.006053269 | 0.627 |
 | DeepSeek V4.1 Flash 1214 | `deepseek-v4-1-flash-1214` | 1,048,576 | 393,211 | Yes | Yes | 0.1425 | 0.007125 | 0.57 |
 | DeepSeek V4.1 Flash 1214 Abliterated FP8 | `deepseek-v4-1-flash-1214-abliterated-fp8` | 1,048,576 | 131,072 | Yes | Yes | 0.1485 | 0.02565 | 0.513 |
-| DeepSeek V4.1 Flash 1214 Fast Abliterated FP8 | `deepseek-v4-1-flash-1214-fast-abliterated-fp8` | 1,048,576 | 131,072 | Yes | Yes | 0.162 | 0.03375 | 0.6075 |
 | DeepSeek V4.1 Flash 1214 Open Uncensored | `deepseek-v4-1-flash-1214-open-uncensored` | 1,048,576 | 131,072 | Yes | Yes | 0.1425 | 0.0269325 | 0.57 |
 | DeepSeek V4.1 Flash 1214 Uncensored | `deepseek-v4-1-flash-1214-uncensored` | 1,048,576 | 256,000 | Yes | Yes | 0.223 | - | 0.891 |
 | DeepSeek V4 Flash 0423 | `deepseek-v4-flash` | 1,048,576 | 393,216 | Yes | No | 0.1311 | 0.0266 | 0.26125 |
@@ -91,7 +90,7 @@ Retail prices in USD per million tokens. Use the ID in your client. Reserve spac
 | MiniMax M3.1 Flash | `minimax-m3-1-flash` | 1,000,000 | 943,718 | Yes | Yes | 0.1425 | 0.01425 | 0.57 |
 | MiniMax M3 Preview | `minimax-m3-preview` | 200,000 | 128,000 | Yes | No | 0.285 | 0.057 | 1.14 |
 | MiniMax M4 | `minimax-m4` | 1,000,000 | 131,072 | Yes | Yes | 0.95 | 0.059375 | 3.68125 |
-| Mistral 5 Flash | `mistral-5-flash` | 1,048,576 | 262,144 | Yes | Yes | 0.150773439 | 0.01794922 | 0.430781251 |
+| Mistral 5 Flash | `mistral-5-flash` | 1,048,576 | 262,144 | Yes | Yes | 0.138445314 | 0.016481586 | 0.395558037 |
 | Mistral 5 Nano | `mistral-5-nano` | 1,048,576 | 262,144 | No | Yes | 0.076018975 | 0.009049945 | 0.217198661 |
 | Mistral Small 3.2 24B Instruct | `mistral-small-3-2-24b-instruct` | 128,000 | 16,384 | Yes | Yes | 0.07425 | 0.07425 | 0.198 |
 | Muse Glimmer 1.5 | `muse-glimmer-1-5` | 1,048,576 | 65,536 | Yes | Yes | 0.285 | 0.038 | 1.14 |

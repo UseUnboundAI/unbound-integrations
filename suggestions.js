@@ -124,10 +124,6 @@ export default [
     "label": "DeepSeek V4.1 Flash 1214 Abliterated FP8"
   },
   {
-    "id": "deepseek-v4-1-flash-1214-fast-abliterated-fp8",
-    "label": "DeepSeek V4.1 Flash 1214 Fast Abliterated FP8"
-  },
-  {
     "id": "deepseek-v4-1-flash-1214-open-uncensored",
     "label": "DeepSeek V4.1 Flash 1214 Open Uncensored"
   },
