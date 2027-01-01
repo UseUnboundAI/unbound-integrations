@@ -81,7 +81,7 @@ Retail prices in USD per million tokens. Use the ID in your client. Reserve spac
 | Kimi K2.7 Code | `kimi-k2-7-code` | 262,144 | 235,929 | Yes | Yes | 0.999333778 | 0.199866757 | 4.996668889 |
 | Kimi K3 | `kimi-k3` | 1,048,576 | 131,072 | Yes | Yes | 1.546391753 | 0.154639177 | 7.731958764 |
 | Kimi K3.1 Pro | `kimi-k3-1-pro` | 1,048,576 | 943,718 | Yes | Yes | 1.030927836 | 0.103092785 | 5.154639177 |
-| Kimi K3.1 Pro Abliterated | `kimi-k3-1-pro-abliterated` | 1,040,384 | 262,144 | Yes | No | 1.84275 | 0.184275 | 3.6855 |
+| Kimi K3.1 Pro Abliterated | `kimi-k3-1-pro-abliterated` | 1,048,576 | 131,072 | Yes | No | 1.84275 | 0.184275 | 3.6855 |
 | Kimi K3.1 Pro Abliterated Vision | `kimi-k3-1-pro-abliterated-vision` | 980,000 | 262,144 | Yes | Yes | 1.9845 | 0.19845 | 3.969 |
 | Kimi K3.1 Pro Highspeed | `kimi-k3-1-pro-highspeed` | 1,048,576 | 943,718 | Yes | Yes | 4.75 | 0.375 | 23.75 |
 | Kimi K3.2 Flash | `kimi-k3-2-flash` | 1,048,576 | 943,718 | Yes | Yes | 0.285 | 0.0057 | 1.14 |
@@ -92,7 +92,7 @@ Retail prices in USD per million tokens. Use the ID in your client. Reserve spac
 | MiniMax M3 Preview | `minimax-m3-preview` | 200,000 | 128,000 | Yes | No | 0.285 | 0.057 | 1.14 |
 | MiniMax M4 | `minimax-m4` | 1,000,000 | 131,072 | Yes | Yes | 0.95 | 0.059375 | 3.68125 |
 | Mistral 5 Flash | `mistral-5-flash` | 1,048,576 | 262,144 | Yes | Yes | 0.08316 | 0.0099 | 0.2376 |
-| Mistral 5 Nano | `mistral-5-nano` | 1,048,576 | 262,144 | No | Yes | 0.048949778 | 0.005827289 | 0.139854912 |
+| Mistral 5 Nano | `mistral-5-nano` | 1,048,576 | 262,144 | No | Yes | 0.042 | 0.005 | 0.12 |
 | Mistral Small 3.2 24B Instruct | `mistral-small-3-2-24b-instruct` | 128,000 | 16,384 | Yes | Yes | 0.07425 | 0.07425 | 0.198 |
 | Muse Glimmer 1.5 | `muse-glimmer-1-5` | 1,048,576 | 65,536 | Yes | Yes | 0.3046875 | 0.040625 | 1.21875 |
 | Muse Spark Open | `muse-spark-open` | 1,048,576 | 65,536 | Yes | Yes | 1.484375 | 0.178125 | 5.046875 |
