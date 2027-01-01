@@ -89,9 +89,9 @@
     "max_output_tokens": 32768,
     "name": "Aion 3.5",
     "pricing": {
-      "cached_input": "0.618164063",
-      "input": "2.472656251",
-      "output": "4.9453125"
+      "cached_input": "0.4453125",
+      "input": "1.78125",
+      "output": "3.5625"
     },
     "reasoning": null,
     "streaming": true,
@@ -3095,7 +3095,7 @@
     "max_output_tokens": 65536,
     "name": "Qwen 3.7 Plus",
     "pricing": {
-      "cached_input": "0.077481842",
+      "cached_input": "0.057210655",
       "input": "0.475",
       "output": "1.90"
     },
