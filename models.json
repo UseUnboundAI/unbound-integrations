@@ -2170,9 +2170,9 @@
     "max_output_tokens": 262144,
     "name": "Mistral 5 Nano",
     "pricing": {
-      "cached_input": "0.008974611",
-      "input": "0.075386161",
-      "output": "0.215390626"
+      "cached_input": "0.009049945",
+      "input": "0.076018975",
+      "output": "0.217198661"
     },
     "reasoning": null,
     "streaming": true,
