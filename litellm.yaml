@@ -1844,18 +1844,18 @@
       "litellm_params": {
         "api_base": "https://api.useunbound.ai/v1",
         "api_key": "os.environ/UNBOUND_API_KEY",
-        "cache_read_input_token_cost": 5.738004e-09,
-        "input_cost_per_token": 4.8199778e-08,
+        "cache_read_input_token_cost": 5.827289e-09,
+        "input_cost_per_token": 4.8949778e-08,
         "model": "openai/mistral-5-nano",
-        "output_cost_per_token": 1.37712054e-07
+        "output_cost_per_token": 1.39854912e-07
       },
       "model_info": {
-        "cache_read_input_token_cost": 5.738004e-09,
-        "input_cost_per_token": 4.8199778e-08,
+        "cache_read_input_token_cost": 5.827289e-09,
+        "input_cost_per_token": 4.8949778e-08,
         "max_input_tokens": 1048576,
         "max_output_tokens": 262144,
         "mode": "chat",
-        "output_cost_per_token": 1.37712054e-07,
+        "output_cost_per_token": 1.39854912e-07,
         "supports_function_calling": false,
         "supports_vision": true
       },
