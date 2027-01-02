@@ -21,7 +21,7 @@ Retail prices in USD per million tokens. Use the ID in your client. Reserve spac
 | Claude Opus 4.8 | `claude-opus-4-8` | 1,000,000 | 128,000 | Yes | Yes | 4.75 | 0.475 | 23.75 |
 | Claude Opus 5 | `claude-opus-5` | 1,000,000 | 128,000 | Yes | Yes | 4.75 | 0.475 | 23.75 |
 | Claude Opus 5.5 | `claude-opus-5-5` | 1,000,000 | 128,000 | Yes | Yes | 3.80 | 0.19 | 19.00 |
-| Claude Opus 5.5 Fast | `claude-opus-5-5-fast` | 1,000,000 | 128,000 | Yes | Yes | 8.928571429 | 0.446428573 | 44.642857144 |
+| Claude Opus 5.5 Fast | `claude-opus-5-5-fast` | 1,000,000 | 128,000 | Yes | Yes | 7.60 | 0.38 | 38.00 |
 | Claude Opus 5.6 | `claude-opus-5-6` | 1,000,000 | 128,000 | Yes | Yes | 3.80 | 0.19 | 19.00 |
 | Claude Opus 5 Fast | `claude-opus-5-fast` | 1,000,000 | 128,000 | Yes | Yes | 9.50 | 0.95 | 47.50 |
 | Claude Sonnet 4.6 | `claude-sonnet-4-6` | 1,000,000 | 128,000 | Yes | Yes | 2.85 | 0.285 | 14.25 |
@@ -91,7 +91,7 @@ Retail prices in USD per million tokens. Use the ID in your client. Reserve spac
 | MiniMax M3 Preview | `minimax-m3-preview` | 200,000 | 128,000 | Yes | No | 0.285 | 0.057 | 1.14 |
 | MiniMax M4 | `minimax-m4` | 1,000,000 | 131,072 | Yes | Yes | 0.95 | 0.059375 | 3.68125 |
 | Mistral 5 Flash | `mistral-5-flash` | 1,048,576 | 262,144 | Yes | Yes | 0.195820314 | 0.023311943 | 0.559486608 |
-| Mistral 5 Nano | `mistral-5-nano` | 1,048,576 | 262,144 | No | Yes | 0.076018975 | 0.009049945 | 0.217198661 |
+| Mistral 5 Nano | `mistral-5-nano` | 1,048,576 | 262,144 | No | Yes | 0.069223215 | 0.008240793 | 0.197779019 |
 | Mistral Small 3.2 24B Instruct | `mistral-small-3-2-24b-instruct` | 128,000 | 16,384 | Yes | Yes | 0.07425 | 0.07425 | 0.198 |
 | Muse Glimmer 1.5 | `muse-glimmer-1-5` | 1,048,576 | 65,536 | Yes | Yes | 0.285 | 0.038 | 1.14 |
 | Muse Spark Open | `muse-spark-open` | 1,048,576 | 65,536 | Yes | Yes | 1.484375 | 0.178125 | 5.046875 |
@@ -128,7 +128,7 @@ Retail prices in USD per million tokens. Use the ID in your client. Reserve spac
 | OpenAI GPT OSS 120B | `openai-gpt-oss-120b` | 131,072 | 65,536 | Yes | No | 0.0665 | 0.0665 | 0.285 |
 | Qwen 3.6 Plus Uncensored | `qwen-3-6-plus` | 256,000 | 65,536 | Yes | Yes | 0.362723215 | 0.036272322 | 2.176339287 |
 | Qwen 3.7 Max | `qwen-3-7-max` | 1,000,000 | 131,072 | Yes | No | 2.565 | 0.329241073 | 7.6475 |
-| Qwen 3.7 Plus | `qwen-3-7-plus` | 991,808 | 65,536 | Yes | Yes | 0.475 | 0.077481842 | 1.90 |
+| Qwen 3.7 Plus | `qwen-3-7-plus` | 991,808 | 65,536 | Yes | Yes | 0.475 | 0.057210655 | 1.90 |
 | Qwen 3.8 2.4T | `qwen-3-8-2-4t-a95b` | 1,000,000 | 262,144 | Yes | No | 1.90 | 0.2375 | 5.70 |
 | Qwen 3.8 27B | `qwen-3-8-27b` | 1,048,576 | 65,536 | Yes | Yes | 0.21375 | - | 1.52 |
 | Qwen 3.8 27B Fable | `qwen-3-8-27b-fable` | 1,048,576 | 32,768 | Yes | No | 0.135309279 | 0.06765464 | 0.82 |
