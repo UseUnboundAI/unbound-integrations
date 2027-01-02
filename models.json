@@ -1827,7 +1827,7 @@
       "text",
       "image"
     ],
-    "max_output_tokens": 131072,
+    "max_output_tokens": 900000,
     "name": "Kimi K3",
     "pricing": {
       "cached_input": "0.154639177",
@@ -1973,7 +1973,6 @@
   {
     "context_length": 1000000,
     "effort": {
-      "default": "max",
       "levels": [
         "low",
         "high",
@@ -2144,9 +2143,9 @@
     "max_output_tokens": 262144,
     "name": "Mistral 5 Nano",
     "pricing": {
-      "cached_input": "0.008240793",
-      "input": "0.069223215",
-      "output": "0.197779019"
+      "cached_input": "0.009859097",
+      "input": "0.082816965",
+      "output": "0.236618305"
     },
     "reasoning": null,
     "streaming": true,
