@@ -1563,7 +1563,7 @@
         "cache_read_input_token_cost": 1.54639177e-07,
         "input_cost_per_token": 1.546391753e-06,
         "max_input_tokens": 1048576,
-        "max_output_tokens": 131072,
+        "max_output_tokens": 900000,
         "mode": "chat",
         "output_cost_per_token": 7.731958764e-06,
         "supports_function_calling": true,
