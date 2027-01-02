@@ -593,17 +593,17 @@
         "api_base": "https://api.useunbound.ai/v1",
         "api_key": "os.environ/UNBOUND_API_KEY",
         "cache_read_input_token_cost": 6.053269e-09,
-        "input_cost_per_token": 1.60174212e-07,
+        "input_cost_per_token": 1.57e-07,
         "model": "openai/deepseek-v4-1-flash-1017-uncensored",
-        "output_cost_per_token": 6.40696846e-07
+        "output_cost_per_token": 6.27e-07
       },
       "model_info": {
         "cache_read_input_token_cost": 6.053269e-09,
-        "input_cost_per_token": 1.60174212e-07,
+        "input_cost_per_token": 1.57e-07,
         "max_input_tokens": 1048576,
         "max_output_tokens": 131072,
         "mode": "chat",
-        "output_cost_per_token": 6.40696846e-07,
+        "output_cost_per_token": 6.27e-07,
         "supports_function_calling": true,
         "supports_vision": true
       },
@@ -1563,7 +1563,7 @@
         "cache_read_input_token_cost": 1.54639177e-07,
         "input_cost_per_token": 1.546391753e-06,
         "max_input_tokens": 1048576,
-        "max_output_tokens": 131072,
+        "max_output_tokens": 900000,
         "mode": "chat",
         "output_cost_per_token": 7.731958764e-06,
         "supports_function_calling": true,

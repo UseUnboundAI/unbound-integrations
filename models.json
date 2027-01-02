@@ -728,8 +728,8 @@
     "name": "DeepSeek V4.1 Flash 1017 Uncensored",
     "pricing": {
       "cached_input": "0.006053269",
-      "input": "0.160174212",
-      "output": "0.640696846"
+      "input": "0.157",
+      "output": "0.627"
     },
     "reasoning": true,
     "streaming": true,
@@ -1827,7 +1827,7 @@
       "text",
       "image"
     ],
-    "max_output_tokens": 131072,
+    "max_output_tokens": 900000,
     "name": "Kimi K3",
     "pricing": {
       "cached_input": "0.154639177",
