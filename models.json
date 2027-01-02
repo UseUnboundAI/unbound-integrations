@@ -71,9 +71,9 @@
     "max_output_tokens": 32768,
     "name": "Aion 3.0 Mini",
     "pricing": {
-      "cached_input": "0.116558037",
-      "input": "0.453281251",
-      "output": "0.9065625"
+      "cached_input": "0.106875",
+      "input": "0.415625",
+      "output": "0.83125"
     },
     "reasoning": null,
     "streaming": true,
@@ -107,9 +107,9 @@
     "max_output_tokens": 32768,
     "name": "Aion 3.5 Mini",
     "pricing": {
-      "cached_input": "0.148359376",
-      "input": "0.576953126",
-      "output": "1.153906251"
+      "cached_input": "0.106875",
+      "input": "0.415625",
+      "output": "0.83125"
     },
     "reasoning": null,
     "streaming": true,
@@ -1973,6 +1973,7 @@
   {
     "context_length": 1000000,
     "effort": {
+      "default": "max",
       "levels": [
         "low",
         "high",
