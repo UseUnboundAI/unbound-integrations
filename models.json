@@ -107,9 +107,9 @@
     "max_output_tokens": 32768,
     "name": "Aion 3.5 Mini",
     "pricing": {
-      "cached_input": "0.106875",
-      "input": "0.415625",
-      "output": "0.83125"
+      "cached_input": "0.148359376",
+      "input": "0.576953126",
+      "output": "1.153906251"
     },
     "reasoning": null,
     "streaming": true,
@@ -728,8 +728,8 @@
     "name": "DeepSeek V4.1 Flash 1017 Uncensored",
     "pricing": {
       "cached_input": "0.006053269",
-      "input": "0.157",
-      "output": "0.627"
+      "input": "0.160174212",
+      "output": "0.640696846"
     },
     "reasoning": true,
     "streaming": true,
